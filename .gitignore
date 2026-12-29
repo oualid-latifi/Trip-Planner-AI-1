@@ -1,0 +1,27 @@
+# Java / Maven
+backend/target/
+*.class
+# Secrets
+.env
+*.env
+!.env.example
+firebase-service-account.json
+# Node / Expo
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+# Moteur IA : caches et artefacts locaux (data/dataset.json est versionné : il alimente l'image Docker)
+ai-engine/data/raw/
+ai-engine/data/engine.db
+ai-engine/data/models/
+ai-engine/data/collect.log
+ai-engine/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+ai-engine/data/*.log
