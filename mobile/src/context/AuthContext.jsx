@@ -1,0 +1,103 @@
+import React, { createContext, useContext, useEffect, useState } from 'react';
+import { authApi } from '../services/api/authApi';
+import { isAuthRejected } from '../utils/authErrors';
+import { deleteToken, getCachedUser, getToken, setCachedUser, setToken, getLocalOwner, setLocalOwner } from '../services/auth/tokenStorage';
+import { onSessionExpired } from '../services/api/session';
+import { unregisterPush } from '../services/notifications/pushNotifications';
+import { wipeLocalData } from '../services/sync/syncService';
+
+const AuthContext = createContext(null);
+
+
+export function AuthProvider({ children }) {
+  const [state, setState] = useState({ token: null, user: null, loading: true });
+  /** Vrai quand le profil affiché vient de la mémoire locale faute de réseau. */
+  const [offlineSession, setOfflineSession] = useState(false);
+
+  useEffect(() => {
+    onSessionExpired(async () => {
+      await deleteToken().catch(() => {});
+      setState((s) => (s.token ? { token: null, user: null, loading: false } : s));
+    });
+    return () => onSessionExpired(null);
+  }, []);
+
+  useEffect(() => {
+    (async () => {
+      const token = await getToken().catch(() => null);
+      if (!token) {
+        setState((s) => ({ ...s, loading: false }));
+        return;
+      }
+      try {
+        const res = await authApi.getMe();
+        await setCachedUser(res.data.data).catch(() => {});
+        await setLocalOwner(res.data.data.id).catch(() => {});
+        setState({ token, user: res.data.data, loading: false });
+      } catch (e) {
+        if (isAuthRejected(e)) {
+          // Session réellement expirée ou révoquée : on efface les identifiants.
+          await deleteToken().catch(() => {});
+          setState({ token: null, user: null, loading: false });
+        } else {
+          // Réseau coupé / serveur indisponible : on garde la session et le dernier profil connu.
+          const user = await getCachedUser();
+          setOfflineSession(true);
+          setState({ token, user, loading: false });
+        }
+      }
+    })();
+  }, []);
+
+  const startSession = async (data) => {
+    const { token, user } = data;
+    // un autre compte ne doit ni voir ni envoyer les données locales du précédent
+    const owner = await getLocalOwner().catch(() => null);
+    if (owner && owner !== String(user.id)) await wipeLocalData().catch(() => {});
+    await setLocalOwner(user.id).catch(() => {});
+    await setToken(token);
+    await setCachedUser(user).catch(() => {});
+    setOfflineSession(false);
+    setState({ token, user, loading: false });
+  };
+
+  const login = async (email, password) => startSession((await authApi.login({ email, password })).data.data);
+  const register = async (firstName, lastName, email, password) =>
+    startSession((await authApi.register({ firstName, lastName, email, password })).data.data);
+
+  const logout = async () => {
+    await unregisterPush();
+    await wipeLocalData().catch(() => {});
+    await deleteToken();
+    setOfflineSession(false);
+    setState({ token: null, user: null, loading: false });
+  };
+
+  const refreshUser = async () => {
+    try {
+      const res = await authApi.getMe();
+      await setCachedUser(res.data.data).catch(() => {});
+      setOfflineSession(false);
+      setState((s) => ({ ...s, user: res.data.data }));
+    } catch (e) {
+      // Une session rejetée par le serveur pendant l'utilisation ramène à la connexion ; le reste est signalé à l'appelant.
+      if (isAuthRejected(e)) {
+        await deleteToken().catch(() => {});
+        setState({ token: null, user: null, loading: false });
+      }
+      throw e;
+    }
+  };
+
+  return (
+    <AuthContext.Provider value={{ ...state, offlineSession, login, register, logout, refreshUser }}>
+      {children}
+    </AuthContext.Provider>
+  );
+}
+
+export function useAuth() {
+  const ctx = useContext(AuthContext);
+  if (!ctx) throw new Error('useAuth doit être utilisé dans AuthProvider');
+  return ctx;
+}
