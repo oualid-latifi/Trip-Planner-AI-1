@@ -27,9 +27,9 @@ T = {
           "Coucou ! Où aimeriez-vous partir ?"]},
  "help": {
    "en": ["I can describe a city, tell you what to see, eat and how to get around, give weather and budget estimates, compare two cities, suggest destinations and build or edit a day-by-day itinerary. Try: “3 days in Marrakech, small budget”.",
-          "Ask me about any city in my data (food, culture, transport, weather, budget), compare two cities, get destination ideas, or say “plan 4 days in Rome” to get an itinerary you can edit."],
+          "Ask me about any city in my data (food, culture, transport, weather, budget), compare two cities, get destination ideas, or say “plan 4 days in Marrakech” to get an itinerary you can edit."],
    "fr": ["Je peux décrire une ville, dire quoi voir, où manger et comment se déplacer, donner la météo et des budgets estimés, comparer deux villes, suggérer des destinations et créer ou modifier un itinéraire jour par jour. Essayez : « 3 jours à Marrakech, petit budget ».",
-          "Interrogez-moi sur une ville de ma base (cuisine, culture, transport, météo, budget), comparez deux villes, demandez des idées de destinations, ou dites « planifie 4 jours à Rome » pour obtenir un itinéraire modifiable."]},
+          "Interrogez-moi sur une ville de ma base (cuisine, culture, transport, météo, budget), comparez deux villes, demandez des idées de destinations, ou dites « planifie 4 jours à Marrakech » pour obtenir un itinéraire modifiable."]},
  "oos": {
    "en": ["That's outside what I can help with: I only handle travel planning. Want to explore a destination instead?", "Sorry, I'm focused on trips and destinations. I can help with a city, a budget or an itinerary."],
    "fr": ["Cela dépasse mon domaine : je m'occupe uniquement de planification de voyages. Voulez-vous explorer une destination ?", "Désolé, je me concentre sur les voyages et les destinations. Je peux aider pour une ville, un budget ou un itinéraire."]},

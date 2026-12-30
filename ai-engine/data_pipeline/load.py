@@ -54,6 +54,21 @@ def load_dataset(reset: bool = False, db_url: str | None = None, path=OUT) -> in
     return len(data)
 
 
+def ensure_dataset() -> bool:
+    """Au démarrage : charge data/dataset.json si la base est vide ou ne contient pas les mêmes villes."""
+    if not OUT.exists():
+        print(f"[load] {OUT} introuvable : l'assistant n'aura aucune ville")
+        return False
+    init_db()
+    expected = {c["slug"] for c in json.loads(OUT.read_text("utf8"))["cities"]}
+    with session() as s:
+        present = {slug for (slug,) in s.query(City.slug)}
+    if present == expected:
+        return False
+    load_dataset(reset=True)
+    return True
+
+
 if __name__ == "__main__":
     n = load_dataset(reset="--reset" in sys.argv)
     print(f"[load] {n} villes chargées")

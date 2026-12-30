@@ -35,7 +35,7 @@ cd ai-engine
 python -m venv .venv && . .venv/bin/activate          # Windows : .venv\Scripts\activate
 pip install -r requirements.txt -r requirements-ml.txt
 cp .env.example .env                                   # mettre le même jeton que AI_ENGINE_TOKEN
-python -m data_pipeline.load                           # charge data/dataset.json (SQLite en local)
+python -m data_pipeline.load                           # facultatif : chargé automatiquement au démarrage
 python -m training.evaluate                            # entraîne le classifieur + écrit data/intent_report.md
 python -m uvicorn app.main:app --port 8000
 ```

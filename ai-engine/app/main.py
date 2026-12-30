@@ -25,6 +25,8 @@ def require_token(x_internal_token: str | None = Header(default=None)):
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     init_db()
+    from data_pipeline.load import ensure_dataset
+    ensure_dataset()                               # base vide ou villes différentes : recharge data/dataset.json
     with session() as s:                           # vecteurs compatibles avec le moteur d'embeddings actif
         from .services.retrieval import ensure_embeddings
         ensure_embeddings(s)

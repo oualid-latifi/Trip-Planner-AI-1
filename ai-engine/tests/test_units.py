@@ -51,3 +51,22 @@ def test_ville_refusee_par_l_utilisateur():
     ids = excluded_cities("je ne veux pas aller à Marrakech, propose autre chose", index)
     assert [index.get(i).name for i in ids] == ["Marrakech"]
     assert excluded_cities("un hôtel pas cher à Essaouira", index) == []
+
+
+def test_jeu_de_donnees_charge_au_demarrage(client):
+    from app.db import City, session
+    from app.main import create_app
+    from data_pipeline.load import ensure_dataset
+    with session() as s:
+        assert {c.country_code for c in s.query(City)} == {"MA"}
+        s.query(City).filter_by(slug="agadir").update({"slug": "ancienne-ville"})
+        s.commit()
+    with TestClient(create_app()) as c:                                     # villes différentes : rechargement
+        assert c.get("/health").json()["cities"] == 8
+    assert ensure_dataset() is False                                        # déjà à jour : rien à faire
+
+
+def test_ville_hors_maroc_non_inventee(client):
+    for message in ("planifie 3 jours à Paris", "plan 3 days in Tokyo"):
+        r = client.post("/v1/chat", json={"message": message}).json()
+        assert r["itinerary"] is None

@@ -19,6 +19,8 @@ Expo ──> Spring Boot ──(HTTP + X-Internal-Token)──> ai-engine (FastA
 - **Honnêteté des données** : une information absente est annoncée comme inconnue ; budgets et durées par défaut sont marqués `is_estimate`. Ville inconnue → « je n'ai pas de données », jamais inventée.
 
 ## Installation (développement, SQLite)
+Sous Windows, le plus simple : double-cliquer sur `LANCER_ASSISTANT.bat` (installe, charge les villes, lance le moteur).
+
 ```bash
 cd ai-engine
 python -m venv .venv && . .venv/bin/activate             # Windows : .venv\Scripts\activate
@@ -26,7 +28,7 @@ pip install -r requirements.txt
 pip install -r requirements-ml.txt                       # sentence-transformers (+ torch) : requis pour la précision annoncée
 cp .env.example .env                                     # INTERNAL_TOKEN identique à AI_ENGINE_TOKEN du backend
 
-python -m data_pipeline.load --reset                     # charge data/dataset.json dans la base (calcule les embeddings)
+python -m data_pipeline.load --reset                     # facultatif : fait automatiquement au 1er démarrage du moteur
 python -m training.evaluate                              # entraîne le classifieur (train+dev) et écrit data/intent_report.md
 python -m uvicorn app.main:app --port 8000               # http://localhost:8000/docs
 ```
@@ -70,7 +72,7 @@ Scénarios couverts : ville inconnue, fautes de frappe, information manquante, q
 `docker compose --profile full up -d --build` à la racine : PostgreSQL + pgvector, moteur IA (charge le jeu de données et entraîne au premier démarrage), backend. Le moteur n'expose aucun port.
 
 ## Limites connues
-- Couverture : 30 villes (8 marocaines + 22 dans le monde), 2 783 lieux. La qualité varie (voir `data/quality_report.md`) : Paris n'a aucune attraction OSM (Overpass indisponible à la collecte) et Chefchaouen n'en a qu'une ; 46 % des lieux n'ont pas d'horaires (annoncés comme inconnus). Pour compléter : `python -m data_pipeline.collect Paris`, puis `build` et `load --reset`.
+- Couverture : 8 villes marocaines (Casablanca, Marrakech, Rabat, Fès, Tanger, Chefchaouen, Essaouira, Agadir), 594 lieux. La qualité varie (voir `data/quality_report.md`). Pour les autres villes, l'assistant répond qu'il n'a pas de données.
 - Les prix sont des estimations par pays/catégorie, pas des tarifs réels ; les horaires viennent d'OSM quand ils existent et sont lisibles.
 - Pas de langue autre que FR/EN (l'arabe/darija est détecté mais non géré).
 - Chemin PostgreSQL/pgvector et image Docker écrits mais **non exécutés** sur la machine de développement (Docker non lancé).

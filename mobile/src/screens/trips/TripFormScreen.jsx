@@ -9,7 +9,7 @@ import { parseAmount, validateTripDates } from '../../utils/validation';
 import { Button, Chip, DateField, ErrorState, Loading, Notice, Page, TextField, font, palette, radius, space } from '../../ui';
 
 const CURRENCIES = ['MAD', 'EUR', 'USD', 'GBP'];
-const POPULAR = ['Marrakech', 'Chefchaouen', 'Essaouira', 'Fès', 'Paris', 'Istanbul', 'Rome', 'Barcelone'];
+const POPULAR = ['Marrakech', 'Chefchaouen', 'Essaouira', 'Fès', 'Casablanca', 'Rabat', 'Tanger', 'Agadir'];
 
 export default function TripFormScreen() {
   const router = useRouter();

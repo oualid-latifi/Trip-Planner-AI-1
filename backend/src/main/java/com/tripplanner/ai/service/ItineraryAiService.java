@@ -265,7 +265,7 @@ public class ItineraryAiService {
         } catch (AiEngineException e) {
             if ("CITY_NOT_FOUND".equals(e.getCode())) {
                 throw new IllegalArgumentException("Je n'ai pas encore de données sur « " + destination
-                        + " ». Choisissez une ville connue de l'assistant (ex. Marrakech, Casablanca, Paris, Rome…).");
+                        + " ». Choisissez une ville connue de l'assistant (ex. Marrakech, Casablanca, Fès, Agadir…).");
             }
             throw e;
         }
