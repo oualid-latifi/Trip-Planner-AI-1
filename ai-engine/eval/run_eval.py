@@ -169,6 +169,8 @@ def run_retrieval():
         from app.db import City
         ids = {c.name: c.id for c in s.query(City).all()}
         for q, city, topics in Q:
+            if city not in ids:                        # ville hors de la base actuelle (Maroc seulement)
+                continue
             hits = retrieval.search(s, q, city_id=ids[city], k=5)
             rel = [h.topic in topics for h in hits]
             top1 += bool(rel and rel[0]); top3 += any(rel[:3]); rr += next((1 / (i + 1) for i, x in enumerate(rel) if x), 0)
@@ -179,7 +181,7 @@ def run_retrieval():
             # Hit ne porte pas city_id : on retrouve la ville via le texte du chunk
             cid = [s.query(KnowledgeChunk.city_id).filter(KnowledgeChunk.text == h.text).first() for h in hits2]
             ctop1 += bool(cid and cid[0] and cid[0][0] == ids[city]); ctop3 += any(x and x[0] == ids[city] for x in cid)
-    n = len(Q)
+    n = max(1, len(rows))
     return {"n": n, "hit@1": top1 / n, "hit@3": top3 / n, "mrr@5": rr / n, "city_top1_no_filter": ctop1 / n, "city_top3_no_filter": ctop3 / n,
             "misses": [r for r in rows if not r["hit3"]]}
 

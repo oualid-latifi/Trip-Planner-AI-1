@@ -9,7 +9,7 @@ RUN pip install --extra-index-url https://download.pytorch.org/whl/cpu torch \
 COPY app ./app
 COPY data_pipeline ./data_pipeline
 COPY training ./training
-COPY data/dataset.json ./data/dataset.json
+COPY data/dataset.json data/guide.json ./data/
 COPY docker-entrypoint.sh ./
 # Le modèle d'embeddings est téléchargé une fois à la construction (pas à chaque démarrage)
 RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2')" \

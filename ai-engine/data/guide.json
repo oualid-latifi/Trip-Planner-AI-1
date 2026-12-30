@@ -1,0 +1,4678 @@
+{
+ "generated": "2026-12-30",
+ "cities": {
+  "casablanca": {
+   "region": "côte atlantique",
+   "cost": 1.15,
+   "hook": "la grande métropole, entre océan, Art déco et vie moderne",
+   "summary": "Casablanca est la plus grande ville du Maroc et sa capitale économique. On y vient surtout pour la mosquée Hassan II, posée au bord de l'océan, pour l'architecture Art déco du centre et pour la corniche d'Aïn Diab. C'est une ville moderne et vivante, moins « carte postale » que Marrakech ou Fès.",
+   "ideal": "les amateurs d'architecture, les courts séjours, les voyages d'affaires et les sorties",
+   "days": "1 à 2 jours",
+   "food": [
+    "poissons et fruits de mer (marché central, port)",
+    "pastilla aux fruits de mer",
+    "pâtisseries marocaines du quartier des Habous"
+   ],
+   "areas": [
+    "Centre-ville / Place Mohammed V : pratique, proche du tram et de la gare Casa-Port",
+    "Aïn Diab : bord de mer, sorties",
+    "Gauthier et Maârif : quartiers animés, restaurants et boutiques"
+   ],
+   "tips": [
+    "La mosquée Hassan II se visite avec un guide, à des horaires précis et en dehors des prières : vérifiez-les la veille.",
+    "Le tramway est le moyen le plus simple d'éviter les embouteillages.",
+    "Prévoyez une tenue couvrante pour la mosquée."
+   ],
+   "shopping": [
+    "Quartier des Habous : artisanat, djellabas, babouches",
+    "Morocco Mall et le Maârif : boutiques modernes",
+    "Derb Ghallef : électronique et bonnes affaires"
+   ],
+   "family": [
+    "promenade sur la corniche d'Aïn Diab",
+    "parc de la Ligue arabe",
+    "aquarium et loisirs du Morocco Mall"
+   ],
+   "night": "Aïn Diab et le quartier Gauthier concentrent les cafés, restaurants et sorties.",
+   "trips": [
+    "Rabat (environ 1 h en train)",
+    "El Jadida et Azemmour",
+    "Mohammedia pour la plage"
+   ],
+   "sites": [
+    {
+     "name": "Mosquée Hassan II",
+     "category": "attraction",
+     "minutes": 90,
+     "aliases": [
+      "hassan 2",
+      "hassan ii",
+      "hassan ii mosque",
+      "mosquee hassan 2",
+      "mosquee hassan ii",
+      "mosquee hassan-ii"
+     ],
+     "description": "L'une des plus grandes mosquées du monde, inaugurée en 1993 et construite en partie au-dessus de l'océan. Son minaret d'environ 200 mètres se voit de très loin. C'est l'une des rares mosquées du Maroc ouvertes aux non-musulmans, en visite guidée.",
+     "description_en": "The Hassan II Mosque is a mosque in Casablanca, Morocco. It is the second largest mosque in Africa and one of the largest mosques in the world. Its minaret is the world's second tallest minaret at 210 metres (689 ft).",
+     "lat": 33.608472,
+     "lon": -7.6326013,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Quartier des Habous",
+     "category": "market",
+     "minutes": 75,
+     "aliases": [
+      "habous",
+      "hubous",
+      "nouvelle medina",
+      "quartier des habous"
+     ],
+     "description": "Habous ou Habbous ou Les Habous est un quartier de Casablanca érigé entre 1918 et 1955 pour faire face à l'arrivée des nombreux migrants, qui affluaient des quatre coins du Maroc.",
+     "description_en": "The Hubous, or colloquially Habous, is one of the older neighborhoods of Casablanca, Morocco. Its development dates back to 1916, in the early stages of the French protectorate.",
+     "lat": 33.57453364,
+     "lon": -7.59706621,
+     "url": "https://fr.wikipedia.org/wiki/Habous_(Casablanca)",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Ancienne médina de Casablanca",
+     "category": "historic",
+     "minutes": 60,
+     "aliases": [
+      "ancienne medina de casablanca",
+      "medina de casa",
+      "medina de casablanca"
+     ],
+     "description": "Le noyau historique de la ville, entre le port et la place des Nations unies. Plus populaire que touristique, on y voit la vie de quartier, un marché et l'enceinte de la Sqala, avec son café-jardin.",
+     "description_en": null,
+     "lat": 33.6007224,
+     "lon": -7.6203326,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Église du Sacré-Cœur",
+     "category": "historic",
+     "minutes": 30,
+     "aliases": [
+      "casablanca cathedral",
+      "cathedrale de casablanca",
+      "eglise du sacre coeur",
+      "eglise du sacre-cœur",
+      "eglise du sacre-cœur de casablanca",
+      "sacre coeur"
+     ],
+     "description": "L’église du Sacré-Cœur est un ancien sanctuaire catholique de la ville de Casablanca, au Maroc. Elle est construite à partir de 1930 par l'architecte Paul Tournon, titulaire du prix de Rome, dans un style mêlant esthétique gothique et Art déco. Elle est entourée d'un vaste jardin public, le Parc de la Ligue Arabe.",
+     "description_en": "The Casablanca Cathedral, or Church of the Sacred Heart, is a former church located west of the Arab League Park in Casablanca, Morocco.",
+     "lat": 33.591344,
+     "lon": -7.624492,
+     "url": "https://fr.wikipedia.org/wiki/Église_du_Sacré-Cœur_de_Casablanca",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Place Mohammed V",
+     "category": "attraction",
+     "minutes": 30,
+     "aliases": [
+      "place des pigeons",
+      "place mohamed v",
+      "place mohammed v",
+      "place mohammed-v"
+     ],
+     "description": "La grande place administrative de Casablanca, entourée de bâtiments néo-mauresques des années 1920 et 1930 comme la poste, le palais de justice et la wilaya. Elle est aussi connue comme la place des pigeons.",
+     "description_en": null,
+     "lat": 33.5916377,
+     "lon": -7.6198406,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Musée du judaïsme marocain",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "musee du judaisme",
+      "musee du judaisme marocain",
+      "musee juif",
+      "museum of moroccan judaism"
+     ],
+     "description": "Le Musée du Judaïsme Marocain a été ouvert en 1997. Il est considéré comme le premier musée de la ville de Casablanca, et le seul musée juif dans le monde arabe.",
+     "description_en": "The Museum of Moroccan Judaism is a museum of Jewish life in Morocco in Casablanca, Morocco. Established in 1997, it became the first museum devoted to Judaism in the Arab world.",
+     "lat": -7.639043,
+     "lon": 33.55237,
+     "url": "https://fr.wikipedia.org/wiki/Musée_du_Judaïsme_marocain",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Parc de la Ligue arabe",
+     "category": "park",
+     "minutes": 45,
+     "aliases": [
+      "arab league park",
+      "ligue arabe",
+      "parc de la ligue arabe"
+     ],
+     "description": "Le parc de la Ligue arabe est un parc public situé à Casablanca au Maroc. Aménagé sous le protectorat français, il a été rénové en 2018.",
+     "description_en": "The Arab League Park is an urban park in Casablanca, Morocco. It is located in the center of the city, west of Hassan II Boulevard, east of Roudani Boulevard and Algiers Street, and south east of the Church of the Sacred Heart. The park covers 30 acres of land, and is bisected by Moulay Youssef Boulevard.",
+     "lat": 33.587735,
+     "lon": -7.62463,
+     "url": "https://fr.wikipedia.org/wiki/Parc_de_la_Ligue_arabe",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Morocco Mall",
+     "category": "market",
+     "minutes": 120,
+     "aliases": [
+      "morocco mall"
+     ],
+     "description": "Le Morocco Mall est un centre commercial à Casablanca au Maroc. Il s'étale sur une surface dédiée totalisant 200 000 m2 d'espaces de loisirs, restaurants et d'enseignes.",
+     "description_en": "Morocco Mall is the largest shopping mall in Africa with 590000 m2 of floor space in Casablanca, Morocco. Morocco Mall, which opened on December 1, 2011, was designed by architect Davide Padoa of Design International, a global architecture boutique with its headquarters in London.",
+     "lat": 33.575833,
+     "lon": -7.706944,
+     "url": "https://fr.wikipedia.org/wiki/Morocco_Mall",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Villa des Arts",
+     "category": "museum",
+     "minutes": 45,
+     "aliases": [
+      "villa des arts",
+      "villa des arts de casablanca"
+     ],
+     "description": "Une villa Art déco des années 1930 transformée en centre d'art contemporain, avec des expositions temporaires d'artistes marocains.",
+     "description_en": null,
+     "lat": 33.5864207,
+     "lon": -7.6295534,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Marché central",
+     "category": "market",
+     "minutes": 45,
+     "aliases": [
+      "central market",
+      "marche central",
+      "marche central de casablanca"
+     ],
+     "description": "Le marché couvert du centre de Casablanca, connu pour ses étals de poissons, de fleurs et ses petits restaurants de fruits de mer.",
+     "description_en": "The Central Market in Casablanca, Morocco is a marketplace with historical and cultural significance. It is located on Muhammad V Boulevard, among the colonial architecture of the 20th century, facing the Central Market Tramway Station.",
+     "lat": 33.59492585,
+     "lon": -7.61198521,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "marrakech": {
+   "region": "pied du Haut Atlas",
+   "cost": 1.2,
+   "hook": "palais, souks et place Jemaa el-Fna, avec l'Atlas tout proche",
+   "summary": "Marrakech, la « ville ocre », est la destination la plus visitée du Maroc. Sa médina, classée au patrimoine mondial de l'UNESCO, rassemble palais, jardins, médersas et souks autour de la place Jemaa el-Fna, qui s'anime surtout au coucher du soleil. Le quartier moderne de Guéliz complète la visite.",
+   "ideal": "une première découverte du Maroc, les couples, la culture, le shopping et la gastronomie",
+   "days": "3 à 4 jours",
+   "food": [
+    "tanjia marrakchia, viande confite longuement au four du hammam",
+    "méchoui et têtes de mouton près de Jemaa el-Fna",
+    "jus d'orange et brochettes sur la place"
+   ],
+   "areas": [
+    "Médina : riads de charme, tout se fait à pied",
+    "Guéliz : hôtels modernes, restaurants, gare à proximité",
+    "Hivernage : hôtels haut de gamme et sorties",
+    "Palmeraie : calme, piscines, mais loin du centre"
+   ],
+   "tips": [
+    "Réservez le jardin Majorelle en ligne : la file est souvent longue.",
+    "Dans les souks, négociez calmement et demandez toujours le prix avant.",
+    "Exigez le compteur dans les petits taxis ou fixez le prix avant de monter.",
+    "En juillet et août, visitez tôt le matin : il fait très chaud l'après-midi."
+   ],
+   "shopping": [
+    "Souks de la médina : cuir, tapis, lanternes, épices",
+    "Ensemble artisanal : prix affichés, sans négociation",
+    "Sidi Ghanem : design et créateurs"
+   ],
+   "family": [
+    "balade en calèche",
+    "jardins de la Ménara",
+    "parc aquatique en été",
+    "balade à dos de dromadaire dans la Palmeraie"
+   ],
+   "night": "Jemaa el-Fna en soirée, puis les toits-terrasses de la médina ou le quartier de l'Hivernage.",
+   "trips": [
+    "vallée de l'Ourika",
+    "cascades d'Ouzoud",
+    "désert d'Agafay",
+    "Essaouira",
+    "Imlil et le massif du Toubkal"
+   ],
+   "sites": [
+    {
+     "name": "Jardin Majorelle",
+     "category": "garden",
+     "minutes": 75,
+     "aliases": [
+      "jardin majorelle",
+      "majorelle",
+      "majorelle garden",
+      "ysl"
+     ],
+     "description": "Le jardin Majorelle est un jardin botanique touristique d'environ 300 espèces sur près d'un hectare, une villa Art déco labellisée Maisons des Illustres depuis 2011, et un musée de l'Histoire des Berbères, à Marrakech au Maroc.",
+     "description_en": "The Majorelle Garden is a one-hectare (two-acre) botanical garden and artist's landscape garden in Marrakesh, Morocco. It was created by the French Orientalist artist Jacques Majorelle over almost forty years, starting in 1923, and features a Cubist villa designed by French architect Paul Sinoir in the 1930s.",
+     "lat": 31.641398,
+     "lon": -8.00303,
+     "url": "https://fr.wikipedia.org/wiki/Jardin_Majorelle",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Place Jemaa el-Fna",
+     "category": "attraction",
+     "minutes": 90,
+     "aliases": [
+      "djemaa el fna",
+      "jama3 lfna",
+      "jamaa el fna",
+      "jamaa lfna",
+      "jamae el fna",
+      "jemaa el fna",
+      "jemaa el fnaa",
+      "jemaa el-fnaa",
+      "jemaa lfna",
+      "place jemaa el-fna"
+     ],
+     "description": "La place Jamaa Alfna est une célèbre place publique au sud-ouest de la médina de Marrakech au Maroc. Ce haut-lieu traditionnel, populaire et animé, notamment la nuit, attire plus d'un million de visiteurs chaque année.",
+     "description_en": "Jemaa el-Fnaa, also Jemaa el-Fna, Djema el-Fna or Djemaa el-Fnaa, is a square and market place in the medina quarter (old city) of Marrakesh, Morocco. It remains the main square of Marrakesh, used by locals and tourists.",
+     "lat": 31.625971,
+     "lon": -7.989098,
+     "url": "https://fr.wikipedia.org/wiki/Place_Jemaa_el-Fna",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Mosquée Koutoubia",
+     "category": "historic",
+     "minutes": 30,
+     "aliases": [
+      "kotobia",
+      "koutoubia",
+      "kutubiyya mosque",
+      "mosquee koutoubia"
+     ],
+     "description": "La mosquée Koutoubia est un édifice religieux construit au XIIe siècle à Marrakech, Maroc. Elle est la plus grande mosquée de la ville. Son architecture et son décor ascétique reflètent l'art des Almohades. Une première mosquée fut commandée en 1148 par le sultan Almohade Abdelmoumen après avoir conquis Marrakech.",
+     "description_en": "The Kutubiyya Mosque or Koutoubia Mosque (Arabic: جامع الكتبية Arabic pronunciation: [ˈʒaːmiʕu‿lkutuˈbijːa(h)]) is the largest mosque in Marrakesh, Morocco. It is located in the southwest medina quarter of Marrakesh, near the Jemaa el-Fnaa market place, and is flanked by large gardens.",
+     "lat": 31.62444,
+     "lon": -7.99306,
+     "url": "https://fr.wikipedia.org/wiki/Mosquée_Koutoubia",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Palais de la Bahia",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "bahia",
+      "bahia palace",
+      "palais bahia",
+      "palais de la bahia",
+      "palais lbahia"
+     ],
+     "description": "Le palais de la Bahia est un ancien palais du XIXe siècle de huit hectares de style mauresque / islamique, à Marrakech au Maroc. Actuel musée, il est un des chefs-d'œuvre de l'architecture marocaine et de l'art marocain, un des monuments majeurs du patrimoine culturel du pays, et un des principaux lieux de tourisme au Maroc.",
+     "description_en": "The Bahia Palace is a mid to late 19th-century palace in Marrakesh, Morocco. The palace was first begun by Si Musa, grand vizier under the Alawi sultan Muhammad ibn Abd al-Rahman, in the 1860s. It was expanded by his son Si Ba Ahmed ibn Musa, grand vizier of Sultan Moulay Abdelaziz, between 1894 and 1900.",
+     "lat": 31.621521,
+     "lon": -7.981739,
+     "url": "https://fr.wikipedia.org/wiki/Palais_de_la_Bahia",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Palais El Badi",
+     "category": "historic",
+     "minutes": 60,
+     "aliases": [
+      "badi",
+      "el badi palace",
+      "palais badi",
+      "palais el badi"
+     ],
+     "description": "Le palais El Badi (parfois orthographié palais El Badiî ou El Badia) signifie littéralement « palais de l'incomparable », situé à Marrakech au Maroc, est un palais, édifié par le sultan saadien Ahmed al-Mansur ad-Dhahbî pour célébrer la victoire sur l'armée portugaise, en 1578, dans la bataille des Trois Rois.",
+     "description_en": "El Badi Palace or Badi' Palace is a ruined palace in Marrakesh, Morocco. It was commissioned by the sultan Ahmad al-Mansur of the Saadian dynasty a few months after his accession in 1578, with construction and embellishment continuing throughout most of his reign.",
+     "lat": 31.618333,
+     "lon": -7.985833,
+     "url": "https://fr.wikipedia.org/wiki/Palais_El_Badi",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Tombeaux saadiens",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "saadian tombs",
+      "tombeaux saadiens"
+     ],
+     "description": "Les Tombeaux saadiens sont une nécropole royale historique à Marrakech, au Maroc. Ils datent de l'époque de la dynastie saadienne, et en particulier du règne d'Ahmad al-Mansur (1578-1603). Ils sont situés immédiatement au sud de la mosquée de la Kasbah, à l'intérieur du quartier royal de la kasbah de la ville (citadelle).",
+     "description_en": "The Saadian Tombs are a historic royal necropolis in Marrakesh, Morocco, located on the south side of the Kasbah Mosque, inside the royal kasbah (citadel) district of the city.",
+     "lat": 31.6173,
+     "lon": -7.988702,
+     "url": "https://fr.wikipedia.org/wiki/Tombeaux_saadiens",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Médersa Ben Youssef",
+     "category": "historic",
+     "minutes": 60,
+     "aliases": [
+      "ben youssef",
+      "ben youssef madrasa",
+      "madrasa ben youssef",
+      "medersa ben youssef"
+     ],
+     "description": "La médersa Ben Youssef est une médersa, école coranique. Joyau de l'architecture saadienne, elle est située à Marrakech, au Maroc. Elle est agrandie et redécorée par Abdallah el-Ghalib, sultan saadien, en 1564-65. Le nom Ben Youssef vient de celui du sultan almoravide Ali Ben Youssef.",
+     "description_en": "The Ben Youssef Madrasa is an Islamic madrasa (college) in Marrakesh, Morocco. The madrasa is named after the adjacent Ben Youssef Mosque, and was commissioned in 1564–65 CE by the Saadian sultan Abdallah al-Ghalib.",
+     "lat": 31.632,
+     "lon": -7.986,
+     "url": "https://fr.wikipedia.org/wiki/Médersa_Ben_Youssef",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Musée Yves Saint Laurent",
+     "category": "museum",
+     "minutes": 75,
+     "aliases": [
+      "musee ysl",
+      "musee yves saint laurent",
+      "musee yves saint laurent de marrakech",
+      "yves saint laurent",
+      "yves saint laurent museum in marrakesh"
+     ],
+     "description": "Un musée ouvert en 2017 à côté du jardin Majorelle, consacré à l'œuvre du couturier Yves Saint Laurent, avec expositions, bibliothèque et auditorium.",
+     "description_en": "The Yves Saint Laurent Museum in Marrakech is a museum dedicated to the fashion designer Yves Saint Laurent located in Marrakesh, Morocco.",
+     "lat": 31.642788,
+     "lon": -8.003141,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Jardins de la Ménara",
+     "category": "garden",
+     "minutes": 45,
+     "aliases": [
+      "jardin menara",
+      "jardins de la menara",
+      "menara",
+      "menara gardens"
+     ],
+     "description": "La Ménara est un vaste jardin planté d'oliviers aménagé sous la dynastie des Almoahades à environ 45 minutes à pied de la place Jemaa el-Fna, au centre de Marrakech, au Maroc. Au cœur de ce jardin, un grand bassin au pied d'un pavillon sert de réservoir d'eau pour irriguer les agricultures.",
+     "description_en": "The Menara Gardens are a historic public garden and orchard in Marrakesh, Morocco. They were established in the 12th century (circa 1157) by the Almohad Caliphate ruler Abd al-Mu'min. Along with the Agdal Gardens and the historic walled city of Marrakesh, the gardens have been listed as UNESCO World Heritage Site since 1985.",
+     "lat": 31.613333,
+     "lon": -8.021667,
+     "url": "https://fr.wikipedia.org/wiki/Ménara_(jardin)",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Jardins de l'Agdal",
+     "category": "garden",
+     "minutes": 45,
+     "aliases": [
+      "agdal",
+      "agdal gardens",
+      "jardins de l'agdal"
+     ],
+     "description": "Les jardins de l'Agdal sont les plus anciens jardins de Marrakech, conçus au XIIe siècle sous le règne d'Abd el-Moumen, un souverain almohade. Ces jardins touchent au sud la zone du palais Dar El Makhzen. Les premiers arbres ont été plantés au XIIe siècle par les Almohades.",
+     "description_en": "The Agdal Gardens (or Aguedal Gardens) are a large area of historic gardens and orchards in Marrakesh, Morocco. The gardens are located to the south of the city's historic Kasbah and its royal palace.",
+     "lat": 31.60611,
+     "lon": -7.97972,
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_l'Agdal",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Musée Dar Si Saïd",
+     "category": "museum",
+     "minutes": 45,
+     "aliases": [
+      "dar si said",
+      "musee dar si said"
+     ],
+     "description": "Le musée Dar Si Saïd est un musée situé à Marrakech, entièrement consacré à l'artisanat marocain du bois. Cette grande demeure a été construite à la fin du XIXe siècle par Si Saïd, frère de Ba Ahmed, chambellan du sultan Moulay Hassan Ier et grand vizir de Moulay Abdelaziz, pour lui servir de résidence.",
+     "description_en": "Dar Si Said is a historic late 19th-century palace and present-day museum in Marrakesh, Morocco. It currently houses the National Museum of Weaving and Carpets.",
+     "lat": 31.62333333,
+     "lon": -7.98361111,
+     "url": "https://fr.wikipedia.org/wiki/Musée_Dar_Si_Saïd",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Musée de Marrakech",
+     "category": "museum",
+     "minutes": 45,
+     "aliases": [
+      "marrakech museum",
+      "musee de marrakech"
+     ],
+     "description": "Le musée de Marrakech, anciennement connu sous le nom de Dar El Menebhi du nom du vizir de Moulay abdelaziz El Mehdi El Menebhi, situé à côté de la medersa Ben Youssef, est un palais établi sur une parcelle de 2 108 m2 et doté d'un vaste patio de 709 m2, typique de l'art mauresque, transformé en musée privé et lieu d'accueil d'activités culturelles.",
+     "description_en": "The Museum of Marrakech is a historic palace and museum located in the old center of Marrakesh, Morocco. In addition to its notable architecture, the museum's collection showcases various historic art objects and contemporary art from Morocco.",
+     "lat": 31.631214,
+     "lon": -7.986771,
+     "url": "https://fr.wikipedia.org/wiki/Musée_de_Marrakech",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Souks de Marrakech",
+     "category": "market",
+     "minutes": 120,
+     "aliases": [
+      "souk de marrakech",
+      "souks de marrakech"
+     ],
+     "description": "Un labyrinthe de ruelles marchandes au nord de Jemaa el-Fna, où chaque souk a sa spécialité : cuir, laine, babouches, lanternes, épices, ferronnerie.",
+     "description_en": null,
+     "lat": 31.6245582,
+     "lon": -7.9852794,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Palmeraie de Marrakech",
+     "category": "park",
+     "minutes": 90,
+     "aliases": [
+      "palmeraie",
+      "palmeraie de marrakech"
+     ],
+     "description": "La palmeraie de Marrakech est une importante palmeraie du XIe siècle du nord de Marrakech, au Maroc. Patrimoine naturel marocain de près de 100 000 palmiers, sur environ 15 000 hectares, elle est un des hauts lieux historiques de la culture, de l'économie, et du tourisme marocains.",
+     "description_en": "Palmeraie (palm grove) is a palm oasis of several hundred thousand trees outside of Marrakesh, Morocco. Situated at the edge of the city's northern section, it measures 5 miles (8.0 km) in length, and covers an area of 54 square miles (140 km2).",
+     "lat": 31.687568,
+     "lon": -7.973328,
+     "url": "https://fr.wikipedia.org/wiki/Palmeraie_de_Marrakech",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Maison de la Photographie",
+     "category": "museum",
+     "minutes": 45,
+     "aliases": [
+      "maison de la photographie",
+      "maison de la photographie de marrakech"
+     ],
+     "description": "Un petit musée de photographies anciennes du Maroc, dans un riad de la médina, avec une terrasse offrant une belle vue.",
+     "description_en": null,
+     "lat": 31.632017,
+     "lon": -7.984464,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "rabat": {
+   "region": "côte atlantique",
+   "cost": 1.05,
+   "hook": "une capitale calme, verte et classée à l'UNESCO",
+   "summary": "Rabat est la capitale du Maroc. Classée au patrimoine mondial, elle mêle monuments almohades, ville nouvelle du XXe siècle et front de mer. Elle est plus calme que Casablanca ou Marrakech, facile à visiter à pied et en tramway.",
+   "ideal": "les familles, les amateurs d'histoire et de musées, un séjour tranquille",
+   "days": "2 jours",
+   "food": [
+    "poissons grillés au bord du Bouregreg et de l'océan",
+    "couscous du vendredi",
+    "cornes de gazelle et thé à la menthe au café Maure des Oudayas"
+   ],
+   "areas": [
+    "Hassan / centre-ville : proche de la gare et des monuments",
+    "Médina : petits riads et prix doux",
+    "Agdal : quartier vivant, restaurants et tramway"
+   ],
+   "tips": [
+    "Le tramway relie Rabat et Salé : pratique et bon marché.",
+    "Associez la Tour Hassan, le mausolée et la médina dans la même demi-journée.",
+    "Gardez la kasbah des Oudayas pour la fin d'après-midi : belle lumière sur l'océan."
+   ],
+   "shopping": [
+    "Rue des Consuls : tapis de Rabat et artisanat",
+    "Médina : prix souvent plus doux qu'à Marrakech"
+   ],
+   "family": [
+    "jardin zoologique de Rabat",
+    "jardins exotiques de Bouknadel",
+    "balade en barque sur le Bouregreg"
+   ],
+   "night": "Agdal et la marina de Salé pour dîner et se promener.",
+   "trips": [
+    "Salé, juste en face",
+    "Casablanca (environ 1 h en train)",
+    "Kénitra et la plage de Mehdia"
+   ],
+   "sites": [
+    {
+     "name": "Tour Hassan",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "hassan tower",
+      "sma3a hassan",
+      "tour hassan"
+     ],
+     "description": "La tour Hassan est une tour emblématique de Rabat, capitale du Maroc, constituant le minaret d'une mosquée du XIIe siècle inachevée.",
+     "description_en": "Hassan Tower or Tour Hassan is the minaret of an incomplete mosque in Rabat, Morocco. It was commissioned by Abu Yusuf Yaqub al-Mansur, the third caliph of the Almohad Caliphate, near the end of the 12th century.",
+     "lat": 34.02417,
+     "lon": -6.82278,
+     "url": "https://fr.wikipedia.org/wiki/Tour_Hassan",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Mausolée Mohammed V",
+     "category": "historic",
+     "minutes": 30,
+     "aliases": [
+      "mausolee",
+      "mausolee mohammed v",
+      "mausolee mohammed-v",
+      "mausoleum of mohammed v"
+     ],
+     "description": "Le mausolée Mohammed-V est un tombeau royal situé à Rabat, capitale du Maroc. Il se trouve sur l'esplanade de la tour Hassan et en surplomb de l'embouchure du fleuve Bouregreg. Le mausolée abrite les tombes du roi Mohammed V — ex-sultan Sidi Mohammed ben Youssef — et de ses fils, le prince Moulay Abdallah et le roi Hassan II.",
+     "description_en": "The Mausoleum of Mohammed V is a mausoleum located across from the Hassan Tower in Rabat, Morocco. It contains the tombs of the Moroccan king Mohammed V and his two sons, late King Hassan II and Prince Abdallah.",
+     "lat": 34.0226139,
+     "lon": -6.8219472,
+     "url": "https://fr.wikipedia.org/wiki/Mausolée_Mohammed-V",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Kasbah des Oudayas",
+     "category": "historic",
+     "minutes": 75,
+     "aliases": [
+      "casbah des oudaias",
+      "casbah des oudayas",
+      "kasbah des oudayas",
+      "kasbah of the udayas",
+      "loudaya",
+      "oudaias",
+      "oudayas"
+     ],
+     "description": "La kasbah des Oudaya(s), ou Oudaïa(s) est un ancien camp militaire fortifié bâti au XIIe siècle par les almohades à Rabat, capitale administrative du Maroc et classé au patrimoine mondial de l'Unesco depuis 2012 Ancien fief fortifié des Pirates et corsaires de Salé, on y trouve également un des premiers palais bâti par la dynastie royale actuelle des Alaouites.",
+     "description_en": "The Kasbah of the Udayas, also spelled Kasbah of the Oudaias or of the Oudayas, is a kasbah (citadel) in Rabat, Morocco. It is located on a hill at the mouth of the Bou Regreg opposite Salé, and adjacent to the Medina quarter of Rabat. It is listed, along with other sites in Rabat, as a UNESCO World Heritage Site.",
+     "lat": 34.031808,
+     "lon": -6.836097,
+     "url": "https://fr.wikipedia.org/wiki/Kasbah_des_Oudayas",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Chellah",
+     "category": "historic",
+     "minutes": 75,
+     "aliases": [
+      "chella",
+      "chellah"
+     ],
+     "description": "Le Chellah, est le site d'une nécropole mérinide située sur l'emplacement d'une cité antique, dans l'actuelle ville de Rabat, au Maroc, à environ 200 m du rempart almohade.",
+     "description_en": "The Chellah or Shalla is a medieval fortified necropolis and ancient archeological site in Rabat, Morocco, located on the south (left) side of the Bou Regreg estuary. The earliest evidence of the site's occupation suggests that the Phoenicians established a trading emporium here in the first millennium BC.",
+     "lat": 34.00666667,
+     "lon": -6.82027778,
+     "url": "https://fr.wikipedia.org/wiki/Chellah",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Musée Mohammed VI d'art moderne et contemporain",
+     "category": "museum",
+     "minutes": 90,
+     "aliases": [
+      "mohammed vi museum of modern and contemporary art",
+      "musee d'art moderne",
+      "musee mohammed vi",
+      "musee mohammed vi d'art moderne et contemporain",
+      "musee mohammed-vi d'art moderne et contemporain"
+     ],
+     "description": "Le musée Mohammed VI d'art moderne et contemporain (MMVI) présente quatre cents œuvres d'artistes marocains, établis au Maroc ou à l'étranger, des XXe et XXIe siècles. Il est le premier musée du Maroc indépendant consacré à l'art moderne national, et le premier grand musée national construit au Maroc depuis l'Indépendance.",
+     "description_en": "The Mohammed VI Museum of Modern and Contemporary Art, abbreviated MMVI, is a contemporary and modern art museum in Rabat, Morocco which opened in 2014. It is one of fourteen museums of the National Foundation of Museums of Morocco. The museum curates modern and contemporary Moroccan and international art.",
+     "lat": 34.016122,
+     "lon": -6.832874,
+     "url": "https://fr.wikipedia.org/wiki/Musée_Mohammed_VI_d'art_moderne_et_contemporain",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Musée de l'Histoire et des Civilisations",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "musee archeologique",
+      "musee de l'histoire et des civilisations",
+      "museum of history and civilizations",
+      "rabat archaeological museum"
+     ],
+     "description": "Le musée de l'Histoire et des Civilisations anciennement musée archéologique de Rabat est un musée marocain situé dans la ville de Rabat, capitale du pays.",
+     "description_en": "The Museum of History and Civilizations is a national archaeological museum in Rabat, capital of Morocco. Open since 1932, its known for holding the most extensive collection of archaeological artefacts found in the kingdom, most notably a bust of the famous Amazigh king Juba II.",
+     "lat": 34.01361111,
+     "lon": -6.83138889,
+     "url": "https://fr.wikipedia.org/wiki/Musée_de_l'Histoire_et_des_Civilisations_de_Rabat",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Jardin zoologique de Rabat",
+     "category": "zoo",
+     "minutes": 150,
+     "aliases": [
+      "jardin zoologique de rabat",
+      "rabat zoo",
+      "zoo",
+      "zoo de rabat"
+     ],
+     "description": "Le jardin zoologique de Rabat, plus couramment appelé le zoo de Rabat, est un parc zoologique national situé à Rabat, la capitale du Maroc. Le jardin zoologique de Rabat détient le plus grand nombre (quarante spécimens en octobre 2024) de Lions de l'Atlas en captivité.",
+     "description_en": "Rabat Zoo (Arabic: حَدِيْقَة ٱلْحَيْوَانَات بِٱلرِّبَاط, romanized: Ḥadīqat al-Ḥaywānāt bir-Ribāṭ (\"Zoological Garden in Rabat\"), ٱلْحَدِيْقَة ٱلْوَطَنِيَّة لِلْحَيْوَانَات بِٱلرِّبَاط (\"The National Park for Animals in Rabat\"); French: Jardin Zoologique de Rabat), formerly known as \"Temara Zoo\", is a zoological park near Rabat in Morocco that was established in 1973.",
+     "lat": 33.95548,
+     "lon": -6.894258,
+     "url": "https://fr.wikipedia.org/wiki/Jardin_zoologique_national_de_Rabat",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Jardins exotiques de Bouknadel",
+     "category": "garden",
+     "minutes": 75,
+     "aliases": [
+      "bouknadel",
+      "jardins exotiques",
+      "jardins exotiques de bouknadel"
+     ],
+     "description": "Des jardins au nord de Salé où l'on traverse, par petits sentiers et passerelles, des ambiances végétales de plusieurs régions du monde. Une sortie agréable avec des enfants.",
+     "description_en": null,
+     "lat": 34.0952155,
+     "lon": -6.7665506,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Médina de Rabat",
+     "category": "market",
+     "minutes": 75,
+     "aliases": [
+      "medina de rabat"
+     ],
+     "description": "Une médina à taille humaine, aux rues droites et calmes. La rue des Consuls est la plus connue pour les tapis et l'artisanat.",
+     "description_en": null,
+     "lat": 34.02416667,
+     "lon": -6.82277778,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Jardin d'essais botaniques",
+     "category": "garden",
+     "minutes": 45,
+     "aliases": [
+      "jardin d'essais",
+      "jardin d'essais botaniques",
+      "jardin d'essais botaniques de rabat"
+     ],
+     "description": "Un jardin du début du XXe siècle, à l'Agdal, avec des plantes du monde entier et de grandes allées ombragées.",
+     "description_en": null,
+     "lat": 34.008263,
+     "lon": -6.845872,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "fes": {
+   "region": "centre-nord, entre Rif et Moyen Atlas",
+   "cost": 0.95,
+   "hook": "la plus grande médina médiévale et l'artisanat le plus vivant",
+   "summary": "Fès est la plus ancienne des villes impériales et la capitale spirituelle du pays. Sa médina, Fès el-Bali, est un immense labyrinthe piéton classé à l'UNESCO, avec médersas, tanneries et ateliers d'artisans. On y trouve l'université Al Quaraouiyine, fondée au IXe siècle.",
+   "ideal": "l'histoire, l'artisanat, la photographie et la gastronomie traditionnelle",
+   "days": "2 à 3 jours",
+   "food": [
+    "pastilla au pigeon ou au poulet, grande spécialité fassie",
+    "harira",
+    "khlii (viande séchée) aux œufs",
+    "kaab el ghzal"
+   ],
+   "areas": [
+    "Fès el-Bali, près de Bab Boujloud ou de R'cif : riads au cœur de la médina",
+    "Ville nouvelle : hôtels modernes, proche de la gare",
+    "Batha : bon compromis entre calme et accès aux taxis"
+   ],
+   "tips": [
+    "Prenez un guide officiel pour la première demi-journée : on se perd vite dans la médina.",
+    "Les tanneries se voient depuis les terrasses des boutiques : l'entrée est souvent « offerte » contre un passage au magasin, sans obligation d'achat.",
+    "Les non-musulmans peuvent visiter les médersas, mais pas les salles de prière.",
+    "Portez de bonnes chaussures : pavés et pentes."
+   ],
+   "shopping": [
+    "cuir près de la tannerie Chouara",
+    "poterie bleue de Fès",
+    "cuivre place Seffarine",
+    "tissus et brocarts"
+   ],
+   "family": [
+    "jardin Jnan Sbil",
+    "ateliers de poterie",
+    "excursion à Ifrane pour la forêt et les singes"
+   ],
+   "night": "Plutôt calme : dîner en riad, terrasses de Bab Boujloud, cafés de la ville nouvelle.",
+   "trips": [
+    "Meknès et Volubilis",
+    "Ifrane et la forêt de cèdres d'Azrou",
+    "Sefrou"
+   ],
+   "sites": [
+    {
+     "name": "Médina de Fès el-Bali",
+     "category": "historic",
+     "minutes": 180,
+     "aliases": [
+      "fes el bali",
+      "fes el-bali",
+      "medina de fes",
+      "medina de fes el-bali"
+     ],
+     "description": "La médina de Fès est une médina marocaine, cœur historique de Fès, inscrite depuis 1981 au patrimoine mondial de l'Unesco. Fès el-Bali est le plus vieux quartier de Fès, fondé entre 789 et 808 par les Idrissides.",
+     "description_en": null,
+     "lat": 34.0611,
+     "lon": -4.9778,
+     "url": "https://fr.wikipedia.org/wiki/Médina_de_Fès",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Mosquée et université Al Quaraouiyine",
+     "category": "historic",
+     "minutes": 30,
+     "aliases": [
+      "al quaraouiyine",
+      "karaouiyine",
+      "karawiyine",
+      "mosquee et universite al quaraouiyine",
+      "qarawiyyin",
+      "quaraouiyine",
+      "university of al-qarawiyyin"
+     ],
+     "description": "Fondée au IXe siècle, elle est souvent présentée comme la plus ancienne université du monde encore en activité. L'intérieur de la mosquée est réservé aux musulmans, mais on aperçoit la cour depuis les portes de la médina.",
+     "description_en": "The University of al-Qarawiyyin, also written Al-Karaouine or Al Quaraouiyine, is a university located in Fez, Morocco. It was founded as a mosque by Fatima al-Fihri in 857–859 and subsequently became one of the leading spiritual and educational centers of the Islamic Golden Age.",
+     "lat": 34.0648232,
+     "lon": -4.9732969,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Médersa Bou Inania",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "bou inania",
+      "bou inania madrasa",
+      "medersa bou inania",
+      "medersa bou inania de fes"
+     ],
+     "description": "La médersa Bou 'Inania est une médersa édifiée à Fès au Maroc entre 1350 et 1355 pour le sultan Abou 'Inan Faris (r. 1348-1359), soit sous la dynastie des Mérinides.",
+     "description_en": "The Bou Inania Madrasa or Bu 'Inaniya Madrasa is a madrasa in Fez, Morocco, built in 1350–55 by the Marinid sultan Abu Inan Faris. It is the only madrasa in Morocco which also functioned as a congregational mosque. It is widely acknowledged as a high point of Marinid architecture and of historic Moroccan architecture generally.",
+     "lat": 34.06194,
+     "lon": -4.98278,
+     "url": "https://fr.wikipedia.org/wiki/Médersa_Bou_Inania_de_Fès",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Médersa Al-Attarine",
+     "category": "historic",
+     "minutes": 30,
+     "aliases": [
+      "al-attarine madrasa",
+      "attarine",
+      "medersa al-attarine",
+      "medersa attarine"
+     ],
+     "description": "La médersa Attarine est une ancienne école coranique de Fès, au Maroc. Cette médersa fut construite entre 1323 et 1325 par le sultan mérinide Abou Saîd Othman. Elle fut nommée d'après le souk de parfums et d'épices attenant : le souk el-Attarine. Elle se situe à proximité de la Quaraouiyine.",
+     "description_en": "The Al-Attarine Madrasa or Medersa al-Attarine is a madrasa in Fez, Morocco, near the Al-Qarawiyyin Mosque. It was built by the Marinid sultan Uthman II Abu Said (r. 1310–1331) between 1323 and 1325. The madrasa takes its name from the Souk al-Attarine, the spice and perfume market.",
+     "lat": 34.065128,
+     "lon": -4.973514,
+     "url": "https://fr.wikipedia.org/wiki/Médersa_Attarine",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Tannerie Chouara",
+     "category": "attraction",
+     "minutes": 45,
+     "aliases": [
+      "chouara",
+      "dar dbagh",
+      "tannerie",
+      "tannerie chouara",
+      "tanneries"
+     ],
+     "description": "La plus grande et la plus connue des tanneries traditionnelles de Fès. Les peaux y sont trempées et teintes à la main dans des cuves en pierre. On observe le travail depuis les terrasses des boutiques de cuir voisines.",
+     "description_en": null,
+     "lat": 34.0639481,
+     "lon": -4.976299,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Bab Boujloud (porte bleue)",
+     "category": "historic",
+     "minutes": 20,
+     "aliases": [
+      "bab bou jeloud",
+      "bab boujloud",
+      "blue gate",
+      "porte bleue"
+     ],
+     "description": "Bab Boujloud ou porte de Bou Jeloud est une des portes de l'ancienne Medina de Fès (Fès el-Bali). C’est l’un des symboles de la ville et de tout le pays. Faisant partie de la médina de Fès, elle est inscrite au patrimoine mondial de l’UNESCO depuis 1981.",
+     "description_en": "Bab Bou Jeloud (also spelled Bab Boujeloud or Bab Boujloud) is an ornate city gate in Fes el Bali, the old city of Fez, Morocco. The current gate was built by the French colonial administration in 1913 to serve as the grand entrance to the old city.",
+     "lat": 34.06267,
+     "lon": -4.984141,
+     "url": "https://fr.wikipedia.org/wiki/Bab_Boujloud",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Musée Dar Batha",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "batha",
+      "dar batha",
+      "musee dar batha",
+      "musee du batha"
+     ],
+     "description": "Le musée du Batha est un musée ethnographique marocain créé à Fès en 1915, au début du protectorat français au Maroc et au sein du palais du même nom à l'architecture hispano-mauresque, préalablement construit sous les règnes des sultans Moulay Hassan Ier (1873-1894) et Moulay Abdelaziz (1894-1908). - Conservateurs : 1927-1946…",
+     "description_en": "Dar Batḥa, or Qasr al-Batḥa, is a former royal palace and present-day museum in Fez, Morocco. The palace was commissioned by the Alawi sultan Hassan I in the late 19th century and finished under his successor Abdelaziz.",
+     "lat": 34.06058333,
+     "lon": -4.98272222,
+     "url": "https://fr.wikipedia.org/wiki/Musée_du_Batha",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Jardin Jnan Sbil",
+     "category": "garden",
+     "minutes": 45,
+     "aliases": [
+      "jardin jnan sbil",
+      "jnan sbil"
+     ],
+     "description": "Un grand jardin public historique entre Fès el-Bali et Fès Jdid, avec palmiers, bambous, fontaines et bassins. C'est une pause fraîche et calme après la médina.",
+     "description_en": null,
+     "lat": 34.05856,
+     "lon": -4.98784,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Mellah de Fès",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "mellah de fes"
+     ],
+     "description": "L'ancien quartier juif de Fès, voisin du palais royal, reconnaissable à ses maisons à balcons en bois. On y visite la synagogue Ibn Danan et le cimetière juif.",
+     "description_en": null,
+     "lat": 34.0520252,
+     "lon": -4.9915668,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Tombeaux des Mérinides (point de vue)",
+     "category": "viewpoint",
+     "minutes": 45,
+     "aliases": [
+      "merinides",
+      "tombeaux des merinides",
+      "tombeaux merinides"
+     ],
+     "description": "Les ruines d'une nécropole de la dynastie mérinide, sur une colline au nord de la médina. On y vient surtout pour le panorama sur tout Fès, en particulier au coucher du soleil.",
+     "description_en": null,
+     "lat": 34.06981,
+     "lon": -4.97941,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Musée Nejjarine",
+     "category": "museum",
+     "minutes": 45,
+     "aliases": [
+      "musee nejjarine",
+      "musee nejjarine des arts et metiers du bois",
+      "nejjarine"
+     ],
+     "description": "Un ancien fondouk du XVIIIe siècle restauré, consacré aux arts et métiers du bois. La cour, les galeries sculptées et la terrasse valent autant la visite que la collection.",
+     "description_en": null,
+     "lat": 34.0648059,
+     "lon": -4.9757454,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Portes du Palais royal de Fès",
+     "category": "historic",
+     "minutes": 20,
+     "aliases": [
+      "dar el makhzen",
+      "palais royal de fes",
+      "portes du palais royal de fes"
+     ],
+     "description": "Les grandes portes en laiton doré et zellige du palais royal, à Fès Jdid. Le palais ne se visite pas, mais ses portes sont l'une des photos classiques de la ville.",
+     "description_en": null,
+     "lat": 34.0553008,
+     "lon": -4.9939343,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "tanger": {
+   "region": "détroit de Gibraltar",
+   "cost": 1.05,
+   "hook": "la porte de l'Afrique, entre Atlantique et Méditerranée",
+   "summary": "Tanger est une ville portuaire où se rencontrent l'Atlantique et la Méditerranée, à une quinzaine de kilomètres de l'Espagne. Kasbah, cafés mythiques, cap Spartel et longues plages font son charme. Le train à grande vitesse Al Boraq la relie à Rabat et Casablanca.",
+   "ideal": "les week-ends, la mer, les paysages et l'ambiance littéraire et artistique",
+   "days": "2 à 3 jours",
+   "food": [
+    "poissons et fritures près du port",
+    "bissara, soupe de fèves",
+    "kalinté, flan de pois chiches vendu dans la rue",
+    "thé à la menthe au café Hafa"
+   ],
+   "areas": [
+    "Kasbah et médina : vues et maisons d'hôtes",
+    "Centre / boulevard Pasteur : pratique",
+    "Malabata et la corniche : hôtels face à la baie"
+   ],
+   "tips": [
+    "Regroupez cap Spartel et grottes d'Hercule en une demi-journée, en taxi.",
+    "Le café Hafa est idéal au coucher du soleil.",
+    "Le vent d'est (chergui) peut être fort : prévoyez une veste même en été."
+   ],
+   "shopping": [
+    "Petit Socco et ruelles de la médina",
+    "marché du Grand Socco, avec les paysannes du Rif"
+   ],
+   "family": [
+    "plages de la baie",
+    "parc Perdicaris (Rmilat)",
+    "grottes d'Hercule"
+   ],
+   "night": "Corniche, marina et cafés du centre jusque tard en été.",
+   "trips": [
+    "Asilah",
+    "Chefchaouen",
+    "Tétouan et les plages de M'diq"
+   ],
+   "sites": [
+    {
+     "name": "Cap Spartel",
+     "category": "viewpoint",
+     "minutes": 60,
+     "aliases": [
+      "cap spartel",
+      "cape spartel",
+      "spartel"
+     ],
+     "description": "Le cap Spartel ou ras Spartel est un promontoire de la côte du Maroc, situé à l'entrée sud du détroit de Gibraltar, à 14 kilomètres à l'ouest de Tanger. Face au cap Spartel, à 44 km au nord, le cap Trafalgar marque l'entrée nord du détroit, sur la côte espagnole.",
+     "description_en": "Cape Spartel is a promontory in Morocco about 300 metres (980 ft) above sea level at the entrance to the Strait of Gibraltar, 12 km west of Tangier. It is the northwesternmost point of the African continent. Below the cape are the Caves of Hercules.",
+     "lat": 35.800556,
+     "lon": -5.906111,
+     "url": "https://fr.wikipedia.org/wiki/Cap_Spartel",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Grottes d'Hercule",
+     "category": "attraction",
+     "minutes": 60,
+     "aliases": [
+      "caves of hercules",
+      "grotte d'hercule",
+      "grottes d'hercule",
+      "hercule"
+     ],
+     "description": "Les grottes d'Hercule sont des cavernes naturelles situées à 14 km à l’ouest de Tanger, au Maroc, à l'entrée atlantique du détroit de Gibraltar.",
+     "description_en": "The Caves of Hercules is an archaeological cave complex located in Cape Spartel, Morocco.",
+     "lat": 35.76027778,
+     "lon": -5.93916667,
+     "url": "https://fr.wikipedia.org/wiki/Grottes_d'Hercule_(Tanger)",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Kasbah de Tanger",
+     "category": "historic",
+     "minutes": 75,
+     "aliases": [
+      "casbah de tanger",
+      "kasbah de tanger"
+     ],
+     "description": "La partie haute et fortifiée de la médina, avec ses ruelles blanches, l'ancien palais du sultan et des vues sur le détroit de Gibraltar.",
+     "description_en": null,
+     "lat": 35.7887531,
+     "lon": -5.8134345,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Grand Socco",
+     "category": "attraction",
+     "minutes": 30,
+     "aliases": [
+      "grand socco",
+      "place du 9 avril"
+     ],
+     "description": "La grande place ronde qui sépare la médina de la ville nouvelle, avec sa fontaine, ses terrasses et le cinéma Rif. Officiellement, elle s'appelle place du 9-Avril-1947.",
+     "description_en": null,
+     "lat": 35.7843019,
+     "lon": -5.8130908,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Petit Socco",
+     "category": "attraction",
+     "minutes": 30,
+     "aliases": [
+      "petit socco",
+      "souk dakhel"
+     ],
+     "description": "Une petite place au cœur de la médina, bordée de cafés historiques. Elle fut très fréquentée par les écrivains et les artistes à l'époque de la zone internationale.",
+     "description_en": null,
+     "lat": 35.7855594,
+     "lon": -5.8103669,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Café Hafa",
+     "category": "cafe",
+     "minutes": 60,
+     "aliases": [
+      "cafe hafa",
+      "hafa"
+     ],
+     "description": "Le Café Hafa est un café mythique situé à Tanger, au Maroc, au sommet d'une falaise surplombant la baie de Tanger. Il a ouvert en 1921 et a été visité par de nombreux écrivains et chanteurs.",
+     "description_en": "Café Hafa is a cafe in Tangier, Morocco, located along the cliff top overlooking the Bay of Tangier. Opened in 1921, the cafe still maintains its original decor with multiple levels of terrace seating, facing the Strait of Gibraltar with Tarifa, Spain visible in the distance.",
+     "lat": 35.7900683,
+     "lon": -5.8213903,
+     "url": "https://fr.wikipedia.org/wiki/Café_Hafa",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Musée de la Kasbah",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "musee d'al kasbah",
+      "musee de la kasbah"
+     ],
+     "description": "Le musée d'Al Kasbah ou Musée la Kasbah des cultures méditerranéennes est un site patrimonial de la ville de Tanger, au Maroc, abritant un musée archéologique et ethnographique.",
+     "description_en": null,
+     "lat": 35.7882006,
+     "lon": -5.8123369,
+     "url": "https://fr.wikipedia.org/wiki/Musée_d'Al_Kasbah",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Légation américaine",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "american legation, tangier",
+      "legation",
+      "legation americaine",
+      "legation americaine de tanger"
+     ],
+     "description": "Une ancienne représentation diplomatique des États-Unis dans la médina, offerte par le sultan en 1821. Elle abrite aujourd'hui un musée et un centre culturel, avec une salle consacrée à l'écrivain Paul Bowles.",
+     "description_en": "The Tangier American Legation, officially the Tangier American Legation Institute for Moroccan Studies (TALIMS), is a building in the medina of Tangier, Morocco, that formerly housed the United States diplomatic mission to Morocco. It was the first American public property abroad and is the only U.S.",
+     "lat": 35.78386278,
+     "lon": -5.81088417,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Église Saint-Andrew",
+     "category": "historic",
+     "minutes": 30,
+     "aliases": [
+      "eglise saint-andrew",
+      "eglise saint-andrew de tanger",
+      "saint andrew"
+     ],
+     "description": "Une église anglicane du début du XXe siècle, à côté du Grand Socco. Son architecture mêle style anglais et décor mauresque, et son jardin est très paisible.",
+     "description_en": null,
+     "lat": 35.783564,
+     "lon": -5.8146243,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Parc Perdicaris (Rmilat)",
+     "category": "park",
+     "minutes": 90,
+     "aliases": [
+      "parc perdicaris",
+      "perdicaris",
+      "rmilat"
+     ],
+     "description": "Un grand parc boisé d'eucalyptus et de pins sur la route du cap Spartel, avec des sentiers et de belles vues sur le détroit. Très apprécié des familles le week-end.",
+     "description_en": null,
+     "lat": 35.7855805,
+     "lon": -5.8946242,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Gran Teatro Cervantes",
+     "category": "historic",
+     "minutes": 15,
+     "aliases": [
+      "gran teatro cervantes",
+      "teatro cervantes"
+     ],
+     "description": "Un théâtre espagnol inauguré en 1913, célèbre pour sa façade Art nouveau en céramique. Il se regarde surtout de l'extérieur.",
+     "description_en": null,
+     "lat": 35.7820047,
+     "lon": -5.8107017,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "chefchaouen": {
+   "region": "montagnes du Rif",
+   "cost": 0.9,
+   "hook": "la ville bleue, au calme dans la montagne",
+   "summary": "Chefchaouen, la « ville bleue », est accrochée aux montagnes du Rif. Ses ruelles peintes en bleu, sa place animée et la nature toute proche en font une étape paisible et très photogénique.",
+   "ideal": "les couples, la photographie, la randonnée et le repos",
+   "days": "1 à 2 jours",
+   "food": [
+    "fromage de chèvre local (jben)",
+    "tajine de chèvre",
+    "bissara",
+    "miel et huile d'olive du Rif"
+   ],
+   "areas": [
+    "Médina : maisons d'hôtes bleues, ambiance",
+    "Autour de la place Outa el Hammam : central, plus animé",
+    "Hauteurs de la ville : calme et panoramas"
+   ],
+   "tips": [
+    "Photographiez les ruelles tôt le matin, avant l'arrivée des groupes.",
+    "Prévoyez des chaussures confortables : la ville est en pente.",
+    "Les nuits sont fraîches, même au printemps.",
+    "Demandez avant de photographier les habitants."
+   ],
+   "shopping": [
+    "couvertures et tissages du Rif",
+    "savons et huiles artisanales",
+    "chapeaux de paille à pompons"
+   ],
+   "family": [
+    "source de Ras El Ma",
+    "kasbah et son jardin",
+    "balade facile vers la mosquée espagnole (panorama)"
+   ],
+   "night": "Très calme : dîner sur la place et thé en terrasse.",
+   "trips": [
+    "cascades d'Akchour et Pont de Dieu",
+    "Tétouan",
+    "Tanger"
+   ],
+   "sites": [
+    {
+     "name": "Médina bleue de Chefchaouen",
+     "category": "historic",
+     "minutes": 120,
+     "aliases": [
+      "medina bleue",
+      "medina bleue de chefchaouen",
+      "medina de chefchaouen",
+      "ruelles bleues"
+     ],
+     "description": "Des ruelles, des escaliers et des portes peints dans toutes les nuances de bleu, entre boutiques d'artisans et petites places. C'est la visite principale de la ville : on s'y promène sans itinéraire précis.",
+     "description_en": null,
+     "lat": 35.16881,
+     "lon": -5.26176,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Kasbah de Chefchaouen",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "kasbah de chefchaouen"
+     ],
+     "description": "Une petite forteresse de terre ocre fondée au XVe siècle, sur la place principale. Elle abrite un jardin, un musée ethnographique et une tour avec vue sur la médina.",
+     "description_en": null,
+     "lat": 35.16881,
+     "lon": -5.26176,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Place Outa el Hammam",
+     "category": "attraction",
+     "minutes": 45,
+     "aliases": [
+      "outa el hammam",
+      "outa hammam",
+      "place outa el hammam"
+     ],
+     "description": "La place centrale de la médina, bordée de cafés, de la kasbah et de la Grande Mosquée au minaret octogonal. L'endroit idéal pour un thé en fin de journée.",
+     "description_en": null,
+     "lat": 35.16881,
+     "lon": -5.26176,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Ras El Ma (source et lavoirs)",
+     "category": "attraction",
+     "minutes": 45,
+     "aliases": [
+      "ras el ma",
+      "ras elma",
+      "ras lma"
+     ],
+     "description": "La source qui alimente la ville, à la sortie est de la médina, avec ses lavoirs et ses petites cascades. Point de départ de la montée vers la mosquée espagnole et son panorama.",
+     "description_en": null,
+     "lat": 35.163165,
+     "lon": -5.267203,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Parc national de Talassemtane",
+     "category": "park",
+     "minutes": 240,
+     "aliases": [
+      "parc national de talassemtane",
+      "talassemtane",
+      "talassemtane national park"
+     ],
+     "description": "Le parc national de Talassemtane s'étend sur la dorsale calcaire dans le Rif centro-occidental, au Maroc septentrional, sur une superficie de 58 950 ha.",
+     "description_en": "Talassemtane National Park is a national park in the Rif region of northern Morocco. It is part of the Intercontinental Biosphere Reserve of the Mediterranean.",
+     "lat": 35.1827795,
+     "lon": -5.2352308,
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Talassemtane",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Cascades d'Akchour",
+     "category": "attraction",
+     "minutes": 240,
+     "aliases": [
+      "akchour",
+      "cascade d'akchour",
+      "cascades d'akchour",
+      "pont de dieu"
+     ],
+     "description": "Une randonnée très connue du parc de Talassemtane, à une trentaine de kilomètres de Chefchaouen. Le sentier suit une rivière aux eaux claires vers des cascades et une arche naturelle appelée Pont de Dieu.",
+     "description_en": null,
+     "lat": 35.2426399,
+     "lon": -5.1818629,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "essaouira": {
+   "region": "côte atlantique",
+   "cost": 1.0,
+   "hook": "une médina fortifiée face à l'océan, du vent et de la musique gnaoua",
+   "summary": "Essaouira, l'ancienne Mogador, est une ville fortifiée au bord de l'Atlantique. Sa médina du XVIIIe siècle, classée à l'UNESCO, se visite tranquillement à pied. Le vent régulier attire kitesurfeurs et véliplanchistes, et garde des températures douces toute l'année.",
+   "ideal": "le repos, les sports de glisse, les artistes et les familles",
+   "days": "2 jours",
+   "food": [
+    "sardines et poissons grillés près du port",
+    "tajine de poisson",
+    "amlou (amandes, huile d'argan et miel)"
+   ],
+   "areas": [
+    "Médina : riads et tout à pied",
+    "Front de mer : hôtels avec vue",
+    "Diabat et Ghazoua : au calme, proche des spots de glisse"
+   ],
+   "tips": [
+    "Emportez un coupe-vent en toute saison.",
+    "Au port, choisissez votre poisson et faites confirmer le prix total avant la cuisson.",
+    "Pour se baigner, préférez les jours sans vent ; l'eau reste fraîche."
+   ],
+   "shopping": [
+    "marqueterie en bois de thuya",
+    "huile d'argan de coopératives",
+    "bijoux en argent et peintures d'artistes locaux"
+   ],
+   "family": [
+    "grande plage plate",
+    "balade à cheval ou à dromadaire",
+    "remparts et canons de la Skala"
+   ],
+   "night": "Cafés-concerts gnaoua et terrasses de la médina ; très animé pendant le festival Gnaoua, en début d'été.",
+   "trips": [
+    "Sidi Kaouki",
+    "coopératives d'argan",
+    "Marrakech"
+   ],
+   "sites": [
+    {
+     "name": "Médina d'Essaouira",
+     "category": "historic",
+     "minutes": 120,
+     "aliases": [
+      "medina d'essaouira",
+      "medina of essaouira"
+     ],
+     "description": "Une médina fortifiée du XVIIIe siècle, au plan étonnamment régulier, classée au patrimoine mondial de l'UNESCO. Murs blancs, volets bleus, galeries et ateliers de marqueterie se visitent tranquillement à pied.",
+     "description_en": "The Medina of Essaouira, formerly Mogador, is a Medina quarter in Essaouira, Morocco. It was designated by the UNESCO as a World Heritage Site in 2001.",
+     "lat": 31.51667,
+     "lon": -9.76917,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Skala de la Kasbah (remparts)",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "remparts d'essaouira",
+      "skala",
+      "skala de la kasbah"
+     ],
+     "description": "Une longue plateforme d'artillerie face à l'océan, avec ses vieux canons de bronze. Au pied des remparts travaillent les marqueteurs du bois de thuya.",
+     "description_en": null,
+     "lat": 31.5126875,
+     "lon": -9.7726463,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Port d'Essaouira",
+     "category": "attraction",
+     "minutes": 45,
+     "aliases": [
+      "port d'essaouira"
+     ],
+     "description": "Un port de pêche actif avec ses barques bleues, ses chantiers en bois et ses mouettes. La tour de la Skala du port offre la vue la plus célèbre sur la médina.",
+     "description_en": null,
+     "lat": 31.509008,
+     "lon": -9.77427,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Îles de Mogador (vue depuis la plage)",
+     "category": "attraction",
+     "minutes": 20,
+     "aliases": [
+      "ile de mogador",
+      "iles de mogador",
+      "iles purpuraires"
+     ],
+     "description": "Les îles Purpuraires (du latin purpura, nom de la couleur pourpre) forment un archipel à quelques centaines de mètres du rivage de la ville d'Essaouira au Maroc. L'archipel est constitué de deux îles et de minuscules îlots très proches de la côte.",
+     "description_en": "Iles Purpuraires are a set of small islands off the western coast of Morocco at the bay located at Essaouira, the largest of which is Mogador Island.",
+     "lat": 31.49722222,
+     "lon": -9.78666667,
+     "url": "https://fr.wikipedia.org/wiki/Îles_Purpuraires",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Plage d'Essaouira",
+     "category": "beach",
+     "minutes": 120,
+     "aliases": [
+      "plage d'essaouira"
+     ],
+     "description": "Une longue baie de sable aux portes de la médina, idéale pour marcher, faire du cheval, du kitesurf ou de la planche à voile. Le vent y est fréquent.",
+     "description_en": null,
+     "lat": 31.4992557,
+     "lon": -9.7641614,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Musée Sidi Mohammed ben Abdellah",
+     "category": "museum",
+     "minutes": 45,
+     "aliases": [
+      "musee sidi mohammed",
+      "musee sidi mohammed ben abdellah",
+      "sidi mohammed ben abdallah museum"
+     ],
+     "description": "Le musée de la ville, installé dans une belle demeure de la médina : bijoux, armes, tapis, instruments de musique gnaoua et objets en bois de thuya.",
+     "description_en": "The Sidi Mohammed ben Abdallah Museum (French: \"Musée Sidi Mohammed ben Abdallah\") is a history museum in the city of Essaouira, Morocco. It was named after the founder of the city, Mohammed ben Abdallah. It is located in a 19th-century mansion, Rue Laâlouj, a central street of the city of Essaouira.",
+     "lat": 31.51388056,
+     "lon": -9.77145,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Bayt Dakira",
+     "category": "museum",
+     "minutes": 45,
+     "aliases": [
+      "bayt dakira"
+     ],
+     "description": "Un espace culturel et historique, dans la médina, consacré à la mémoire juive d'Essaouira et à la cohabitation des communautés. Il comprend une synagogue restaurée.",
+     "description_en": "Bayt Dakira or the House of Memory is a Jewish museum located in the Jewish quarter \"Mellah\" of Essaouira's old medina in Morocco. The museum aims to be a spiritual space dedicated to the Jewish community of the city. It plays an important role in the preservation and valorisation of the Moroccan Jewish memory.",
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Diabat",
+     "category": "beach",
+     "minutes": 90,
+     "aliases": [
+      "diabat"
+     ],
+     "description": "Un petit village au sud d'Essaouira, de l'autre côté de l'oued, connu pour ses dunes, ses balades à cheval et le souvenir du passage de Jimi Hendrix dans la région en 1969.",
+     "description_en": "Diabat is a village in western Morocco near the coast of the Atlantic Ocean about five kilometres south of the city of Essaouira. (Ellingham, 2007) The Bordj El Berod is a ruined watchtower located somewhat south of the mouth of Oued Ksob (Hogan, 2007) near about one kilometre west of Diabat.",
+     "lat": 31.48333333,
+     "lon": -9.76666667,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "agadir": {
+   "region": "Souss, côte atlantique sud",
+   "cost": 1.05,
+   "hook": "la grande plage du Maroc, avec du soleil presque toute l'année",
+   "summary": "Agadir est la grande station balnéaire du Maroc. Reconstruite après le séisme de 1960, elle est moderne et aérée, avec une très longue plage, une promenade et un climat doux même en hiver. C'est aussi une bonne base pour découvrir le Souss et les villages de surf.",
+   "ideal": "les vacances à la plage, les familles, le surf et le golf",
+   "days": "3 à 4 jours",
+   "food": [
+    "poissons grillés au port",
+    "tajine à l'huile d'argan",
+    "amlou",
+    "couscous aux sept légumes"
+   ],
+   "areas": [
+    "Secteur balnéaire / Founty : hôtels et plage à pied",
+    "Marina : appartements et restaurants",
+    "Taghazout : ambiance surf, à une vingtaine de kilomètres"
+   ],
+   "tips": [
+    "Montez à Agadir Oufella en fin d'après-midi pour la vue sur la baie.",
+    "Le Souk El Had est fermé le lundi : allez-y plutôt en semaine le matin.",
+    "Les matinées d'été peuvent être brumeuses : le soleil arrive souvent vers midi."
+   ],
+   "shopping": [
+    "Souk El Had : épices, argan, artisanat",
+    "coopératives d'huile d'argan de la région"
+   ],
+   "family": [
+    "plage surveillée en saison",
+    "Crocoparc",
+    "vallée des Oiseaux"
+   ],
+   "night": "Promenade de la plage et marina, avec cafés, restaurants et clubs.",
+   "trips": [
+    "Taghazout et la Vallée du Paradis",
+    "Taroudant",
+    "parc national de Souss-Massa",
+    "Tiznit et Mirleft"
+   ],
+   "sites": [
+    {
+     "name": "Kasbah d'Agadir Oufella",
+     "category": "viewpoint",
+     "minutes": 60,
+     "aliases": [
+      "agadir oufella",
+      "agadir oufla",
+      "kasbah d'agadir",
+      "kasbah d'agadir oufella",
+      "oufella"
+     ],
+     "description": "Les vestiges d'une forteresse du XVIe siècle sur la colline qui domine la ville, en grande partie détruite par le séisme de 1960 puis restaurée. Le panorama sur la baie, le port et la plage est le plus beau d'Agadir.",
+     "description_en": "The Kasbah of Agadir Oufla is a historical landmark in Agadir, Morocco, that housed the old city of Agadir, much of which was affected by the earthquake that struck the city in 1960. The fort is located on the top of a mountain rising 236 meters above sea level in the north of the town of Agadir, near the current port.",
+     "lat": 30.42944,
+     "lon": -9.62417,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Plage d'Agadir",
+     "category": "beach",
+     "minutes": 150,
+     "aliases": [
+      "corniche d'agadir",
+      "plage d'agadir"
+     ],
+     "description": "Une immense plage de sable fin en arc de cercle, bordée par une promenade piétonne avec cafés et restaurants. La baie est plutôt abritée, ce qui convient bien aux familles.",
+     "description_en": null,
+     "lat": 30.3976117,
+     "lon": -9.6001381,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Souk El Had",
+     "category": "market",
+     "minutes": 90,
+     "aliases": [
+      "souk el had",
+      "souk lhad"
+     ],
+     "description": "L'un des plus grands marchés du Maroc, entouré de murs, avec des milliers d'étals : fruits, épices, vêtements, artisanat. Il est fermé le lundi.",
+     "description_en": null,
+     "lat": 30.4125105,
+     "lon": -9.5797504,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Vallée des Oiseaux",
+     "category": "park",
+     "minutes": 45,
+     "aliases": [
+      "vallee des oiseaux"
+     ],
+     "description": "Un petit parc ombragé entre le centre et la plage, avec volières et quelques animaux. Une promenade courte, agréable avec de jeunes enfants.",
+     "description_en": null,
+     "lat": 30.4196283,
+     "lon": -9.6019903,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Crocoparc",
+     "category": "zoo",
+     "minutes": 120,
+     "aliases": [
+      "croco parc",
+      "crocoparc",
+      "crocoparc agadir"
+     ],
+     "description": "Crocoparc Agadir est le premier parc zoologique de crocodiles au Maroc, ouvert en mai 2015 dans la banlieue d'Agadir. Il abrite 325 crocodiles du Nil (Crocodylus niloticus) au sein d'un jardin botanique s'étendant sur environ 4 hectares.",
+     "description_en": "Crocoparc Agadir is a crocodile zoological park located in the town of Drarga, in the suburbs of Agadir, Morocco. The park opened in May 2015. The park has 325 Nile crocodiles (Crocodylus niloticus) as well as giant tortoises (Centrochelys sulcata), green iguanas, giant pythons, anacondas and marmosets.",
+     "lat": 30.38833333,
+     "lon": -9.48361111,
+     "url": "https://fr.wikipedia.org/wiki/Crocoparc_Agadir",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Taghazout",
+     "category": "beach",
+     "minutes": 180,
+     "aliases": [
+      "taghazout",
+      "taghazoute"
+     ],
+     "description": "Taghazout est une commune rurale de la préfecture d'Agadir Ida-Outanane, dans la région de Souss-Massa, au Maroc. Située sur la côte atlantique, à mi-chemin entre Agadir et le cap Ghir, cette station balnéaire est dotée de belles plages étendues. Elle offre une grande diversité naturelle et des spots de surf réputés.",
+     "description_en": "Taghazout is a small fishing village 19 km (12 mi) north of the city of Agadir in southwestern Morocco. The inhabitants are mostly of Berber origin. Fishing, tourism, and the production of Argan oil are the main source of income.",
+     "lat": 30.533,
+     "lon": -9.7,
+     "url": "https://fr.wikipedia.org/wiki/Taghazout",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Parc national de Souss-Massa",
+     "category": "park",
+     "minutes": 240,
+     "aliases": [
+      "parc national de souss-massa",
+      "souss massa",
+      "souss-massa",
+      "souss-massa national park"
+     ],
+     "description": "Le parc national de Souss-Massa, créé en 1991, se situe au Maroc dans la région de Souss-Massa, entre Agadir et Tiznit (à 60 km au sud d'Agadir et à 40 km au nord de Tiznit). L'entrée du parc de l'Oued Massa est au bout du village de Sidi-Bnazern.",
+     "description_en": "The Souss-Massa National Park (Parc National de Souss-Massa) is a 33,800 hectare national park on the Atlantic coast of Morocco which was created in 1991. It lies between Agadir to the north and Sidi Ifni to the south.",
+     "lat": 30.08333,
+     "lon": -9.66667,
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Souss-Massa",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Marina d'Agadir",
+     "category": "attraction",
+     "minutes": 60,
+     "aliases": [
+      "marina d'agadir"
+     ],
+     "description": "Un port de plaisance moderne au nord de la plage, avec boutiques, restaurants et terrasses face aux bateaux.",
+     "description_en": null,
+     "lat": 30.4250461,
+     "lon": -9.6170696,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Musée du patrimoine amazigh",
+     "category": "museum",
+     "minutes": 45,
+     "aliases": [
+      "musee amazigh",
+      "musee du patrimoine amazigh",
+      "musee du patrimoine amazigh d'agadir"
+     ],
+     "description": "Un petit musée du centre-ville consacré à la culture amazighe du Souss : bijoux, tapis, objets du quotidien et manuscrits.",
+     "description_en": null,
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "meknes": {
+   "region": "centre-nord",
+   "cost": 0.85,
+   "hook": "la ville impériale de Moulay Ismaïl, à deux pas de Volubilis",
+   "summary": "Meknès fut la capitale du sultan Moulay Ismaïl, aux XVIIe et XVIIIe siècles. Ses portes monumentales, ses remparts et ses greniers sont classés à l'UNESCO. Moins touristique que Fès, elle est agréable et abordable, et c'est la meilleure base pour visiter les ruines romaines de Volubilis.",
+   "ideal": "l'histoire, l'archéologie et un budget modéré",
+   "days": "1 à 2 jours",
+   "food": [
+    "olives et huile d'olive de la région",
+    "tajines et brochettes place El Hedim",
+    "kefta de dromadaire dans la médina"
+   ],
+   "areas": [
+    "Médina, près de la place El Hedim : riads",
+    "Ville nouvelle (Hamria) : hôtels et proximité de la gare"
+   ],
+   "tips": [
+    "Visitez Volubilis tôt le matin : il y a peu d'ombre.",
+    "Combinez Volubilis et Moulay Idriss Zerhoun dans la même journée.",
+    "Certains monuments sont parfois fermés pour restauration : renseignez-vous sur place."
+   ],
+   "shopping": [
+    "damasquinage (argent sur métal), spécialité locale",
+    "souks de la médina, peu insistants"
+   ],
+   "family": [
+    "bassin de l'Agdal (Sahrij Souani)",
+    "place El Hedim en fin de journée"
+   ],
+   "night": "Animation familiale sur la place El Hedim ; cafés à Hamria.",
+   "trips": [
+    "Volubilis",
+    "Moulay Idriss Zerhoun",
+    "Fès",
+    "Ifrane"
+   ],
+   "sites": [
+    {
+     "name": "Bab Mansour",
+     "category": "historic",
+     "minutes": 20,
+     "aliases": [
+      "bab mansour",
+      "bab mansour laalej",
+      "bab mansur al-'alj"
+     ],
+     "description": "Bab Mansour el-Aleuj, appelée également la porte du Renégat, Bab el-Mansour ou encore Bab Mansour, est la porte de la ville de Meknès au Maroc la plus importante et la plus remarquable. Elle est située en face de la célèbre place Lahdim.",
+     "description_en": "Bab Mansur al-'Alj or Bab Mansour (also variously spelled as Bab Mansour al-'Ilj, Bab Mansour al-Eulj, Bab el-Mansour, Bab Mansur, etc.) is a monumental gate in the city of Meknes, Morocco.",
+     "lat": 33.89261111,
+     "lon": -5.56463889,
+     "url": "https://fr.wikipedia.org/wiki/Bab_Mansour_el_Aleuj",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Volubilis",
+     "category": "historic",
+     "minutes": 150,
+     "aliases": [
+      "oualili",
+      "volubilis",
+      "walili"
+     ],
+     "description": "Volubilis est le vestige d'une ville romaine construite sur l'ancien site d'une ville punico-berbère, qui fut capitale du royaume de Maurétanie, située sur le plateau de Volubilis dans la plaine du Saïss, dans le Nord marocain, sur les bords de l'oued Rhoumane, rivière de la banlieue de Meknès, non loin de la ville de Moulay Driss Zerhoun.",
+     "description_en": "Volubilis is a partly excavated Amazigh-Roman city in Morocco, situated near the city of Meknes, that may have been the capital of the Kingdom of Mauretania, at least from the time of King Juba II. Before Volubilis, the capital of the kingdom may have been at Gilda.",
+     "lat": 34.073889,
+     "lon": -5.556944,
+     "url": "https://fr.wikipedia.org/wiki/Site_archéologique_de_Volubilis",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Mausolée de Moulay Ismaïl",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "mausolee de moulay ismail",
+      "mausolee moulay ismail",
+      "moulay ismail"
+     ],
+     "description": "Le tombeau du sultan Moulay Ismaïl, bâtisseur de Meknès. Ses cours successives, ses zelliges et ses stucs en font l'un des plus beaux monuments de la ville.",
+     "description_en": null,
+     "lat": 33.8910585,
+     "lon": -5.5627076,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Place El Hedim",
+     "category": "attraction",
+     "minutes": 45,
+     "aliases": [
+      "el hedim",
+      "hedim",
+      "place el hedim",
+      "place el-hedim",
+      "place lahdim"
+     ],
+     "description": "La grande place de Meknès, face à Bab Mansour, entre la médina et la cité impériale. Conteurs, terrasses et marché couvert l'animent en fin de journée.",
+     "description_en": null,
+     "lat": 33.8931482,
+     "lon": -5.5657102,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Moulay Idriss Zerhoun",
+     "category": "historic",
+     "minutes": 90,
+     "aliases": [
+      "moulay idriss",
+      "moulay idriss zerhoun",
+      "zerhoun"
+     ],
+     "description": "Moulay Driss Zerhoun, ou Zerhoun, est une ville de la région de Fès-Meknès, dans le nord du Maroc. Elle s'étend sur deux collines à la base du mont Zerhoun. Elle est célèbre pour être le site du tombeau d'Idris Ier, le premier souverain de la dynastie idrisside, dont la ville tire son nom.",
+     "description_en": "Moulay Idriss, Moulay Driss Zerhoun or simply Zerhoun is a town in Meknes Prefecture, Fès-Meknès region of northern Morocco, spread over two hills at the base of Mount Zerhoun. It is famous for being the site of the tomb of Idris I, the first ruler of the Idrisid dynasty, after whom the town is named.",
+     "lat": 34.05594,
+     "lon": -5.51832,
+     "url": "https://fr.wikipedia.org/wiki/Moulay_Driss_Zerhoun",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Musée Dar Jamaï",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "dar jamai",
+      "musee dar jamai"
+     ],
+     "description": "Un palais de la fin du XIXe siècle, sur la place El Hedim, avec un jardin andalou et des salles décorées.",
+     "description_en": null,
+     "lat": 33.8936583,
+     "lon": -5.5665757,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Médersa Bou Inania de Meknès",
+     "category": "historic",
+     "minutes": 40,
+     "aliases": [
+      "bou inania madrasa",
+      "medersa bou inania de meknes",
+      "medersa de meknes"
+     ],
+     "description": "Une école coranique mérinide du XIVe siècle, au cœur de la médina, avec cour en zellige, stuc et bois de cèdre, et une terrasse sur les toits.",
+     "description_en": "The Bou Inania Madrasa is a historic madrasa (Islamic learning center) in the city of Meknes, Morocco. The building, well-preserved thanks to later restorations, is considered an excellent example of the richly decorated madrasas of the Marinid period.",
+     "lat": 33.895,
+     "lon": -5.5666,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Greniers et écuries de Moulay Ismaïl (Heri es-Souani)",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "greniers et ecuries de moulay ismail",
+      "heri es souani",
+      "heri es-souani",
+      "heri souani",
+      "sahrij souani"
+     ],
+     "description": "D'immenses salles voûtées qui servaient à stocker le grain de la cité impériale, à côté du grand bassin de l'Agdal. Un lieu impressionnant, souvent utilisé pour le cinéma.",
+     "description_en": null,
+     "lat": 33.8807597,
+     "lon": -5.5573327,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "tetouan": {
+   "region": "Rif, près de la Méditerranée",
+   "cost": 0.9,
+   "hook": "une médina andalouse et de belles plages à côté",
+   "summary": "Tétouan, la « colombe blanche », a hérité d'une forte influence andalouse. Sa médina, petite, authentique et très bien conservée, est classée à l'UNESCO. À quelques kilomètres, Martil, Cabo Negro et M'diq offrent de belles plages méditerranéennes.",
+   "ideal": "la culture, l'artisanat et la plage en été",
+   "days": "1 à 2 jours",
+   "food": [
+    "pastilla et cuisine d'influence andalouse",
+    "poissons à Martil et M'diq",
+    "pâtisseries aux amandes"
+   ],
+   "areas": [
+    "Médina et centre : pour la culture",
+    "Martil et M'diq : pour la mer, surtout en été"
+   ],
+   "tips": [
+    "La côte est très fréquentée en juillet et août : réservez tôt.",
+    "L'école des arts et métiers montre le travail des artisans.",
+    "Demandez votre chemin aux commerçants : la médina est petite mais dense."
+   ],
+   "shopping": [
+    "cuir et broderies tétouanaises",
+    "zellige et bois peint"
+   ],
+   "family": [
+    "plages de Martil et de Cabo Negro",
+    "corniche de M'diq"
+   ],
+   "night": "Corniches de Martil et M'diq en été.",
+   "trips": [
+    "Chefchaouen",
+    "M'diq et Cabo Negro",
+    "Tanger"
+   ],
+   "sites": [
+    {
+     "name": "Médina de Tétouan",
+     "category": "historic",
+     "minutes": 150,
+     "aliases": [
+      "medina de tetouan",
+      "medina of tetouan"
+     ],
+     "description": "Une médina compacte et très bien conservée, marquée par l'influence andalouse et classée à l'UNESCO. Ses souks sont organisés par métiers : tanneurs, tisserands, menuisiers.",
+     "description_en": "Tetouan or Tétouan is a city in northern Morocco. It lies along the Martil Valley and is one of the two major ports of Morocco on the Mediterranean Sea, a few miles south of the Strait of Gibraltar, and about 60 kilometres (37 mi) E.S.E. of Tangier. As of 2024, the city has an estimated population of 469,465 inhabitants.",
+     "lat": 35.5710625,
+     "lon": -5.3664659,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Musée archéologique de Tétouan",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "musee archeologique de tetouan",
+      "tetouan archaeological museum"
+     ],
+     "description": "Un musée connu pour ses mosaïques romaines, venues surtout de Lixus, et ses objets du nord du Maroc.",
+     "description_en": "The Tetouan Archaeological Museum in Tétouan is considered one of the most prominent cultural and historical museums in Morocco, as its historical legacy extends back more than a century. It is located in the heart of the city of Tetouan in the northwest of the country.",
+     "lat": 35.57055556,
+     "lon": -5.37027778,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Place Hassan II de Tétouan",
+     "category": "attraction",
+     "minutes": 30,
+     "aliases": [
+      "feddan",
+      "place hassan ii",
+      "place hassan ii de tetouan"
+     ],
+     "description": "La grande place devant le palais royal, à la limite entre la médina et la ville espagnole aux façades blanches.",
+     "description_en": null,
+     "lat": 35.5703779,
+     "lon": -5.3689925,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Plage de Martil",
+     "category": "beach",
+     "minutes": 150,
+     "aliases": [
+      "martil",
+      "plage de martil"
+     ],
+     "description": "Martil est une ville marocaine rifaine située au nord-est de Tétouan, au bord de la mer Méditerranée, dans la région de Tanger-Tétouan-Al Hoceïma. Alors qu'elle faisait partie de la province de Tétouan, elle a été rattachée à la préfecture de M'diq-Fnideq depuis 2010.",
+     "description_en": "Martil is a coastal city in M'diq-Fnideq Prefecture, Tanger-Tetouan-Al Hoceima region, Morocco. It is located on the Mediterranean Sea northeast of Tetouan. The name Martil comes from the Spanish name of Río Martín at the time of the Spanish protectorate of Northern Morocco. To the north is the golfing resort of Cabo Negro.",
+     "lat": 35.616667,
+     "lon": -5.266667,
+     "url": "https://fr.wikipedia.org/wiki/Martil",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "M'diq",
+     "category": "beach",
+     "minutes": 150,
+     "aliases": [
+      "m'diq",
+      "mdiq"
+     ],
+     "description": "M'diq, ou communément appelée Rincón, qui veut dire « coin » ou « recoin » en espagnol, est située dans la préfecture de M'diq-Fnideq (région Tanger-Tétouan). Ses habitants sont les Mdikis. En 2003, sa population était de 60 000 habitants. M'diq est connue pour sa forte attraction touristique durant la période d'été.",
+     "description_en": "M'Diq or Medieq is a Mediterranean town in northern Morocco located between Fnideq and Tétouan. The town is also known under the Spanish name Rincón. It borders Mellaliyine in the south and Allyene in the west. It is the seat of M'diq-Fnideq Prefecture.",
+     "lat": 35.6858,
+     "lon": -5.32528,
+     "url": "https://fr.wikipedia.org/wiki/M'diq",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Cabo Negro",
+     "category": "beach",
+     "minutes": 150,
+     "aliases": [
+      "cabo negro"
+     ],
+     "description": "Cabo Negro est une station balnéaire située sur la côte nord du Maroc, au bord de la Méditerranée, à 10 km au nord-est de Tétouan et à 24 km au sud de l'enclave espagnole de Ceuta. Cabo Negro se situe à une heure de Tanger. Anciennement rattachée à la commune urbaine de Martil, elle fait partie de celle de M'diq depuis 2010.",
+     "description_en": "Cabo Negro, also known as Golf Beach Cabo Negro or Cabo Negro Beach and Golf Resort, is a beach resort in northern Morocco, to the north of Tetouan, southeast of M'Diq, just north of Martil. The club originally had 9 holes, designed in 1978 by M. Cabell and B. Robinson, but has since been expanded into a full golf course.",
+     "lat": 35.67028,
+     "lon": -5.285,
+     "url": "https://fr.wikipedia.org/wiki/Cabo_Negro_(Maroc)",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Site antique de Tamuda",
+     "category": "historic",
+     "minutes": 60,
+     "aliases": [
+      "site antique de tamuda",
+      "tamuda"
+     ],
+     "description": "Tamuda (en berbère : ⵜⴰⵎⵓⴷⴰ (Tamuda), en arabe : تمودة (Tamūda)) est une cité antique de Maurétanie, puis de Maurétanie tingitane. Le site archéologique de Tamuda se situe dans le Nord du Maroc, dans la banlieue de Tétouan, sur la rive droite du fleuve Martil.",
+     "description_en": "Tamuda was an ancient Berber city and military camp in Mauretania Tingitana. It is located 6 km (4 miles) west of the present-day Tetouan in northern Morocco. Stone ruins from the site are found by the south bank of the Martil Valley. It was considered a city in accordance with the rules of urbanization of the time.",
+     "lat": 35.559335,
+     "lon": -5.410901,
+     "url": "https://fr.wikipedia.org/wiki/Tamuda",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "École des beaux-arts de Tétouan",
+     "category": "attraction",
+     "minutes": 30,
+     "aliases": [
+      "beaux arts",
+      "ecole des beaux-arts de tetouan",
+      "ecole nationale des beaux-arts de tetouan"
+     ],
+     "description": "Une école fondée à l'époque espagnole, l'une des grandes écoles d'art du Maroc.",
+     "description_en": null,
+     "lat": 35.5711023,
+     "lon": -5.3835396,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "ouarzazate": {
+   "region": "porte du désert, sud de l'Atlas",
+   "cost": 0.9,
+   "hook": "kasbahs, cinéma et routes du désert",
+   "summary": "Ouarzazate, au sud du Haut Atlas, est la porte du désert et la capitale marocaine du cinéma : de nombreux films y ont été tournés. On la rejoint depuis Marrakech par le col du Tichka. À une trentaine de kilomètres, le ksar d'Aït-ben-Haddou est classé à l'UNESCO.",
+   "ideal": "les road trips, la photographie, l'histoire et le cinéma",
+   "days": "1 à 2 jours",
+   "food": [
+    "tajine berbère",
+    "dattes et amandes de la région",
+    "pain cuit au feu"
+   ],
+   "areas": [
+    "Près de la kasbah de Taourirt : central",
+    "Aït-ben-Haddou : dormir face au ksar",
+    "Palmeraie de Skoura : maisons d'hôtes dans les kasbahs"
+   ],
+   "tips": [
+    "Allez à Aït-ben-Haddou au lever ou au coucher du soleil.",
+    "La route du col du Tichka est sinueuse : comptez environ 4 h depuis Marrakech, et vérifiez la météo en hiver.",
+    "Les nuits d'hiver sont froides."
+   ],
+   "shopping": [
+    "tapis de la région (Taznakht)",
+    "artisanat face à la kasbah de Taourirt"
+   ],
+   "family": [
+    "studios de cinéma et leurs décors",
+    "oasis de Fint"
+   ],
+   "night": "Calme : dîner et ciel étoilé.",
+   "trips": [
+    "Aït-ben-Haddou",
+    "Skoura et la vallée des Roses",
+    "gorges du Dadès",
+    "Zagora"
+   ],
+   "sites": [
+    {
+     "name": "Ksar d'Aït-ben-Haddou",
+     "category": "historic",
+     "minutes": 150,
+     "aliases": [
+      "ait ben haddou",
+      "ait benhaddou",
+      "ait-ben-haddou",
+      "benhaddou",
+      "ksar d'ait-ben-haddou"
+     ],
+     "description": "Le ksar d'Aït-ben-Haddou est un ksar (Ighrem, en chleuh) au Maroc, situé dans la province de Ouarzazate. Il est inscrit sur la liste du patrimoine mondial de l'UNESCO. Pendant le protectorat français, le ksar était surnommé « le Mont-saint-Michel des Chleuhs ».",
+     "description_en": "Aït Benhaddou is a historic ighrem or ksar (fortified village) along the former caravan route between the Sahara and Marrakesh in Morocco. It is considered a great example of Moroccan earthen clay architecture and has been a UNESCO World Heritage Site since 1987.",
+     "lat": 31.0472,
+     "lon": -7.12889,
+     "url": "https://fr.wikipedia.org/wiki/Ksar_d'Aït-ben-Haddou",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Kasbah de Taourirt",
+     "category": "historic",
+     "minutes": 60,
+     "aliases": [
+      "kasbah de taourirt",
+      "kasbah taourirt",
+      "taourirt"
+     ],
+     "description": "Une grande kasbah en pisé, ancienne résidence de la famille du pacha El Glaoui, aux tours crénelées décorées. On visite quelques salles et on se promène dans le quartier voisin.",
+     "description_en": null,
+     "lat": 30.92012,
+     "lon": -6.89943,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Studios Atlas",
+     "category": "attraction",
+     "minutes": 90,
+     "aliases": [
+      "atlas corporation studios",
+      "atlas studios",
+      "studio atlas",
+      "studios atlas"
+     ],
+     "description": "De grands studios de cinéma en plein désert, où l'on se promène entre des décors de temples égyptiens et de forteresses utilisés pour des films et des séries.",
+     "description_en": "Atlas Studios is a film studio located 5 kilometres (3.1 mi) west of the city of Ouarzazate in Morocco. Most of the property lies in the nearby desert and mountains.",
+     "lat": 30.941782,
+     "lon": -6.966913,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Lac El Mansour Eddahbi",
+     "category": "viewpoint",
+     "minutes": 45,
+     "aliases": [
+      "barrage el mansour",
+      "barrage el mansour eddahbi",
+      "lac el mansour eddahbi"
+     ],
+     "description": "Un grand lac de barrage à l'est de Ouarzazate, avec un beau contraste entre l'eau et les montagnes arides. Les oiseaux migrateurs y font étape.",
+     "description_en": null,
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Oasis de Fint",
+     "category": "park",
+     "minutes": 90,
+     "aliases": [
+      "fint",
+      "oasis de fint"
+     ],
+     "description": "Une oasis cachée entre des collines de roche noire, à une quinzaine de kilomètres de Ouarzazate, avec palmiers, rivière et villages de terre.",
+     "description_en": null,
+     "lat": 30.8210563,
+     "lon": -6.949417,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Palmeraie de Skoura",
+     "category": "park",
+     "minutes": 120,
+     "aliases": [
+      "palmeraie de skoura",
+      "skoura"
+     ],
+     "description": "Une vaste palmeraie parsemée de kasbahs, dont celle d'Amridil, l'une des plus connues du pays. Elle se découvre à pied ou à vélo.",
+     "description_en": "Skoura is a town in Ouarzazate Province, Drâa-Tafilalet, Morocco. It consists of a modern town as well as a historical oasis and palmeraie with traditional rammed-earth architecture.",
+     "lat": 31.0604917,
+     "lon": -6.5556528,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Complexe solaire Noor (vue extérieure)",
+     "category": "attraction",
+     "minutes": 30,
+     "aliases": [
+      "centrale solaire",
+      "centrale solaire noor",
+      "complexe solaire noor",
+      "noor",
+      "ouarzazate solar power station"
+     ],
+     "description": "Le complexe Noor Ouarzazate est le premier projet solaire élaboré dans le cadre de la stratégie énergétique marocaine qui vise à porter la part des énergies renouvelables dans le mix électrique national à plus de 52 % à l'horizon 2030.",
+     "description_en": "Ouarzazate Solar Power Station (OSPS), also called Noor Power Station is a solar power complex and auxiliary diesel fuel system located in Ouarzazate Province in Morocco, 10 kilometres (6.2 mi) from Ouarzazate town, in Ghessat rural council area.",
+     "lat": 31.04916667,
+     "lon": -6.86944444,
+     "url": "https://fr.wikipedia.org/wiki/Complexe_solaire_Noor_Ouarzazate",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Gorges du Dadès",
+     "category": "viewpoint",
+     "minutes": 240,
+     "aliases": [
+      "dades",
+      "dades gorges",
+      "gorges du dades"
+     ],
+     "description": "Les gorges du Dadès sont des gorges situées dans la haute vallée du Dadès entre les localités de Boumalne-Dadès et M'semrir au Maroc. C’est une destination touristique fréquentée.",
+     "description_en": "The Dadès Gorges, also referred to as Dades Valley, are a series of rugged wadi gorges carved out by the Dadès River in Morocco. The river originates in the High Atlas range of the Atlas mountains, flowing some 350 kilometres (220 mi) southwest before joining the Draa River at the edge of the Sahara.",
+     "lat": 31.59,
+     "lon": -5.875,
+     "url": "https://fr.wikipedia.org/wiki/Gorges_du_Dadès",
+     "source": "Wikipédia"
+    }
+   ]
+  },
+  "merzouga": {
+   "region": "Sahara, sud-est",
+   "cost": 1.0,
+   "hook": "les grandes dunes de l'Erg Chebbi et les nuits en bivouac",
+   "summary": "Merzouga est un village saharien au pied des dunes de l'Erg Chebbi, parmi les plus hautes du Maroc. On y vient pour le lever et le coucher du soleil sur les dunes, une balade à dromadaire et une nuit en bivouac sous les étoiles.",
+   "ideal": "l'aventure, les couples, les photographes et les familles avec de grands enfants",
+   "days": "1 à 2 nuits",
+   "food": [
+    "medfouna, pain farci surnommé « pizza berbère »",
+    "tajine cuit au bivouac",
+    "dattes du Tafilalet"
+   ],
+   "areas": [
+    "Merzouga et Hassilabied : auberges au pied des dunes",
+    "Bivouac dans l'erg : du simple au très confortable"
+   ],
+   "tips": [
+    "Le trajet est long (environ 9 h depuis Marrakech, 7 à 8 h depuis Fès) : faites une étape.",
+    "Évitez juillet et août : la chaleur est extrême.",
+    "Prévoyez chèche, lunettes, crème solaire et vêtements chauds pour la nuit.",
+    "Demandez ce qui est inclus dans le bivouac (repas, dromadaire, transfert)."
+   ],
+   "shopping": [
+    "souk de Rissani (vérifiez les jours de marché)",
+    "fossiles et artisanat d'Erfoud"
+   ],
+   "family": [
+    "balade à dromadaire",
+    "glisse sur les dunes",
+    "musique gnaoua à Khamlia"
+   ],
+   "night": "Musique et feu de camp au bivouac, ciel étoilé exceptionnel.",
+   "trips": [
+    "Rissani",
+    "Khamlia",
+    "gorges du Todgha"
+   ],
+   "sites": [
+    {
+     "name": "Dunes de l'Erg Chebbi",
+     "category": "attraction",
+     "minutes": 180,
+     "aliases": [
+      "dunes",
+      "dunes de l'erg chebbi",
+      "dunes de merzouga",
+      "erg chebbi"
+     ],
+     "description": "L'erg Chebbi, plus connu sous le nom de dunes de Merzouga, est l'un des deux grands ergs du Sahara au Maroc (l'autre étant l'erg Chigaga, près de M'Hamid El Ghizlane). Les spectaculaires dunes dorées de l'erg Chebbi figurent parmi les plus remarquables du Sahara. Certaines culminent à 150 m de hauteur.",
+     "description_en": "Erg Chebbi is one of Morocco's several ergs – large seas of dunes formed by wind-blown sand. It is located on the far western edge of the Sahara Desert. Other ergs in Morocco include Erg Chigaga near M'hamid.",
+     "lat": 31.17,
+     "lon": -3.983,
+     "url": "https://fr.wikipedia.org/wiki/Erg_Chebbi",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Rissani et son souk",
+     "category": "market",
+     "minutes": 90,
+     "aliases": [
+      "rissani",
+      "rissani et son souk"
+     ],
+     "description": "Une ville du Tafilalet, berceau de la dynastie alaouite, connue pour son grand souk traditionnel et ses ksour alentour.",
+     "description_en": null,
+     "lat": 31.2617154,
+     "lon": -3.9572097,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Site de Sijilmassa",
+     "category": "historic",
+     "minutes": 60,
+     "aliases": [
+      "sijilmasa",
+      "sijilmassa",
+      "site de sijilmassa"
+     ],
+     "description": "Sijilmassa est une ancienne ville importante du Moyen Âge au Maroc. Fondée en 757, elle joue dès le VIIIe siècle un rôle majeur dans le commerce transsaharien. Il n’en subsiste aujourd’hui que des ruines modestes.",
+     "description_en": "Sijilmasa was a medieval Moroccan city and trade entrepôt at the northern edge of the Sahara in Morocco. The ruins of the town extend for five miles along the River Ziz in the Tafilalt oasis near the town of Rissani.",
+     "lat": 31.276451,
+     "lon": -4.28946,
+     "url": "https://fr.wikipedia.org/wiki/Sijilmassa",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Gorges du Todgha",
+     "category": "viewpoint",
+     "minutes": 180,
+     "aliases": [
+      "gorges du todgha",
+      "gorges du todra",
+      "todgha",
+      "todgha gorge",
+      "todra"
+     ],
+     "description": "Les gorges du Toudra sont situées dans le Haut Atlas marocain. Elles sont très fréquentées par les grimpeurs pour leurs parois pouvant atteindre 300 mètres. Ces parois sont bien équipées, bien que certaines restent encore vierges.",
+     "description_en": "The Todgha Gorges are a series of limestone river canyons, or wadi, in the eastern part of the High Atlas Mountains in Morocco, near the town of Tinghir.",
+     "lat": 31.5883,
+     "lon": -5.5934,
+     "url": "https://fr.wikipedia.org/wiki/Gorges_du_Toudra",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Village gnaoua de Khamlia",
+     "category": "attraction",
+     "minutes": 60,
+     "aliases": [
+      "khamlia",
+      "village gnaoua de khamlia"
+     ],
+     "description": "Un village au sud de Merzouga où des musiciens gnaoua accueillent les visiteurs autour d'un thé et de leur musique.",
+     "description_en": null,
+     "lat": 31.0351174,
+     "lon": -4.0072527,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "ifrane": {
+   "region": "Moyen Atlas, environ 1 650 m d'altitude",
+   "cost": 1.05,
+   "hook": "air pur, cèdres et neige : la « petite Suisse » du Maroc",
+   "summary": "Ifrane, surnommée la « petite Suisse », surprend avec ses chalets aux toits pentus, ses jardins et son air frais. Entourée de forêts de cèdres et de lacs, elle est agréable en été pour fuir la chaleur et parfois enneigée en hiver.",
+   "ideal": "les familles, la nature, la randonnée et la fraîcheur en été",
+   "days": "1 à 2 jours",
+   "food": [
+    "truite de l'Atlas",
+    "grillades et tajines de montagne",
+    "miel et fruits de saison"
+   ],
+   "areas": [
+    "Centre d'Ifrane : chalets et hôtels",
+    "Azrou : plus abordable, à une vingtaine de kilomètres"
+   ],
+   "tips": [
+    "En hiver, vérifiez l'état des routes et prévoyez des vêtements chauds.",
+    "Ne nourrissez pas les singes magots.",
+    "Les week-ends d'hiver et d'été sont très chargés : réservez."
+   ],
+   "shopping": [
+    "artisanat en bois de cèdre et tapis à Azrou (souk le mardi)"
+   ],
+   "family": [
+    "forêt du Cèdre Gouraud et ses singes",
+    "luge et neige à Michlifen en hiver",
+    "lac Dayet Aoua"
+   ],
+   "night": "Très calme : cafés du centre.",
+   "trips": [
+    "Azrou",
+    "Fès",
+    "lacs du Moyen Atlas"
+   ],
+   "sites": [
+    {
+     "name": "Parc national d'Ifrane",
+     "category": "park",
+     "minutes": 180,
+     "aliases": [
+      "ifrane national park",
+      "parc national d'ifrane"
+     ],
+     "description": "Le parc national d'Ifrane est un parc national marocain, l'un des représentatifs par la richesse de son écosystème et de ses paysages. Il constitue un pôle touristique pour les randonneurs et les pêcheurs.",
+     "description_en": "Ifrane National Park is a national park located in the Middle Atlas mountain range of Morocco. Its territory extends over the western part of the mountains and areas within the provinces of Ifrane and Boulmane.",
+     "lat": 33.55611,
+     "lon": -5.2375,
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_d'Ifrane",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Lion de pierre d'Ifrane",
+     "category": "attraction",
+     "minutes": 20,
+     "aliases": [
+      "lion d'ifrane",
+      "lion de pierre",
+      "lion de pierre d'ifrane"
+     ],
+     "description": "Une sculpture de lion taillée dans la roche, symbole de la ville et arrêt photo incontournable. Elle rappelle le lion de l'Atlas, disparu à l'état sauvage.",
+     "description_en": null,
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Station de Michlifen",
+     "category": "attraction",
+     "minutes": 180,
+     "aliases": [
+      "michlifen",
+      "mischliffen",
+      "station de michlifen"
+     ],
+     "description": "Une petite station de ski dans un ancien cratère entouré de cèdres. La neige n'est pas garantie : renseignez-vous avant de monter.",
+     "description_en": "Michlifen is a mountain town in the Middle Atlas of Morocco at an elevation of 2,100 metres (6,900 ft). It is located in the commune of Ben Smim, Ifrane Province. It is considered to be the \"Moroccan Aspen\" with skiing facilities in the winter..",
+     "lat": 33.41588778,
+     "lon": -5.08332806,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Forêt du Cèdre Gouraud (singes magots)",
+     "category": "park",
+     "minutes": 75,
+     "aliases": [
+      "cedre gouraud",
+      "foret du cedre gouraud",
+      "gouraud",
+      "singes"
+     ],
+     "description": "Une forêt de grands cèdres de l'Atlas près d'Azrou, où vivent des macaques de Barbarie en liberté. Le cèdre Gouraud lui-même est mort, mais le site reste très visité.",
+     "description_en": null,
+     "lat": 33.4266551,
+     "lon": -5.1549677,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Azrou",
+     "category": "market",
+     "minutes": 90,
+     "aliases": [
+      "azrou"
+     ],
+     "description": "Azrou est une ville marocaine située à 18 km au sud-ouest d'Ifrane. Azrou est notamment connu pour ses paysages en période d’hiver, au même titre qu'Ifrane, mais surtout grâce à ses singes macaques de Barbarie, une espèce en voie de disparition, qui vit dans la forêt d'Azrou.",
+     "description_en": "Azrou is the largest city in Ifrane Province of the Fez-Meknes region of Morocco.",
+     "lat": 33.433,
+     "lon": -5.217,
+     "url": "https://fr.wikipedia.org/wiki/Azrou_(Maroc)",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Lac Dayet Aoua",
+     "category": "park",
+     "minutes": 75,
+     "aliases": [
+      "dayet aoua",
+      "lac dayet aoua"
+     ],
+     "description": "Un lac du Moyen Atlas entre Ifrane et Imouzzer, avec balades à cheval et pique-nique. Son niveau varie beaucoup selon les pluies.",
+     "description_en": null,
+     "lat": 33.6522196,
+     "lon": -5.033579,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Source Vittel",
+     "category": "park",
+     "minutes": 45,
+     "aliases": [
+      "source vittel"
+     ],
+     "description": "Une promenade fraîche au bord de l'eau, sous les arbres, tout près du centre d'Ifrane. Très appréciée des familles l'été.",
+     "description_en": null,
+     "lat": 33.5475449,
+     "lon": -5.1113189,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Université Al Akhawayn (extérieur)",
+     "category": "attraction",
+     "minutes": 20,
+     "aliases": [
+      "akhawayn",
+      "al akhawayn",
+      "al akhawayn university",
+      "universite al akhawayn"
+     ],
+     "description": "Une université réputée au campus d'inspiration alpine, ouverte en 1995. Elle se regarde de l'extérieur, sauf visite organisée.",
+     "description_en": "Al Akhawayn University is a public, independent, not-for-profit, American-style liberal arts university located in Ifrane, Morocco. It follows an English-language liberal arts curriculum based on the American higher education system.",
+     "lat": 33.5391007,
+     "lon": -5.106785,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "el-jadida": {
+   "region": "côte atlantique",
+   "cost": 0.9,
+   "hook": "une cité portugaise et des plages familiales",
+   "summary": "El Jadida, l'ancienne Mazagan, possède une cité portugaise du XVIe siècle classée à l'UNESCO, avec sa citerne souterraine célèbre pour ses reflets. Sa longue plage et ses environs en font une destination d'été appréciée des familles marocaines.",
+   "ideal": "les familles, l'histoire et la plage",
+   "days": "1 à 2 jours",
+   "food": [
+    "poissons et fruits de mer",
+    "huîtres d'Oualidia",
+    "tajine doukkali"
+   ],
+   "areas": [
+    "Cité portugaise : quelques maisons de charme",
+    "Front de mer : hôtels et appartements",
+    "Sidi Bouzid : plage et résidences"
+   ],
+   "tips": [
+    "Montez sur les remparts en fin de journée.",
+    "Vérifiez l'ouverture de la citerne, parfois fermée pour travaux.",
+    "Réservez pour août, période du moussem de Moulay Abdellah (fantasia)."
+   ],
+   "shopping": [
+    "petites galeries de la cité portugaise",
+    "souk de la ville"
+   ],
+   "family": [
+    "plage d'El Jadida",
+    "plage de Sidi Bouzid"
+   ],
+   "night": "Promenade du front de mer, animée en été.",
+   "trips": [
+    "Azemmour",
+    "Oualidia",
+    "Casablanca"
+   ],
+   "sites": [
+    {
+     "name": "Cité portugaise de Mazagan",
+     "category": "historic",
+     "minutes": 90,
+     "aliases": [
+      "cite portugaise",
+      "cite portugaise de mazagan",
+      "mazagan"
+     ],
+     "description": "Une ville fortifiée construite par les Portugais au XVIe siècle, classée au patrimoine mondial de l'UNESCO. On se promène sur les remparts et les bastions face à l'océan, puis dans les ruelles autour de l'église de l'Assomption.",
+     "description_en": null,
+     "lat": 33.2568871,
+     "lon": -8.502625,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Citerne portugaise",
+     "category": "historic",
+     "minutes": 30,
+     "aliases": [
+      "citerne",
+      "citerne portugaise",
+      "citerne portugaise d'el jadida"
+     ],
+     "description": "Une salle souterraine du XVIe siècle, soutenue par des colonnes, où une fine couche d'eau reflète les voûtes et le puits de lumière. Orson Welles y tourna des scènes d'Othello.",
+     "description_en": null,
+     "lat": 33.2565611,
+     "lon": -8.5024821,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Plage d'El Jadida",
+     "category": "beach",
+     "minutes": 120,
+     "aliases": [
+      "plage d'el jadida"
+     ],
+     "description": "Une longue plage de sable au centre-ville, bordée d'une promenade, très animée en juillet et août.",
+     "description_en": null,
+     "lat": 33.24895,
+     "lon": -8.49368,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Plage de Sidi Bouzid",
+     "category": "beach",
+     "minutes": 120,
+     "aliases": [
+      "plage de sidi bouzid",
+      "sidi bouzid"
+     ],
+     "description": "Une plage à quelques kilomètres au sud d'El Jadida, avec rochers, villas et restaurants de poisson.",
+     "description_en": null,
+     "lat": 33.2307387,
+     "lon": -8.5500454,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Azemmour",
+     "category": "historic",
+     "minutes": 90,
+     "aliases": [
+      "azemmour",
+      "azzemour"
+     ],
+     "description": "Azemmour est une ville située sur la côte atlantique, à 16 km au nord d'El Jadida et à 72 km au sud ouest de Casablanca, à l'embouchure du fleuve Oum Errabiâ. La ville d'Azemmour, son nom signifie « olivier » en berbère, a été occupée dans l'antiquité aussi bien par les Phéniciens que les Carthaginois et les Romains.",
+     "description_en": "Azemmour or Azammur is a town on the Atlantic coast of Morocco. It is located in El Jadida Province, on the left bank of the Oum Er-Rbia River, 75 kms southwest of Casablanca.",
+     "lat": 33.28778,
+     "lon": -8.34222,
+     "url": "https://fr.wikipedia.org/wiki/Azemmour",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Lagune d'Oualidia",
+     "category": "beach",
+     "minutes": 180,
+     "aliases": [
+      "lagune d'oualidia",
+      "oualidia",
+      "walidia"
+     ],
+     "description": "Oualidia, ou Loualidia (forme officielle en français), est une ville du Maroc située dans la province de Sidi Bennour dans la région de Casablanca-Settat, sur la côte atlantique, entre El Jadida et Safi, à 158 km au sud de Casablanca et 212 km de Marrakech. Elle constitue le centre urbain de la commune rurale du même nom.",
+     "description_en": "Oualidia or Loualidia is a village in Morocco's Atlantic coast in the Casablanca-Settat region and at the border of Marrakech-Asfi.",
+     "lat": 32.733,
+     "lon": -9.017,
+     "url": "https://fr.wikipedia.org/wiki/Oualidia",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Moulay Abdellah Amghar (Tit)",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "moulay abdallah amghar",
+      "moulay abdellah",
+      "moulay abdellah amghar"
+     ],
+     "description": "Un village côtier qui conserve les restes d'un ribat médiéval. Il accueille en août l'un des plus grands moussems du pays, avec fantasia.",
+     "description_en": null,
+     "lat": 33.1936063,
+     "lon": -8.5897228,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "al-hoceima": {
+   "region": "côte méditerranéenne du Rif",
+   "cost": 0.9,
+   "hook": "criques turquoise et montagnes du Rif",
+   "summary": "Al Hoceïma est une ville méditerranéenne entourée de falaises, de criques et de montagnes. Moins connue des touristes étrangers, elle est appréciée pour ses plages et son parc national.",
+   "ideal": "la plage, la nature et les familles en été",
+   "days": "2 à 4 jours",
+   "food": [
+    "sardines et poissons grillés",
+    "paella et fritures, influence espagnole",
+    "figues et amandes du Rif"
+   ],
+   "areas": [
+    "Centre, près de la plage Quemado : tout à pied",
+    "Sfiha et Souani : plages plus grandes, à quelques kilomètres"
+   ],
+   "tips": [
+    "Juin et septembre sont idéaux : mer agréable et moins de monde.",
+    "Une voiture aide beaucoup pour rejoindre les criques.",
+    "La route du Rif est belle mais sinueuse : prévoyez large."
+   ],
+   "shopping": [
+    "poterie et vannerie du Rif",
+    "marché du centre"
+   ],
+   "family": [
+    "plage Quemado",
+    "sorties en bateau en saison"
+   ],
+   "night": "Corniche et cafés face à la mer en été.",
+   "trips": [
+    "parc national d'Al Hoceïma",
+    "Cala Iris",
+    "Chefchaouen (longue route de montagne)"
+   ],
+   "sites": [
+    {
+     "name": "Parc national d'Al Hoceïma",
+     "category": "park",
+     "minutes": 240,
+     "aliases": [
+      "al hoceima national park",
+      "parc national d'al hoceima"
+     ],
+     "description": "Le parc national d'Al Hoceïma est un parc national situé au nord du Maroc, près de la ville d'Al Hoceïma à l’ouest, dans la province du même nom (région de Tanger-Tetouan-Al Hoceima).",
+     "description_en": "Al Hoceima National Park is a national park located outside the town of Al Hoceima in Morocco. It covers an area of 480 km2 (185 sq mi), including 196 km2 (76 sq mi) of sea. The park was created in 2004 and is managed by the Haut-Commissariat des eaux et forêts et de la lutte contre la désertification.",
+     "lat": 35.18028,
+     "lon": -4.12139,
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_d'Al_Hoceïma",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Plage Quemado",
+     "category": "beach",
+     "minutes": 120,
+     "aliases": [
+      "plage quemado",
+      "quemado"
+     ],
+     "description": "La plage du centre d'Al Hoceïma, une crique de sable abritée entre des falaises, avec une eau calme et claire.",
+     "description_en": null,
+     "lat": 35.2437846,
+     "lon": -3.9264709,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Cala Iris",
+     "category": "beach",
+     "minutes": 180,
+     "aliases": [
+      "cala iris"
+     ],
+     "description": "Une baie et un petit port de pêche à l'ouest d'Al Hoceïma, avec une grande plage et des îlots.",
+     "description_en": null,
+     "lat": 35.148698,
+     "lon": -4.3676859,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Plage Cala Bonita",
+     "category": "beach",
+     "minutes": 120,
+     "aliases": [
+      "cala bonita",
+      "plage cala bonita"
+     ],
+     "description": "Une petite crique proche du centre d'Al Hoceïma, avec cafés et eau claire.",
+     "description_en": null,
+     "lat": 35.2346343,
+     "lon": -3.922948,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Vue sur le Peñón de Alhucemas",
+     "category": "viewpoint",
+     "minutes": 30,
+     "aliases": [
+      "penon de alhucemas",
+      "vue sur le penon de alhucemas"
+     ],
+     "description": "Un rocher fortifié sous souveraineté espagnole, très visible depuis les plages à l'est d'Al Hoceïma. Il ne se visite pas.",
+     "description_en": "The Alhucemas Islands are a group of three islets under Spanish sovereignty located in the Bay of Al Hoceima, in the Alboran Sea of the western Mediterranean Sea. They have historically been classified as \"minor places of sovereignty\" within the plazas de soberanía.",
+     "lat": 35.216667,
+     "lon": -3.883333,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Plage de Sfiha",
+     "category": "beach",
+     "minutes": 120,
+     "aliases": [
+      "plage de sfiha",
+      "sfiha"
+     ],
+     "description": "Une longue plage face au rocher du Peñón de Alhucemas, plus spacieuse que celles du centre.",
+     "description_en": null,
+     "lat": 35.2,
+     "lon": -3.9,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "asilah": {
+   "region": "côte atlantique nord",
+   "cost": 0.95,
+   "hook": "une petite médina blanche couverte de fresques, au bord de l'océan",
+   "summary": "Asilah est une petite ville blanche et bleue entourée de remparts portugais. Ses murs se couvrent de fresques à l'occasion de son moussem culturel d'été. On y vient pour flâner, manger du poisson et profiter de la plage.",
+   "ideal": "les couples, les artistes et un week-end tranquille",
+   "days": "1 à 2 jours",
+   "food": [
+    "poissons et fruits de mer",
+    "paella et fritures",
+    "petit-déjeuner beghrir et thé"
+   ],
+   "areas": [
+    "Médina : maisons d'hôtes et calme",
+    "Front de mer : hôtels simples"
+   ],
+   "tips": [
+    "Regardez le coucher du soleil depuis le bastion de Krikia.",
+    "En été, la ville est très fréquentée : réservez.",
+    "Les fresques changent chaque année."
+   ],
+   "shopping": [
+    "galeries d'art",
+    "artisanat de la médina"
+   ],
+   "family": [
+    "plage de la ville",
+    "balade sur les remparts"
+   ],
+   "night": "Restaurants de poisson et promenade.",
+   "trips": [
+    "Tanger",
+    "Larache et le site de Lixus",
+    "cromlech de M'zora"
+   ],
+   "sites": [
+    {
+     "name": "Médina et murales d'Asilah",
+     "category": "historic",
+     "minutes": 120,
+     "aliases": [
+      "medina d'asilah",
+      "medina et murales d'asilah",
+      "murales"
+     ],
+     "description": "Des ruelles blanches et bleues décorées de grandes fresques, repeintes par des artistes à l'occasion du moussem culturel d'été.",
+     "description_en": null,
+     "lat": 35.465531,
+     "lon": -6.0381664,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Remparts portugais d'Asilah",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "remparts d'asilah",
+      "remparts portugais d'asilah"
+     ],
+     "description": "Des remparts construits par les Portugais au XVe siècle, face à l'océan. Le bastion de Krikia est le meilleur endroit pour le coucher du soleil.",
+     "description_en": null,
+     "lat": 35.4650367,
+     "lon": -6.0419017,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Palais Raissouni",
+     "category": "historic",
+     "minutes": 30,
+     "aliases": [
+      "palais raissouni",
+      "raissouni"
+     ],
+     "description": "Le palais du début du XXe siècle du célèbre chef Raissouni, face à la mer. Il ouvre surtout pendant les événements culturels.",
+     "description_en": null,
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Paradise Beach",
+     "category": "beach",
+     "minutes": 150,
+     "aliases": [
+      "paradise beach"
+     ],
+     "description": "Une grande plage sauvage au sud d'Asilah, accessible par une piste, en taxi ou en calèche. Cabanes et grillades y ouvrent en été.",
+     "description_en": null,
+     "lat": 35.4155302,
+     "lon": -6.065874,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Moussem culturel d'Asilah",
+     "category": "attraction",
+     "minutes": 60,
+     "aliases": [
+      "moussem culturel d'asilah",
+      "moussem culturel international d'assilah",
+      "moussem d'asilah"
+     ],
+     "description": "Le rendez-vous artistique d'Asilah, en été : peintres, écrivains et musiciens s'y retrouvent, et les murs de la médina reçoivent de nouvelles fresques.",
+     "description_en": null,
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Cromlech de M'zora",
+     "category": "historic",
+     "minutes": 60,
+     "aliases": [
+      "cromlech de m'zora",
+      "m'zora",
+      "msoura",
+      "mzora"
+     ],
+     "description": "Le cromlech de M'zora est une enceinte mégalithique, datée par comparaison du Néolithique moyen, située à proximité du village de Chouahed, à 15 kilomètres au sud-est d'Assilah au Maroc. C'est l'unique monument de ce genre connu dans ce pays.",
+     "description_en": "Msoura (also Mzoura, Mezora, Mçora, M'Zorah, M'Sora or Mzora) is an archaeological site of a stone circle in northern Morocco. It is located near Chouahed village, 15 kilometers southeast of Asilah, and consists of 167 monoliths surrounding a tumulus 58 m long, 54 m wide, with a height of 6 m.",
+     "lat": 35.4042,
+     "lon": -5.9439,
+     "url": "https://fr.wikipedia.org/wiki/Cromlech_de_M'zora",
+     "source": "Wikipédia"
+    }
+   ]
+  },
+  "taroudant": {
+   "region": "plaine du Souss",
+   "cost": 0.85,
+   "hook": "la « petite Marrakech », authentique et tranquille",
+   "summary": "Taroudant est surnommée la « petite Marrakech » pour ses remparts ocre et ses souks, mais avec bien moins de touristes. Entre Haut Atlas et Anti-Atlas, elle offre un rythme lent et un artisanat vivant.",
+   "ideal": "un séjour authentique, l'artisanat et un petit budget",
+   "days": "1 à 2 jours",
+   "food": [
+    "tajine à l'huile d'argan",
+    "amlou",
+    "miel et olives du Souss"
+   ],
+   "areas": [
+    "Médina : petits hôtels près de la place Assarag",
+    "Extérieur des remparts : maisons d'hôtes avec jardin"
+   ],
+   "tips": [
+    "Faites le tour des remparts à vélo ou en calèche en fin de journée.",
+    "Les souks sont calmes : bon endroit pour acheter sans pression."
+   ],
+   "shopping": [
+    "bijoux berbères en argent",
+    "cuir et tapis",
+    "épices et huile d'argan"
+   ],
+   "family": [
+    "tour des remparts en calèche",
+    "palmeraie de Tioute"
+   ],
+   "night": "Vie locale sur la place Assarag.",
+   "trips": [
+    "Tioute",
+    "Agadir",
+    "route du Tizi n'Test vers Marrakech"
+   ],
+   "sites": [
+    {
+     "name": "Remparts de Taroudant",
+     "category": "historic",
+     "minutes": 75,
+     "aliases": [
+      "remparts de taroudant"
+     ],
+     "description": "Des remparts en pisé ocre de plusieurs kilomètres, parmi les mieux conservés du Maroc. On en fait le tour à pied, à vélo ou en calèche.",
+     "description_en": null,
+     "lat": 30.4725154,
+     "lon": -8.8746382,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Palmeraie et kasbah de Tioute",
+     "category": "park",
+     "minutes": 120,
+     "aliases": [
+      "palmeraie et kasbah de tioute",
+      "tioute"
+     ],
+     "description": "Une palmeraie au pied de l'Anti-Atlas, dominée par les ruines d'une kasbah, avec une belle vue sur la plaine du Souss.",
+     "description_en": null,
+     "lat": 30.3894897,
+     "lon": -8.6925848,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Place Assarag",
+     "category": "attraction",
+     "minutes": 45,
+     "aliases": [
+      "assarag",
+      "place assarag"
+     ],
+     "description": "La place principale de Taroudant, avec ses terrasses de café et l'animation du soir. Les souks commencent juste à côté.",
+     "description_en": null,
+     "lat": 30.469239,
+     "lon": -8.8804648,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Souks de Taroudant",
+     "category": "market",
+     "minutes": 90,
+     "aliases": [
+      "souk de taroudant",
+      "souks de taroudant"
+     ],
+     "description": "Des souks à taille humaine, connus pour les bijoux berbères, le cuir, les épices et l'huile d'argan, avec peu d'insistance de la part des vendeurs.",
+     "description_en": null,
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Vue sur le Haut Atlas",
+     "category": "viewpoint",
+     "minutes": 45,
+     "aliases": [
+      "djebel toubkal",
+      "toubkal",
+      "vue sur le haut atlas"
+     ],
+     "description": "Par temps clair, les sommets du Haut Atlas se voient depuis les remparts et les terrasses de Taroudant.",
+     "description_en": "Toubkal, also Jbel Toubkal or Jebel Toubkal, is a mountain in central Morocco, located in the Toubkal National Park. At 4,167 m (13,671 ft), it is the highest peak in Morocco, the Atlas Mountains, North Africa and the Arab world.",
+     "lat": 31.061944,
+     "lon": -7.916111,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "zagora": {
+   "region": "vallée du Drâa, sud-est",
+   "cost": 0.85,
+   "hook": "palmeraies du Drâa et premières dunes",
+   "summary": "Zagora est la grande étape de la vallée du Drâa, longue palmeraie bordée de ksour et de kasbahs. Elle est célèbre pour son panneau « Tombouctou, 52 jours » et sert de départ vers les dunes, dont l'Erg Chegaga.",
+   "ideal": "l'aventure, le désert et les road trips",
+   "days": "1 à 2 nuits",
+   "food": [
+    "dattes du Drâa",
+    "tajine au bivouac",
+    "pain de sable"
+   ],
+   "areas": [
+    "Palmeraie d'Amezrou : hôtels avec jardin",
+    "Bivouacs vers Tinfou ou M'Hamid"
+   ],
+   "tips": [
+    "Pour de grandes dunes, continuez jusqu'à l'Erg Chegaga avec un 4x4 et un guide.",
+    "Évitez l'été : chaleur très forte.",
+    "Les dunes proches de Zagora sont petites : pour les plus hautes, choisissez Merzouga ou Chegaga."
+   ],
+   "shopping": [
+    "poterie verte de Tamegroute",
+    "bijoux et tapis d'Amezrou"
+   ],
+   "family": [
+    "balade à dromadaire dans la palmeraie",
+    "poteries de Tamegroute"
+   ],
+   "night": "Bivouac, musique et étoiles.",
+   "trips": [
+    "Tamegroute",
+    "M'Hamid et Erg Chegaga",
+    "Ouarzazate par la vallée du Drâa"
+   ],
+   "sites": [
+    {
+     "name": "Vallée du Drâa",
+     "category": "viewpoint",
+     "minutes": 120,
+     "aliases": [
+      "draa",
+      "vallee du draa"
+     ],
+     "description": "Une longue vallée de palmeraies, de ksour et de kasbahs en terre qui descend d'Agdz vers Zagora et M'Hamid, le long du fleuve Drâa. La route elle-même est l'une des plus belles du sud.",
+     "description_en": null,
+     "lat": 30.396455,
+     "lon": -5.8589076,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Tamegroute (bibliothèque et poteries vertes)",
+     "category": "historic",
+     "minutes": 75,
+     "aliases": [
+      "tamegroute",
+      "tamgrout"
+     ],
+     "description": "Un village connu pour sa zaouïa, sa bibliothèque de manuscrits anciens et ses poteries à l'émail vert, fabriquées à la main.",
+     "description_en": "Tamegroute is a village near Zagora in the Draa River valley in the foothills of the Moroccan pre-Sahara.",
+     "lat": 30.2619074,
+     "lon": -5.6795091,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Erg Chegaga",
+     "category": "attraction",
+     "minutes": 300,
+     "aliases": [
+      "chegaga",
+      "chigaga",
+      "erg chegaga",
+      "erg chigaga"
+     ],
+     "description": "L'erg Chegaga (ou Chigaga) est un des deux grands ergs du Sahara au Maroc, l'autre étant l'erg Chebbi. Ce massif dunaire situé dans la région du Souss-Massa-Drâa, se trouve à environ 50 km à l'ouest de la commune rurale de M'Hamid El Ghizlane, elle-même située à environ 98 km au sud de la ville de Zagora.",
+     "description_en": "Erg Chigaga or Erg Chegaga is the largest of the major ergs (dune seas) in Morocco. It is located in the Draa valley in the southeastern part of the country. The other well-known erg in the country is Erg Chebbi near Merzouga.",
+     "lat": null,
+     "lon": null,
+     "url": "https://fr.wikipedia.org/wiki/Erg_Chigaga",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "M'Hamid El Ghizlane",
+     "category": "attraction",
+     "minutes": 120,
+     "aliases": [
+      "m'hamid",
+      "m'hamid el ghizlane",
+      "mhamid"
+     ],
+     "description": "M'Hamid El Ghizlane, anciennement nommée Targala et par erreur médiatique taragalt, est une commune rurale marocaine de la province de Zagora, dans la région de Drâa-Tafilalet, située à la lisière du Sahara, sur les confins algéro-marocains.",
+     "description_en": "M'Hamid El Ghizlane, also known as Lamhamid Ghozlane, is a small oasis town in Zagora Province, Drâa-Tafilalet, Morocco, with about 7500 inhabitants.",
+     "lat": 29.7328,
+     "lon": -5.95686,
+     "url": "https://fr.wikipedia.org/wiki/M'Hamid_El_Ghizlane",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Agdz",
+     "category": "historic",
+     "minutes": 60,
+     "aliases": [
+      "agdz"
+     ],
+     "description": "Une petite ville au pied du djebel Kissane, à l'entrée de la palmeraie du Drâa. C'est une halte classique sur la route de Zagora, avec kasbahs et jardins de palmiers.",
+     "description_en": "Agdz, also spelled Agdez is a Moroccan town in Zagora Province with a population of about 10,000. Agdz lies at the feet of Djebel Kissane and along the shores of the Draa River.",
+     "lat": 30.69778,
+     "lon": -6.44972,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Dunes de Tinfou",
+     "category": "attraction",
+     "minutes": 45,
+     "aliases": [
+      "dunes de tinfou",
+      "tinfou"
+     ],
+     "description": "Un petit groupe de dunes au bord de la route entre Zagora et M'Hamid, pratique pour un premier contact avec le sable.",
+     "description_en": null,
+     "lat": 30.21266,
+     "lon": -5.609036,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "safi": {
+   "region": "côte atlantique",
+   "cost": 0.8,
+   "hook": "la capitale marocaine de la poterie, face à l'océan",
+   "summary": "Safi est un port atlantique réputé pour sa poterie. Son patrimoine portugais et sa colline des potiers, où l'on voit travailler les artisans, en font une étape originale et peu touristique. Les surfeurs connaissent aussi ses vagues.",
+   "ideal": "l'artisanat, un petit budget et une étape sur la côte",
+   "days": "1 jour",
+   "food": [
+    "sardines grillées ou en boulettes, grande spécialité",
+    "tajine de poisson"
+   ],
+   "areas": [
+    "Plateau (ville nouvelle) : hôtels",
+    "Près de la médina : pour visiter à pied"
+   ],
+   "tips": [
+    "Visitez la colline des potiers le matin, quand les ateliers travaillent.",
+    "Certains monuments, comme le Château de Mer, peuvent être fermés : vérifiez sur place."
+   ],
+   "shopping": [
+    "poterie et céramique, directement chez les artisans"
+   ],
+   "family": [
+    "ateliers de poterie",
+    "plage de Lalla Fatna en été"
+   ],
+   "night": "Calme : cafés du front de mer.",
+   "trips": [
+    "Oualidia",
+    "Essaouira",
+    "plage de Lalla Fatna"
+   ],
+   "sites": [
+    {
+     "name": "Château de Mer",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "chateau de mer",
+      "chateau de mer de safi",
+      "ksar el bahr"
+     ],
+     "description": "Une forteresse portugaise du XVIe siècle posée face à l'océan. Fragilisée par l'érosion, elle peut être fermée : on l'admire alors de l'extérieur.",
+     "description_en": null,
+     "lat": 32.297373,
+     "lon": -9.2442989,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Kechla de Safi",
+     "category": "historic",
+     "minutes": 45,
+     "aliases": [
+      "kechla",
+      "kechla de safi"
+     ],
+     "description": "Une citadelle d'origine portugaise dominant la médina, avec une vue sur la ville et le port.",
+     "description_en": null,
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Musée national de la céramique",
+     "category": "museum",
+     "minutes": 60,
+     "aliases": [
+      "musee de la ceramique",
+      "musee national de la ceramique"
+     ],
+     "description": "Un musée consacré à la poterie et à la céramique marocaines, en particulier celles de Safi.",
+     "description_en": null,
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Colline des potiers",
+     "category": "market",
+     "minutes": 75,
+     "aliases": [
+      "colline des potiers",
+      "potiers"
+     ],
+     "description": "Le quartier des potiers de Safi : ateliers, tours et fours traditionnels où l'on voit toutes les étapes de la fabrication, avec vente directe.",
+     "description_en": null,
+     "lat": null,
+     "lon": null,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Cathédrale portugaise",
+     "category": "historic",
+     "minutes": 30,
+     "aliases": [
+      "cathedrale portugaise",
+      "cathedrale portugaise de safi"
+     ],
+     "description": "Le chœur gothique manuélin d'une cathédrale portugaise du XVIe siècle, caché dans la médina.",
+     "description_en": null,
+     "lat": 32.2985526,
+     "lon": -9.2416236,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Plage de Lalla Fatna",
+     "category": "beach",
+     "minutes": 120,
+     "aliases": [
+      "lalla fatna",
+      "plage de lalla fatna"
+     ],
+     "description": "Une plage au pied de hautes falaises, au nord de Safi, au cadre spectaculaire.",
+     "description_en": null,
+     "lat": 32.3975666,
+     "lon": -9.262585,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Cap Beddouza",
+     "category": "viewpoint",
+     "minutes": 45,
+     "aliases": [
+      "beddouza",
+      "cap beddouza"
+     ],
+     "description": "Un cap avec phare entre Safi et Oualidia, entouré de falaises et de plages.",
+     "description_en": null,
+     "lat": 32.3224,
+     "lon": -9.1648,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  },
+  "oujda": {
+   "region": "Oriental, près de la frontière algérienne",
+   "cost": 0.85,
+   "hook": "la capitale de l'Oriental, terre de musique et de bonne table",
+   "summary": "Oujda est la grande ville de l'Oriental, fondée au Xe siècle. Elle est connue pour sa médina commerçante, sa musique gharnatie et le raï. C'est une bonne base pour la plage de Saïdia et les monts des Beni Snassen.",
+   "ideal": "la musique, la cuisine régionale et la découverte de l'Est du pays",
+   "days": "1 à 2 jours",
+   "food": [
+    "karane (flan de pois chiches)",
+    "mechoui",
+    "makrout et pâtisseries de l'Oriental"
+   ],
+   "areas": [
+    "Centre-ville, près de la gare et de la médina",
+    "Saïdia : pour la plage, à une soixantaine de kilomètres"
+   ],
+   "tips": [
+    "La frontière terrestre avec l'Algérie est fermée.",
+    "Associez Oujda et Saïdia en été.",
+    "Goûtez la cuisine locale, différente du reste du pays."
+   ],
+   "shopping": [
+    "tissus, caftans et robes traditionnelles de l'Oriental",
+    "souks de la médina"
+   ],
+   "family": [
+    "plage de Saïdia",
+    "parc Lalla Aïcha"
+   ],
+   "night": "Cafés du centre ; festival de raï certains étés.",
+   "trips": [
+    "Saïdia",
+    "grotte des Pigeons à Taforalt",
+    "Figuig (longue route)"
+   ],
+   "sites": [
+    {
+     "name": "Médina d'Oujda",
+     "category": "market",
+     "minutes": 90,
+     "aliases": [
+      "medina d'oujda"
+     ],
+     "description": "Une médina commerçante et animée, avec ses souks, ses places et ses remparts, encore peu touristique.",
+     "description_en": null,
+     "lat": 34.6785859,
+     "lon": -1.9119947,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Bab Sidi Abdelouahab",
+     "category": "historic",
+     "minutes": 20,
+     "aliases": [
+      "bab sidi abdelouahab"
+     ],
+     "description": "La porte principale de la médina d'Oujda, très animée, entourée de vendeurs et de petits restaurants.",
+     "description_en": null,
+     "lat": 34.68108,
+     "lon": -1.9097,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Saïdia",
+     "category": "beach",
+     "minutes": 180,
+     "aliases": [
+      "essaidia",
+      "saidia"
+     ],
+     "description": "Saïdia, surnommée « la perle bleue », est une ville située dans la province de Berkane, dans la région de l'Oriental, au Maroc. La ville est sur le territoire de la tribu arabe rifaine des Beni Mansour, appartenant à la tribu de Triffa.",
+     "description_en": "Saïdia is a coastal town in northeastern Morocco. It is located in the Berkane Province in the north of Beni Znassen region, lying in the adjacent mediterranean coast north of Berkane, along the Mediterranean Sea to the north and Moroccan-Algerian border to the east.",
+     "lat": 35.1,
+     "lon": -2.283,
+     "url": "https://fr.wikipedia.org/wiki/Saïdia",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Grotte des Pigeons (Taforalt)",
+     "category": "historic",
+     "minutes": 60,
+     "aliases": [
+      "grotte des pigeons",
+      "taforalt"
+     ],
+     "description": "La grotte des Pigeons, ou grotte de Taforalt ou Ifri n Tafoughalt, est un site préhistorique situé au Maroc, près du village de Tafoughalt, dans le massif des Béni-Snassen, dans le Nord-Est du pays.",
+     "description_en": "Taforalt, or Grotte des Pigeons, is a cave in the province of Berkane, Aït Iznasen region, Morocco, possibly the oldest cemetery in North Africa. It contained at least 34 Iberomaurusian adolescent and adult human skeletons, as well as younger ones, from the Upper Palaeolithic between 15,100 and 14,000 calendar years ago.",
+     "lat": 34.81055556,
+     "lon": -2.40833333,
+     "url": "https://fr.wikipedia.org/wiki/Grotte_des_Pigeons",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Figuig",
+     "category": "historic",
+     "minutes": 240,
+     "aliases": [
+      "figuig"
+     ],
+     "description": "Figuig, est une ville située à l'extrême-est du Maroc, dans la région de l'Oriental (Maroc), à environ 368 km au sud de Oujda et 254 km au nord-est de Merzouga. La ville-palmeraie est nichée au cœur d'un cercle de petites montagnes.",
+     "description_en": "Figuig or Figig is an oasis town in eastern Morocco near the Atlas Mountains, on the border with Algeria. The town is built around an oasis of date palms, surrounded by rugged, mountainous wilderness.",
+     "lat": 32.1,
+     "lon": -1.233333,
+     "url": "https://fr.wikipedia.org/wiki/Figuig",
+     "source": "Wikipédia"
+    },
+    {
+     "name": "Oasis de Sidi Yahia",
+     "category": "attraction",
+     "minutes": 45,
+     "aliases": [
+      "oasis de sidi yahia",
+      "sidi yahia",
+      "sidi yahya",
+      "sidi yahya ben younes"
+     ],
+     "description": "Une oasis à quelques kilomètres d'Oujda, avec palmiers, source et marabouts, lieu de promenade et de pèlerinage.",
+     "description_en": null,
+     "lat": 34.6650293,
+     "lon": -1.8638028,
+     "url": null,
+     "source": "Guide Trip Planner"
+    },
+    {
+     "name": "Monts des Beni Snassen",
+     "category": "park",
+     "minutes": 180,
+     "aliases": [
+      "beni snassen",
+      "monts des beni snassen",
+      "monts des beni-snassen",
+      "zegzel"
+     ],
+     "description": "Un petit massif verdoyant au nord-ouest d'Oujda, avec gorges, grottes et vergers, dont la vallée du Zegzel, connue pour ses mandariniers et ses néfliers.",
+     "description_en": null,
+     "lat": 34.8414927,
+     "lon": -2.355503,
+     "url": null,
+     "source": "Guide Trip Planner"
+    }
+   ]
+  }
+ },
+ "dishes": [
+  {
+   "name": "Tajine",
+   "aliases": [
+    "tagine",
+    "tajine",
+    "tajines"
+   ],
+   "cities": [],
+   "description": "Un tajine ou tagine ou tadjine est tout autant un plat de cuisson et de service, en terre cuite, large et peu profond surmonté d'un couvercle parfois vernissé qui peut ou non être conique, qu'une préparation culinaire de type ragoût cuite dans cet ustensile.",
+   "url": "https://fr.wikipedia.org/wiki/Tajine"
+  },
+  {
+   "name": "Couscous",
+   "aliases": [
+    "couscous",
+    "kseksou",
+    "seksou"
+   ],
+   "cities": [],
+   "description": "Le couscous est d'une part une semoule de blé dur préparée à l'huile d'olive (un des aliments de base traditionnels de la cuisine des pays du Maghreb) et d'autre part une spécialité culinaire issue de la cuisine berbère, à base de légumes, d'épices, d'huile d'olive et de viande (rouge ou de volaille) ou de poisson.",
+   "url": "https://fr.wikipedia.org/wiki/Couscous"
+  },
+  {
+   "name": "Pastilla",
+   "aliases": [
+    "bastilla",
+    "bestila",
+    "pastela",
+    "pastilla"
+   ],
+   "cities": [
+    "fes"
+   ],
+   "description": "La pastilla est un plat traditionnel du Maghreb, constitué d'une sorte de feuilleté (de « feuille » qui se dit ouarka, proche de celle de brik), à base d'oignon, de pigeons (ou de poulet, de pintade, ou encore, plus récemment, de fruits de mer), de persil, de coriandre, d'œuf dur et d'amandes, mélange de sucré et de salé, parfumé à la cannelle.",
+   "url": "https://fr.wikipedia.org/wiki/Pastilla"
+  },
+  {
+   "name": "Harira",
+   "aliases": [
+    "harira",
+    "hrira"
+   ],
+   "cities": [
+    "fes"
+   ],
+   "description": "La harira est une soupe traditionnelle du Maroc et de l'Algérie d'origine andalouse. Elle est constituée de tomates, de légumes, de viande et d'oignon.",
+   "url": "https://fr.wikipedia.org/wiki/Harira"
+  },
+  {
+   "name": "Tanjia",
+   "aliases": [
+    "tangia",
+    "tanjia",
+    "tanjiya"
+   ],
+   "cities": [
+    "marrakech"
+   ],
+   "description": "La tangia, tanjia ou tanjia maarakchia, est un plat traditionnel de la ville de Marrakech. Ce plat est réputé pour être préparé par les hommes.",
+   "url": "https://fr.wikipedia.org/wiki/Tangia"
+  },
+  {
+   "name": "Rfissa",
+   "aliases": [
+    "rfissa",
+    "trid"
+   ],
+   "cities": [],
+   "description": "La rfissa, également appelée trid, est un mets culinaire, à base de msemmen (crêpe maghrébine). La rfissa marocaine fait partie des traditions culinaires de ce pays. Elle est à base d'un bouillon de lentilles, d'oignons, de gingembre, de coriandre, de safran, de ras el hanout et de fenugrec, qui lui procure sa saveur.",
+   "url": "https://fr.wikipedia.org/wiki/Rfissa"
+  },
+  {
+   "name": "Méchoui",
+   "aliases": [
+    "mechoui"
+   ],
+   "cities": [
+    "marrakech"
+   ],
+   "description": "Le méchoui est un mets culinaire d’Afrique du Nord composé le plus souvent d’un mouton ou d’un agneau entier rôti à la broche, sur les braises d'un feu de bois. Le mot vient du verbe arabe « šawa » (se lit : chawa) qui signifie « griller », « rôtir ».",
+   "url": "https://fr.wikipedia.org/wiki/Méchoui"
+  },
+  {
+   "name": "Thé à la menthe",
+   "aliases": [
+    "atay",
+    "the a la menthe",
+    "the marocain"
+   ],
+   "cities": [],
+   "description": "Le thé à la menthe (en arabe maghrébin : أتاي (atāy), لأتاي (latāy) ou tay, en berbère du nord : ⴰⵜⴰⵢ, atay, et en tawellemmet : ⵛⵂⴷ, ecehid) est une boisson chaude originaire du Maghreb, réalisée à partir de feuilles de thé vert gunpowder et de feuilles de menthe.",
+   "url": "https://fr.wikipedia.org/wiki/Thé_à_la_menthe"
+  },
+  {
+   "name": "Zaalouk",
+   "aliases": [
+    "zaalouk"
+   ],
+   "cities": [],
+   "description": "Le zaalouk ou zaâlouk ou zaâlouka est une spécialité culinaire traditionnelle des cuisines marocaine et algérienne à base d'aubergines, de tomates, d'herbes aromatiques, d'épices et d'huile d'olive.",
+   "url": "https://fr.wikipedia.org/wiki/Zaalouk"
+  },
+  {
+   "name": "Msemen",
+   "aliases": [
+    "meloui",
+    "msemen"
+   ],
+   "cities": [],
+   "description": "Le msemmen, également orthographié msemen et m'semen, est une sorte de crêpe feuilletée. Spécialité culinaire du Maghreb, on en trouve des variétés différentes selon les régions, notamment en Algérie, au Maroc et en Tunisie.",
+   "url": "https://fr.wikipedia.org/wiki/Msemmen"
+  },
+  {
+   "name": "Baghrir",
+   "aliases": [
+    "baghrir",
+    "beghrir"
+   ],
+   "cities": [],
+   "description": "Le baghrir, ghrayef, khringo, tibouâjajin, appelé aussi en français crêpes mille trous ou crêpes nid d'abeille est une crêpe répandue au Maghreb préparée à base de semoule ou de farine, de levure et de sel, servie chaude, généralement imbibée de beurre et de miel.",
+   "url": "https://fr.wikipedia.org/wiki/Baghrir"
+  },
+  {
+   "name": "Amlou",
+   "aliases": [
+    "amlou"
+   ],
+   "cities": [
+    "essaouira",
+    "agadir",
+    "taroudant"
+   ],
+   "description": "L'amlou est une préparation culinaire de la région du Souss (Maroc) que les Marocains et particulièrement les Chleuhs ont l'habitude de consommer. Cette pâte à tartiner traditionnelle marocaine se compose d'huile d'argan, d'amandes grillées et peut contenir du miel.",
+   "url": "https://fr.wikipedia.org/wiki/Amlou"
+  },
+  {
+   "name": "Sellou",
+   "aliases": [
+    "sellou",
+    "sfouf"
+   ],
+   "cities": [],
+   "description": "Le sellou ou slilou, aussi appelé sfouf, dont une variante est la zammita, est un dessert consommé au Maroc, et qui existe aussi en Algérie. Très nutritif, il est préparé à base de farine grillée, mélangée à des amandes torréfiées, du miel, du sésame, du beurre fondu, et d'autres épices telles que l'anis et le fenouil.",
+   "url": "https://fr.wikipedia.org/wiki/Sellou"
+  },
+  {
+   "name": "Chebakia",
+   "aliases": [
+    "chebakia",
+    "chebbakia"
+   ],
+   "cities": [],
+   "description": "La chebakia (ou chbakia), appelée également griwech (aussi griouech ou griwèche) en Algérie ou m'kharqa (ou l’mkharqa) au Maroc, est une pâtisserie de forme roulée originaire du Maghreb, à base de farine, de matière grasse, de miel et d'eau de fleur d'oranger.",
+   "url": "https://fr.wikipedia.org/wiki/Chebakia"
+  },
+  {
+   "name": "Bissara",
+   "aliases": [
+    "bessara",
+    "bissara"
+   ],
+   "cities": [
+    "tanger",
+    "chefchaouen"
+   ],
+   "description": "La bissara est un plat à base de fèves ou de pois secs, appartenant à la cuisine marocaine.",
+   "url": "https://fr.wikipedia.org/wiki/Bissara"
+  },
+  {
+   "name": "Cornes de gazelle",
+   "aliases": [
+    "corne de gazelle",
+    "cornes de gazelle",
+    "kaab el ghzal"
+   ],
+   "cities": [
+    "fes"
+   ],
+   "description": "La corne de gazelle est une pâtisserie maghrébine en forme de croissant à base d'amandes. C'est une patisserie appelée tcharek ou tcharak en Algérie, alors qu'elle prend pour nom kaʿb al ḡazāl au Maroc et aussi en Algérie, notamment à Tlemcen.",
+   "url": "https://fr.wikipedia.org/wiki/Corne_de_gazelle"
+  },
+  {
+   "name": "Khlii",
+   "aliases": [
+    "khlea",
+    "khlia",
+    "khlii"
+   ],
+   "cities": [
+    "fes"
+   ],
+   "description": "De la viande séchée au soleil avec des épices, puis confite et conservée dans la graisse. À Fès, on la mange surtout au petit-déjeuner, avec des œufs.",
+   "url": null
+  },
+  {
+   "name": "Kalinté",
+   "aliases": [
+    "caliente",
+    "kalinte",
+    "karane"
+   ],
+   "cities": [
+    "tanger",
+    "oujda"
+   ],
+   "description": "Un flan salé de farine de pois chiches cuit au four, servi chaud en part avec du cumin et du piment. C'est l'en-cas de rue typique de Tanger, à quelques dirhams.",
+   "url": "https://fr.wikipedia.org/wiki/Karantika"
+  },
+  {
+   "name": "Huile d'argan",
+   "aliases": [
+    "argan",
+    "huile d'argan"
+   ],
+   "cities": [
+    "essaouira",
+    "agadir",
+    "taroudant"
+   ],
+   "description": "L'huile d'argan ou l'huile d'argane est une huile végétale produite à partir des fruits de l'arganier et riche en vitamine A, vitamine E (Tocophérol), en antioxydants et en acides gras essentiels. Elle est produite à partir des noyaux de l'arganier (Argania spinosa L.), qui est originaire du Maroc et du sud-ouest de l'Algérie.",
+   "url": "https://fr.wikipedia.org/wiki/Huile_d'argan"
+  },
+  {
+   "name": "Medfouna",
+   "aliases": [
+    "madfouna",
+    "medfouna"
+   ],
+   "cities": [
+    "merzouga"
+   ],
+   "description": "La medfouna, appelée aussi « pizza berbère » ou « pizza du désert » est un mets culinaire traditionnel et rustique originaire du Maroc préparé d'une pâte de forme ronde et fourrée, moelleuse à l'intérieur et croustillante à l'extérieur.",
+   "url": "https://fr.wikipedia.org/wiki/Medfouna_(Maroc)"
+  }
+ ],
+ "events": [
+  {
+   "name": "Festival Gnaoua et musiques du monde",
+   "when": "juin",
+   "city": "essaouira",
+   "aliases": [
+    "festival gnaoua",
+    "festival gnaoua et musiques du monde",
+    "gnaoua"
+   ],
+   "description": "Le Festival Gnaoua et Musiques du Monde est un festival de musique marocain créé en 1998 afin de mettre en valeur la culture des Gnaoua.",
+   "url": "https://fr.wikipedia.org/wiki/Festival_Gnaoua_et_Musiques_du_monde"
+  },
+  {
+   "name": "Festival international du film",
+   "when": "fin novembre - décembre",
+   "city": "marrakech",
+   "aliases": [
+    "festival du film",
+    "festival international du film"
+   ],
+   "description": "Le Festival international du film de Marrakech est un festival de cinéma organisé annuellement à Marrakech, depuis 2001. Dans le but de « promouvoir le 7e art au Maroc et au niveau international », il accueille des réalisateurs, acteurs, producteurs et autres professionnels « du monde entier ».",
+   "url": "https://fr.wikipedia.org/wiki/Festival_international_du_film_de_Marrakech"
+  },
+  {
+   "name": "Festival des musiques sacrées du monde",
+   "when": "printemps",
+   "city": "fes",
+   "aliases": [
+    "festival des musiques sacrees du monde",
+    "musiques sacrees"
+   ],
+   "description": "Le Festival de Fès des musiques sacrées du monde a lieu chaque année au début de juin dans la ville de Fès, au Maroc.",
+   "url": "https://fr.wikipedia.org/wiki/Festival_de_Fès_des_musiques_sacrées_du_monde"
+  },
+  {
+   "name": "Mawazine",
+   "when": "mai - juin",
+   "city": "rabat",
+   "aliases": [
+    "mawazine"
+   ],
+   "description": "Le Festival Mawazine est un événement musical majeur qui se tient chaque année à Rabat et Salé, au Maroc, depuis 2001. Créé sous l'impulsion de l'association Maroc Cultures, il célèbre la diversité musicale mondiale en réunissant des artistes de renommée internationale et des talents émergents.",
+   "url": "https://fr.wikipedia.org/wiki/Festival_Mawazine"
+  },
+  {
+   "name": "Festival Timitar",
+   "when": "été",
+   "city": "agadir",
+   "aliases": [
+    "festival timitar",
+    "timitar"
+   ],
+   "description": "Un festival de musique d'Agadir consacré aux musiques amazighes et du monde, avec de grands concerts gratuits.",
+   "url": null
+  },
+  {
+   "name": "Moussem culturel international",
+   "when": "été",
+   "city": "asilah",
+   "aliases": [
+    "moussem culturel international",
+    "moussem d'asilah"
+   ],
+   "description": "Le rendez-vous artistique d'Asilah : peintres, écrivains et musiciens s'y retrouvent, et les murs de la médina reçoivent de nouvelles fresques.",
+   "url": null
+  },
+  {
+   "name": "Festival national des arts populaires",
+   "when": "été",
+   "city": "marrakech",
+   "aliases": [
+    "arts populaires",
+    "festival national des arts populaires"
+   ],
+   "description": "Le Festival National des Arts Populaires du Maroc est une manifestation folklorique créée par le roi du Maroc Mohammed V en 1959. Ce festival a pour objectif la mise en lumière des traditions ancestrales de chaque région du pays à l’époque de la décolonisation. Cet événement se déroule chaque année durant l’été à Marrakech.",
+   "url": "https://fr.wikipedia.org/wiki/Festival_national_des_arts_populaires_de_Marrakech"
+  },
+  {
+   "name": "Tanjazz (festival de jazz)",
+   "when": "septembre",
+   "city": "tanger",
+   "aliases": [
+    "tanjazz"
+   ],
+   "description": "Tanjazz est un festival de jazz fondé en 2000 par Philippe Lorin qui en a assuré la présidence jusqu'en 2019. Aujourd'hui il est présidé par Moulay Ahmed Alami. C'est un festival organisé chaque année à Tanger au Maroc, il est consacré à tous les types de musique s'apparentant au jazz.",
+   "url": "https://fr.wikipedia.org/wiki/Tanjazz"
+  },
+  {
+   "name": "Jazzablanca",
+   "when": "été",
+   "city": "casablanca",
+   "aliases": [
+    "jazzablanca"
+   ],
+   "description": "Jazzablanca est un festival international de jazz organisé annuellement à Casablanca, au Maroc, depuis 2006. Il se déroule généralement au début du mois de juillet et accueille pendant plusieurs jours des concerts, des animations culturelles et des activités de formation, attirant un large public local et international.",
+   "url": "https://fr.wikipedia.org/wiki/Jazzablanca"
+  },
+  {
+   "name": "Moussem de Moulay Abdellah Amghar (fantasia)",
+   "when": "août",
+   "city": "el-jadida",
+   "aliases": [
+    "moussem de moulay abdellah amghar",
+    "moussem moulay abdellah"
+   ],
+   "description": "L'un des plus grands moussems du pays, près d'El Jadida, célèbre pour ses spectacles de fantasia avec des centaines de cavaliers.",
+   "url": null
+  }
+ ],
+ "country": {
+  "traditions": {
+   "keywords": [
+    "tradition",
+    "traditions",
+    "coutume",
+    "coutumes",
+    "politesse",
+    "savoir vivre",
+    "usages",
+    "3adat",
+    "hospitalite"
+   ],
+   "text": "Quelques usages utiles au Maroc :\n• On se salue avec « Salam alaykoum » ; on demande des nouvelles de la famille avant de parler affaires.\n• Le thé à la menthe est un geste d'accueil : l'accepter fait plaisir.\n• On mange et on donne de préférence avec la main droite.\n• On enlève ses chaussures en entrant dans une maison, si l'hôte le fait.\n• Demandez toujours avant de photographier quelqu'un.\n• Les démonstrations d'affection restent discrètes en public.\n• Le vendredi midi est le moment de la grande prière et du couscous : certaines boutiques ferment."
+  },
+  "tenue": {
+   "keywords": [
+    "tenue",
+    "habiller",
+    "habille",
+    "habits",
+    "vetement",
+    "vetements",
+    "s'habiller",
+    "hwayj",
+    "dress",
+    "wear"
+   ],
+   "text": "Il n'y a pas de code vestimentaire imposé, mais une tenue qui couvre épaules et genoux est appréciée dans les médinas, les villages et les lieux religieux. À la plage et dans les stations balnéaires, le maillot est normal ; couvrez-vous en quittant la plage. Prévoyez aussi une couche chaude : les soirées sont fraîches en montagne, dans le désert et en hiver."
+  },
+  "ramadan": {
+   "keywords": [
+    "ramadan",
+    "ramadane",
+    "ftour",
+    "iftar"
+   ],
+   "text": "Pendant le Ramadan, la vie change de rythme :\n• Beaucoup de cafés et restaurants ferment en journée, sauf dans les zones touristiques.\n• Les horaires des monuments, des commerces et des transports sont réduits.\n• Évitez de manger, boire ou fumer en public dans la journée, par respect.\n• Le soir, après le ftour, les villes sont très animées : c'est une belle période pour partager une harira.\nLes dates avancent d'environ 11 jours chaque année : vérifiez-les avant de réserver."
+  },
+  "argent": {
+   "keywords": [
+    "argent",
+    "monnaie",
+    "dirham",
+    "dirhams",
+    "carte bancaire",
+    "carte",
+    "distributeur",
+    "change",
+    "changer",
+    "flouss",
+    "flous",
+    "pourboire",
+    "pourboires",
+    "tip",
+    "tipping",
+    "currency"
+   ],
+   "text": "La monnaie est le dirham (DH / MAD).\n• Changez dans les banques, les bureaux de change officiels, ou retirez au distributeur.\n• Gardez du liquide : souks, taxis et petits restaurants prennent rarement la carte.\n• Pourboire habituel : on arrondit au café, et environ 5 à 10 % au restaurant si le service n'est pas compris.\n• Le dirham s'échange difficilement hors du Maroc : évitez de changer trop."
+  },
+  "negocier": {
+   "keywords": [
+    "negocier",
+    "negociation",
+    "marchander",
+    "marchandage",
+    "souks",
+    "bargain",
+    "haggle",
+    "chtara"
+   ],
+   "text": "Négocier fait partie du jeu dans les souks :\n• Demandez le prix, puis proposez calmement moins, avec le sourire.\n• Fixez votre prix maximum avant de commencer.\n• Si le prix ne va pas, remerciez et partez : on vous rappellera souvent.\n• N'annoncez pas un prix si vous ne voulez pas acheter.\n• Pas de négociation dans les supermarchés, les pharmacies, les restaurants et les ensembles artisanaux à prix affichés."
+  },
+  "alcool": {
+   "keywords": [
+    "alcool",
+    "biere",
+    "vin",
+    "boire un verre",
+    "bars"
+   ],
+   "text": "L'alcool est autorisé pour les visiteurs, mais discret :\n• On en trouve dans certains hôtels, restaurants, bars et grandes surfaces, surtout dans les grandes villes et les zones touristiques.\n• Il est rare dans les médinas et les petites villes.\n• Boire dans la rue est interdit et mal vu.\n• Pendant le Ramadan, la vente est très limitée.\n• Au volant, la tolérance est très faible : ne buvez pas si vous conduisez."
+  },
+  "securite": {
+   "keywords": [
+    "securite",
+    "danger",
+    "dangereux",
+    "dangereuse",
+    "est sur",
+    "est sure",
+    "risque",
+    "safe",
+    "safety",
+    "arnaque",
+    "arnaques",
+    "vol",
+    "scam",
+    "seule",
+    "agression",
+    "khatar"
+   ],
+   "text": "Le Maroc accueille beaucoup de voyageurs et la plupart des séjours se passent bien. Les bons réflexes :\n• Gardez vos affaires devant vous dans les médinas et les marchés.\n• Refusez poliment les faux guides ; un guide officiel porte un badge.\n• Fixez les prix avant (taxi, calèche, henné, photos).\n• La nuit, préférez les rues animées et un taxi.\n• Une femme seule peut recevoir des remarques : ignorer et entrer dans un commerce suffit souvent.\nNuméros utiles : police 19, gendarmerie 177, pompiers et ambulance 15. Consultez aussi les conseils officiels de votre pays."
+  },
+  "sante": {
+   "keywords": [
+    "sante",
+    "eau",
+    "eau du robinet",
+    "vaccin",
+    "vaccins",
+    "pharmacie",
+    "medecin",
+    "hopital",
+    "malade",
+    "water"
+   ],
+   "text": "Côté santé :\n• Buvez plutôt de l'eau en bouteille, surtout les premiers jours.\n• Lavez ou épluchez les fruits, et choisissez les stands où il y a du monde.\n• Les pharmacies sont nombreuses en ville, avec un système de garde la nuit.\n• Prenez une assurance voyage et vos médicaments habituels.\n• Protégez-vous du soleil, surtout dans le sud.\nPour les vaccins, demandez à un médecin : je ne donne pas d'avis médical. Urgences : 15."
+  },
+  "visa": {
+   "keywords": [
+    "visa",
+    "passeport",
+    "passport",
+    "formalites",
+    "entrer au maroc",
+    "douane"
+   ],
+   "text": "Beaucoup de nationalités peuvent entrer au Maroc sans visa pour un séjour touristique allant jusqu'à 90 jours, avec un passeport valide. Les règles dépendent de votre pays et peuvent changer : vérifiez auprès du consulat du Maroc avant de réserver."
+  },
+  "internet": {
+   "keywords": [
+    "internet",
+    "wifi",
+    "wi-fi",
+    "sim",
+    "carte sim",
+    "reseau mobile",
+    "reseau",
+    "4g",
+    "prise",
+    "prises",
+    "electricite",
+    "plug"
+   ],
+   "text": "Pour rester connecté :\n• Trois opérateurs vendent des cartes SIM prépayées : Maroc Telecom, Orange et Inwi (passeport demandé).\n• Le Wi-Fi est courant dans les hôtels et les cafés.\n• Prises électriques de type C et E, 220 V, comme en France.\n• Indicatif du Maroc : +212."
+  },
+  "langues": {
+   "keywords": [
+    "langue",
+    "langues",
+    "parle t on",
+    "parler",
+    "mots",
+    "phrases",
+    "expressions",
+    "darija",
+    "vocabulaire",
+    "bonjour en arabe",
+    "language",
+    "phrase"
+   ],
+   "text": "Au Maroc, les langues officielles sont l'arabe et l'amazighe ; la darija est la langue de tous les jours et le français est très utilisé.\nQuelques mots en darija :\n• Salam : bonjour\n• Labas ? : ça va ?\n• Chokran : merci\n• 3afak : s'il te plaît\n• Bch7al ? : combien ?\n• Ghali bezzaf : trop cher\n• Fin… ? : où est… ?\n• Bslama : au revoir"
+  },
+  "transport": {
+   "keywords": [
+    "transport",
+    "transports",
+    "se deplacer",
+    "train",
+    "trains",
+    "bus",
+    "taxi",
+    "taxis",
+    "voiture",
+    "louer",
+    "location",
+    "autocar",
+    "conduire",
+    "permis",
+    "tgv",
+    "al boraq",
+    "oncf",
+    "ctm",
+    "supratours"
+   ],
+   "text": "Se déplacer au Maroc :\n• Train (ONCF) : pratique entre Tanger, Rabat, Casablanca, Marrakech, Meknès, Fès et Oujda. La ligne à grande vitesse Al Boraq relie Tanger, Rabat et Casablanca.\n• Autocar (CTM, Supratours) : utile là où il n'y a pas de train, comme Agadir, Essaouira, Chefchaouen ou Merzouga.\n• Grand taxi : partagé, entre villes proches, prix par place.\n• Petit taxi : en ville seulement ; demandez le compteur.\n• Voiture : idéale pour l'Atlas et le sud ; respectez les limitations, les contrôles sont fréquents.\nLes horaires changent : vérifiez sur les sites des compagnies."
+  },
+  "saison": {
+   "keywords": [
+    "quand partir",
+    "quand aller",
+    "quand venir",
+    "meilleure periode",
+    "meilleure saison",
+    "quelle saison",
+    "quel mois",
+    "best time"
+   ],
+   "text": "La meilleure période dépend de l'endroit :\n• Printemps (mars à mai) et automne (septembre à novembre) : idéal presque partout, surtout Marrakech, Fès et le désert.\n• Été : préférez la côte (Essaouira, Asilah, Tanger, Al Hoceïma) ou la montagne (Ifrane) ; il fait très chaud à l'intérieur et dans le sud.\n• Hiver : doux à Agadir, frais ailleurs, neige possible à Ifrane et dans l'Atlas ; nuits froides dans le désert.\nDites-moi un mois et je vous propose des villes."
+  }
+ },
+ "roads": {
+  "casablanca|marrakech": [
+   240,
+   170
+  ],
+  "casablanca|rabat": [
+   93,
+   72
+  ],
+  "casablanca|fes": [
+   300,
+   210
+  ],
+  "casablanca|tanger": [
+   344,
+   237
+  ],
+  "casablanca|chefchaouen": [
+   342,
+   319
+  ],
+  "casablanca|essaouira": [
+   361,
+   279
+  ],
+  "casablanca|agadir": [
+   461,
+   306
+  ],
+  "casablanca|meknes": [
+   242,
+   174
+  ],
+  "casablanca|tetouan": [
+   392,
+   274
+  ],
+  "casablanca|ouarzazate": [
+   429,
+   376
+  ],
+  "casablanca|merzouga": [
+   654,
+   597
+  ],
+  "casablanca|ifrane": [
+   298,
+   238
+  ],
+  "casablanca|el-jadida": [
+   103,
+   78
+  ],
+  "casablanca|al-hoceima": [
+   557,
+   443
+  ],
+  "casablanca|asilah": [
+   301,
+   203
+  ],
+  "casablanca|taroudant": [
+   482,
+   329
+  ],
+  "casablanca|zagora": [
+   585,
+   553
+  ],
+  "casablanca|safi": [
+   240,
+   164
+  ],
+  "casablanca|oujda": [
+   616,
+   410
+  ],
+  "marrakech|rabat": [
+   318,
+   216
+  ],
+  "marrakech|fes": [
+   526,
+   354
+  ],
+  "marrakech|tanger": [
+   570,
+   381
+  ],
+  "marrakech|chefchaouen": [
+   567,
+   463
+  ],
+  "marrakech|essaouira": [
+   186,
+   164
+  ],
+  "marrakech|agadir": [
+   249,
+   180
+  ],
+  "marrakech|meknes": [
+   468,
+   318
+  ],
+  "marrakech|tetouan": [
+   617,
+   418
+  ],
+  "marrakech|ouarzazate": [
+   192,
+   218
+  ],
+  "marrakech|merzouga": [
+   552,
+   605
+  ],
+  "marrakech|ifrane": [
+   524,
+   382
+  ],
+  "marrakech|el-jadida": [
+   202,
+   193
+  ],
+  "marrakech|al-hoceima": [
+   782,
+   587
+  ],
+  "marrakech|asilah": [
+   527,
+   347
+  ],
+  "marrakech|taroudant": [
+   269,
+   204
+  ],
+  "marrakech|zagora": [
+   347,
+   396
+  ],
+  "marrakech|safi": [
+   158,
+   184
+  ],
+  "marrakech|oujda": [
+   842,
+   554
+  ],
+  "rabat|fes": [
+   203,
+   143
+  ],
+  "rabat|tanger": [
+   247,
+   172
+  ],
+  "rabat|chefchaouen": [
+   245,
+   254
+  ],
+  "rabat|essaouira": [
+   451,
+   333
+  ],
+  "rabat|agadir": [
+   540,
+   353
+  ],
+  "rabat|meknes": [
+   145,
+   107
+  ],
+  "rabat|tetouan": [
+   295,
+   209
+  ],
+  "rabat|ouarzazate": [
+   508,
+   423
+  ],
+  "rabat|merzouga": [
+   585,
+   570
+  ],
+  "rabat|ifrane": [
+   201,
+   171
+  ],
+  "rabat|el-jadida": [
+   192,
+   132
+  ],
+  "rabat|al-hoceima": [
+   460,
+   376
+  ],
+  "rabat|asilah": [
+   205,
+   138
+  ],
+  "rabat|taroudant": [
+   560,
+   376
+  ],
+  "rabat|zagora": [
+   663,
+   600
+  ],
+  "rabat|safi": [
+   330,
+   218
+  ],
+  "rabat|oujda": [
+   519,
+   343
+  ],
+  "fes|tanger": [
+   289,
+   280
+  ],
+  "fes|chefchaouen": [
+   193,
+   231
+  ],
+  "fes|essaouira": [
+   659,
+   471
+  ],
+  "fes|agadir": [
+   748,
+   490
+  ],
+  "fes|meknes": [
+   67,
+   54
+  ],
+  "fes|tetouan": [
+   250,
+   296
+  ],
+  "fes|ouarzazate": [
+   716,
+   560
+  ],
+  "fes|merzouga": [
+   462,
+   492
+  ],
+  "fes|ifrane": [
+   66,
+   71
+  ],
+  "fes|el-jadida": [
+   401,
+   269
+  ],
+  "fes|al-hoceima": [
+   270,
+   256
+  ],
+  "fes|asilah": [
+   246,
+   246
+  ],
+  "fes|taroudant": [
+   769,
+   514
+  ],
+  "fes|zagora": [
+   651,
+   704
+  ],
+  "fes|safi": [
+   538,
+   356
+  ],
+  "fes|oujda": [
+   329,
+   224
+  ],
+  "tanger|chefchaouen": [
+   109,
+   120
+  ],
+  "tanger|essaouira": [
+   701,
+   498
+  ],
+  "tanger|agadir": [
+   790,
+   518
+  ],
+  "tanger|meknes": [
+   345,
+   246
+  ],
+  "tanger|tetouan": [
+   57,
+   59
+  ],
+  "tanger|ouarzazate": [
+   758,
+   588
+  ],
+  "tanger|merzouga": [
+   785,
+   709
+  ],
+  "tanger|ifrane": [
+   401,
+   310
+  ],
+  "tanger|el-jadida": [
+   443,
+   297
+  ],
+  "tanger|al-hoceima": [
+   286,
+   301
+  ],
+  "tanger|asilah": [
+   48,
+   44
+  ],
+  "tanger|taroudant": [
+   811,
+   541
+  ],
+  "tanger|zagora": [
+   914,
+   765
+  ],
+  "tanger|safi": [
+   580,
+   383
+  ],
+  "tanger|oujda": [
+   719,
+   482
+  ],
+  "chefchaouen|essaouira": [
+   700,
+   581
+  ],
+  "chefchaouen|agadir": [
+   790,
+   601
+  ],
+  "chefchaouen|meknes": [
+   191,
+   228
+  ],
+  "chefchaouen|tetouan": [
+   61,
+   75
+  ],
+  "chefchaouen|ouarzazate": [
+   758,
+   670
+  ],
+  "chefchaouen|merzouga": [
+   638,
+   705
+  ],
+  "chefchaouen|ifrane": [
+   259,
+   302
+  ],
+  "chefchaouen|el-jadida": [
+   442,
+   379
+  ],
+  "chefchaouen|al-hoceima": [
+   218,
+   259
+  ],
+  "chefchaouen|asilah": [
+   149,
+   142
+  ],
+  "chefchaouen|taroudant": [
+   810,
+   624
+  ],
+  "chefchaouen|zagora": [
+   913,
+   848
+  ],
+  "chefchaouen|safi": [
+   579,
+   466
+  ],
+  "chefchaouen|oujda": [
+   474,
+   449
+  ],
+  "essaouira|agadir": [
+   176,
+   175
+  ],
+  "essaouira|meknes": [
+   599,
+   433
+  ],
+  "essaouira|tetouan": [
+   749,
+   534
+  ],
+  "essaouira|ouarzazate": [
+   377,
+   376
+  ],
+  "essaouira|merzouga": [
+   737,
+   763
+  ],
+  "essaouira|ifrane": [
+   656,
+   497
+  ],
+  "essaouira|el-jadida": [
+   270,
+   219
+  ],
+  "essaouira|al-hoceima": [
+   914,
+   702
+  ],
+  "essaouira|asilah": [
+   658,
+   462
+  ],
+  "essaouira|taroudant": [
+   297,
+   233
+  ],
+  "essaouira|zagora": [
+   533,
+   554
+  ],
+  "essaouira|safi": [
+   121,
+   116
+  ],
+  "essaouira|oujda": [
+   973,
+   669
+  ],
+  "agadir|meknes": [
+   689,
+   453
+  ],
+  "agadir|tetouan": [
+   838,
+   554
+  ],
+  "agadir|ouarzazate": [
+   337,
+   344
+  ],
+  "agadir|merzouga": [
+   648,
+   681
+  ],
+  "agadir|ifrane": [
+   745,
+   517
+  ],
+  "agadir|el-jadida": [
+   412,
+   323
+  ],
+  "agadir|al-hoceima": [
+   1003,
+   722
+  ],
+  "agadir|asilah": [
+   748,
+   482
+  ],
+  "agadir|taroudant": [
+   79,
+   75
+  ],
+  "agadir|zagora": [
+   468,
+   428
+  ],
+  "agadir|safi": [
+   289,
+   252
+  ],
+  "agadir|oujda": [
+   1062,
+   689
+  ],
+  "meknes|tetouan": [
+   399,
+   285
+  ],
+  "meknes|ouarzazate": [
+   664,
+   527
+  ],
+  "meknes|merzouga": [
+   448,
+   479
+  ],
+  "meknes|ifrane": [
+   64,
+   79
+  ],
+  "meknes|el-jadida": [
+   348,
+   235
+  ],
+  "meknes|al-hoceima": [
+   324,
+   287
+  ],
+  "meknes|asilah": [
+   309,
+   213
+  ],
+  "meknes|taroudant": [
+   717,
+   480
+  ],
+  "meknes|zagora": [
+   637,
+   691
+  ],
+  "meknes|safi": [
+   486,
+   322
+  ],
+  "meknes|oujda": [
+   384,
+   254
+  ],
+  "tetouan|ouarzazate": [
+   807,
+   623
+  ],
+  "tetouan|merzouga": [
+   833,
+   744
+  ],
+  "tetouan|ifrane": [
+   450,
+   345
+  ],
+  "tetouan|el-jadida": [
+   491,
+   332
+  ],
+  "tetouan|al-hoceima": [
+   230,
+   246
+  ],
+  "tetouan|asilah": [
+   96,
+   79
+  ],
+  "tetouan|taroudant": [
+   859,
+   576
+  ],
+  "tetouan|zagora": [
+   962,
+   800
+  ],
+  "tetouan|safi": [
+   628,
+   418
+  ],
+  "tetouan|oujda": [
+   477,
+   467
+  ],
+  "ouarzazate|merzouga": [
+   360,
+   389
+  ],
+  "ouarzazate|ifrane": [
+   523,
+   539
+  ],
+  "ouarzazate|el-jadida": [
+   393,
+   410
+  ],
+  "ouarzazate|al-hoceima": [
+   971,
+   796
+  ],
+  "ouarzazate|asilah": [
+   716,
+   556
+  ],
+  "ouarzazate|taroudant": [
+   258,
+   281
+  ],
+  "ouarzazate|zagora": [
+   156,
+   179
+  ],
+  "ouarzazate|safi": [
+   349,
+   401
+  ],
+  "ouarzazate|oujda": [
+   1030,
+   763
+  ],
+  "merzouga|ifrane": [
+   397,
+   424
+  ],
+  "merzouga|el-jadida": [
+   736,
+   648
+  ],
+  "merzouga|al-hoceima": [
+   693,
+   699
+  ],
+  "merzouga|asilah": [
+   742,
+   672
+  ],
+  "merzouga|taroudant": [
+   568,
+   617
+  ],
+  "merzouga|zagora": [
+   289,
+   340
+  ],
+  "merzouga|safi": [
+   874,
+   735
+  ],
+  "merzouga|oujda": [
+   614,
+   540
+  ],
+  "ifrane|el-jadida": [
+   398,
+   295
+  ],
+  "ifrane|al-hoceima": [
+   310,
+   293
+  ],
+  "ifrane|asilah": [
+   358,
+   273
+  ],
+  "ifrane|taroudant": [
+   766,
+   539
+  ],
+  "ifrane|zagora": [
+   586,
+   636
+  ],
+  "ifrane|safi": [
+   535,
+   381
+  ],
+  "ifrane|oujda": [
+   369,
+   261
+  ],
+  "el-jadida|al-hoceima": [
+   656,
+   501
+  ],
+  "el-jadida|asilah": [
+   400,
+   261
+  ],
+  "el-jadida|taroudant": [
+   433,
+   348
+  ],
+  "el-jadida|zagora": [
+   548,
+   586
+  ],
+  "el-jadida|safi": [
+   150,
+   105
+  ],
+  "el-jadida|oujda": [
+   715,
+   468
+  ],
+  "al-hoceima|asilah": [
+   326,
+   321
+  ],
+  "al-hoceima|taroudant": [
+   1025,
+   747
+  ],
+  "al-hoceima|zagora": [
+   883,
+   911
+  ],
+  "al-hoceima|safi": [
+   795,
+   589
+  ],
+  "al-hoceima|oujda": [
+   262,
+   243
+  ],
+  "asilah|taroudant": [
+   768,
+   507
+  ],
+  "asilah|zagora": [
+   871,
+   731
+  ],
+  "asilah|safi": [
+   538,
+   349
+  ],
+  "asilah|oujda": [
+   677,
+   448
+  ],
+  "taroudant|zagora": [
+   389,
+   366
+  ],
+  "taroudant|safi": [
+   309,
+   272
+  ],
+  "taroudant|oujda": [
+   1082,
+   710
+  ],
+  "zagora|safi": [
+   504,
+   579
+  ],
+  "zagora|oujda": [
+   845,
+   799
+  ],
+  "safi|oujda": [
+   852,
+   555
+  ]
+ }
+}

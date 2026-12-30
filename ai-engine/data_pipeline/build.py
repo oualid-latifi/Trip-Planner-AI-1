@@ -19,6 +19,7 @@ from app.nlu.embeddings import normalize
 TODAY = date.today().isoformat()
 OUT = ROOT / "data" / "dataset.json"
 REPORT = ROOT / "data" / "quality_report.md"
+ONLY_COUNTRIES = {"MA"}      # l'application couvre le Maroc ; les autres villes de cities.json servent à reconnaître les noms (« pas dans ma base »)
 
 SECTION_TOPIC = {
     "understand": "overview", "history": "overview", "orientation": "overview", "districts": "overview",
@@ -195,7 +196,7 @@ def build_places(city, lat, lon, stats):
         for el in raw.get("elements", []):
             tags = el.get("tags", {})
             cat = place_category(tags)
-            name = (tags.get("name:en") or tags.get("name") or "").strip()
+            name = (tags.get("name:fr") or tags.get("name:en") or tags.get("name") or "").strip()
             plat = el.get("lat") or el.get("center", {}).get("lat")
             plon = el.get("lon") or el.get("center", {}).get("lon")
             oid = f"{el['type'][0]}{el['id']}"
@@ -260,7 +261,7 @@ def build_transport(city, lat, lon):
         det = f"Code IATA {tags['iata']}" if "iata" in tags else None
         d = haversine(lat, lon, plat, plon)
         det = (det + ", " if det else "") + f"à environ {d:.0f} km du centre"
-        rows.append({"mode": mode, "name": tags.get("name:en") or tags["name"], "latitude": round(plat, 6),
+        rows.append({"mode": mode, "name": tags.get("name:fr") or tags.get("name:en") or tags["name"], "latitude": round(plat, 6),
                      "longitude": round(plon, 6), "details": det, "dist": d, "source": "OpenStreetMap",
                      "source_url": "https://www.openstreetmap.org/", "updated_at": TODAY, "is_estimate": False})
     out, seen = [], set()
@@ -397,6 +398,8 @@ def main():
     cities = json.loads((Path(__file__).parent / "cities.json").read_text("utf8"))
     report, data = {}, []
     for city in cities:
+        if city["cc"] not in ONLY_COUNTRIES:
+            continue
         c = build_city(city, report)
         if not c:
             continue
@@ -406,6 +409,10 @@ def main():
             print(f"  ! {city['name']} rejetée : {errs}")
             continue
         data.append(c)
+    from .enrich import enrich
+    enrich(data, TODAY)
+    for c in data:
+        report[c["name"]].update(n_places=len(c["places"]), n_chunks=len(c["chunks"]))
     OUT.write_text(json.dumps({"generated": TODAY, "cities": data}, ensure_ascii=False, indent=1), "utf8")
     write_report(report, data)
     print(f"[build] {len(data)} villes -> {OUT}")

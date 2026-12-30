@@ -78,7 +78,7 @@ T = {
  "recommend": {"en": ["Here are destinations matching your wishes: {items}.", "Based on what you told me, I'd look at: {items}."], "fr": ["Voici des destinations qui correspondent : {items}.", "D'après vos critères, je regarderais : {items}."]},
  "itinerary_ready": {"en": ["Here is a {days}-day plan for {city}. Estimated budget about {budget} {cur} for {travelers} traveler(s) (estimate). Save it to your trip if you like it.",
                             "I built a {days}-day itinerary for {city} (estimated {budget} {cur}). You can save it or ask me to adjust it."],
-                     "fr": ["Voici un programme de {days} jours à {city}. Budget estimé : environ {budget} {cur} pour {travelers} voyageur(s) (estimation). Enregistrez-le dans votre voyage s'il vous plaît.",
+                     "fr": ["Voici un programme de {days} jours à {city}. Budget estimé : environ {budget} {cur} pour {travelers} voyageur(s) (estimation). Vous pouvez l'enregistrer dans vos voyages ou me demander de le modifier.",
                             "J'ai préparé un itinéraire de {days} jours à {city} (environ {budget} {cur}, estimation). Vous pouvez l'enregistrer ou me demander de l'ajuster."]},
  "itinerary_modified": {"en": ["Done. {changes}", "Updated. {changes}"], "fr": ["C'est fait. {changes}", "Modifié. {changes}"]},
  "assume_budget": {"en": ["No budget given, so I assumed a mid-range style.", ""], "fr": ["Aucun budget indiqué : j'ai supposé un style milieu de gamme.", ""]},

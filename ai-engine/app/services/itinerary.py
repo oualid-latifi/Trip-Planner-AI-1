@@ -79,7 +79,7 @@ def _interest_bonus(p: Place, interests: list[str]) -> float:
 
 
 def _score(p: Place, interests: list[str]) -> float:
-    return 0.55 * min(1.0, (p.popularity or 0) / 0.6) + 0.45 * _interest_bonus(p, interests)
+    return 0.55 * min(1.0, p.popularity or 0) + 0.45 * _interest_bonus(p, interests)
 
 
 def _cost_pp(p: Place) -> float:
@@ -131,7 +131,7 @@ def _activity(p: Place, start: int, c: Ctx) -> dict:
 
 def _meal(kind: str, start: int, c: Ctx, near: tuple[float, float] | None, pool: list[Place], used: set[str]) -> dict:
     t = L[c.lang]
-    share = 0.2 if kind == "lunch" else 0.28
+    share = 0.13 if kind == "lunch" else 0.17           # repas = 30 % du budget journalier
     cost = c.money(c.daily_eur * share * c.travelers)
     cands = [p for p in pool if p.category in ("restaurant", "cafe") and p.name not in used and p.latitude is not None]
     chosen = None
@@ -205,6 +205,9 @@ def generate(s: Session, city: City, *, days: int, start_date: date | None, budg
             acts.append(_activity(p, cur, c))
             pos = (p.latitude, p.longitude)
             cur += dur + 20
+            nxt = g[g.index(p) + 1] if g.index(p) + 1 < len(g) else None
+            if nxt:                                # lieu éloigné : temps de route (environ 50 km/h, détours compris)
+                cur += max(0, 5 * round((dist_km(pos, (nxt.latitude, nxt.longitude)) * 1.3 / 50 * 60 - 10) / 5))
         if not lunch_done:
             acts.append(_meal("lunch", 12 * 60 + 30 if cur <= 12 * 60 + 30 else cur, c, pos, allp, used_meals))
         acts.append(_meal("dinner", 19 * 60 + 30, c, pos, allp, used_meals))
@@ -224,7 +227,8 @@ def _fit_budget(acts: list[dict], *, allowance_eur: float, c: Ctx):
         return sum((a["estimatedCost"] or 0) for a in acts) / c.rate
     while total() > allowance_eur:
         paid = [a for a in acts if a["category"] != "FOOD" and (a["estimatedCost"] or 0) > 0]
-        if not paid:
+        visits = [a for a in acts if a["category"] != "FOOD"]
+        if not paid or len(visits) == 1:                       # on garde toujours au moins une visite : ce sont les repas qui baissent
             for a in acts:                       # dernier recours : repas plus modestes (street food)
                 if a["category"] == "FOOD":
                     a["estimatedCost"] = round((a["estimatedCost"] or 0) * 0.7, 1)

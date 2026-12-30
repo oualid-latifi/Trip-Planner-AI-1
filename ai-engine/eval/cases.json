@@ -870,7 +870,7 @@
     "expect": {
      "intent": "create_itinerary",
      "ent": {
-      "city": "Tangier"
+      "city": "Tanger"
      }
     }
    }

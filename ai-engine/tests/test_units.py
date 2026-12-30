@@ -62,7 +62,7 @@ def test_jeu_de_donnees_charge_au_demarrage(client):
         s.query(City).filter_by(slug="agadir").update({"slug": "ancienne-ville"})
         s.commit()
     with TestClient(create_app()) as c:                                     # villes différentes : rechargement
-        assert c.get("/health").json()["cities"] == 8
+        assert c.get("/health").json()["cities"] == 20
     assert ensure_dataset() is False                                        # déjà à jour : rien à faire
 
 

@@ -8,6 +8,8 @@ from __future__ import annotations
 import json
 import sys
 
+from sqlalchemy import func
+
 from app.db import City, Climate, Culture, KnowledgeChunk, Place, Transport, init_db, session
 from app.nlu.embeddings import get_embedder
 from .build import OUT
@@ -55,14 +57,16 @@ def load_dataset(reset: bool = False, db_url: str | None = None, path=OUT) -> in
 
 
 def ensure_dataset() -> bool:
-    """Au démarrage : charge data/dataset.json si la base est vide ou ne contient pas les mêmes villes."""
+    """Au démarrage : charge data/dataset.json si la base est vide ou ne correspond plus au fichier (villes, lieux, date)."""
     if not OUT.exists():
         print(f"[load] {OUT} introuvable : l'assistant n'aura aucune ville")
         return False
     init_db()
-    expected = {c["slug"] for c in json.loads(OUT.read_text("utf8"))["cities"]}
+    expected = {c["slug"]: (c["name"], len(c["places"]), len(c["chunks"]), c["updated_at"]) for c in json.loads(OUT.read_text("utf8"))["cities"]}
     with session() as s:
-        present = {slug for (slug,) in s.query(City.slug)}
+        n_places = dict(s.query(Place.city_id, func.count(Place.id)).group_by(Place.city_id))
+        n_chunks = dict(s.query(KnowledgeChunk.city_id, func.count(KnowledgeChunk.id)).group_by(KnowledgeChunk.city_id))
+        present = {c.slug: (c.name, n_places.get(c.id, 0), n_chunks.get(c.id, 0), c.updated_at) for c in s.query(City)}
     if present == expected:
         return False
     load_dataset(reset=True)

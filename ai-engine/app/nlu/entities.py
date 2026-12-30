@@ -121,6 +121,7 @@ def extract_dates(t: str) -> dict[str, Any]:
 def extract_interests(t: str) -> list[str]:
     n = f" {normalize(t)} "
     found = []
+    n = f" {re.sub(r"[^a-z0-9-]+", " ", n).strip()} "                       # « l'histoire », « photo, » : ponctuation ignorée
     for key, words in INTERESTS.items():
         if any(f" {normalize(w)} " in n or f" {normalize(w)}s " in n for w in words):
             found.append(key)

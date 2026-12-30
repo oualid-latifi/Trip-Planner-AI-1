@@ -58,7 +58,8 @@ Erreurs : `{"error": {"code", "message", "details"}}`.
 
 ## Tests et mesures
 ```bash
-python -m pytest -q tests                                # 33 tests (API, 22 scénarios de dialogue, unitaires)
+python -m pytest -q tests                                # 48 tests (API, dialogue, réponses détaillées, unitaires)
+python -m eval.smart_cases 8000                          # 104 questions réelles (français, darija, anglais) sur le moteur lancé
 EMBEDDING_BACKEND=st python -m pytest -q tests           # idem avec sentence-transformers
 python -m training.latency                               # latences mesurées
 ```
@@ -68,11 +69,24 @@ Scénarios couverts : ville inconnue, fautes de frappe, information manquante, q
 - Intentions, jeu de test séparé de 672 phrases : **90,3 %** (EN 93,8 %, FR 86,9 %). Le jeu est **synthétique** : sur de vrais utilisateurs, attendez moins.
 - Latence (SQLite local, sentence-transformers, 3 × 10 messages et 3 × 5 itinéraires de 3 à 14 jours) : chat médiane 30 ms / max 60 ms ; itinéraire médiane 12 ms / max 33 ms (cibles : < 2 s et < 5 s). **Non mesurée sur PostgreSQL/pgvector ni dans Docker.**
 
+## Réponses détaillées
+| Fichier | Rôle |
+|---|---|
+| `data_pipeline/guide_src.py` | contenu rédigé par l'équipe : sites, conseils, quartiers, spécialités, fiches pratiques |
+| `data_pipeline/guide.py` | complète avec Wikipédia, OpenStreetMap et OSRM -> `data/guide.json` |
+| `data_pipeline/enrich.py` | fusionne le guide avec la base des lieux |
+| `app/nlu/rules.py` | darija -> français, surnoms des villes, repérage de plusieurs sujets dans une question |
+| `app/services/smart.py` | choisit la réponse, gère « encore », « oui », « et à Rabat ? » |
+| `app/services/answers.py` | rédige les fiches (ville, lieu, repas, budget, trajet, comparaison…) |
+
+Mettre à jour les données : `python -m data_pipeline.guide` puis `python -m data_pipeline.build`. Le moteur recharge la base tout seul au démarrage.
+
 ## Docker
 `docker compose --profile full up -d --build` à la racine : PostgreSQL + pgvector, moteur IA (charge le jeu de données et entraîne au premier démarrage), backend. Le moteur n'expose aucun port.
 
 ## Limites connues
-- Couverture : 8 villes marocaines (Casablanca, Marrakech, Rabat, Fès, Tanger, Chefchaouen, Essaouira, Agadir), 594 lieux. La qualité varie (voir `data/quality_report.md`). Pour les autres villes, l'assistant répond qu'il n'a pas de données.
+- Couverture : 20 villes marocaines, 981 lieux dont 162 sites décrits en français. La qualité varie (voir `data/quality_report.md`). Pour les autres villes, l'assistant répond qu'il n'a pas de données.
 - Les prix sont des estimations par pays/catégorie, pas des tarifs réels ; les horaires viennent d'OSM quand ils existent et sont lisibles.
-- Pas de langue autre que FR/EN (l'arabe/darija est détecté mais non géré).
+- Langues : français (réponses détaillées), darija en lettres latines (comprise, réponse en français), anglais (réponses plus courtes). L'arabe en lettres arabes n'est pas géré.
+- Le moteur répond à partir de sa base et de règles : ce n'est pas un modèle génératif. Il dit qu'il ne sait pas quand l'information manque.
 - Chemin PostgreSQL/pgvector et image Docker écrits mais **non exécutés** sur la machine de développement (Docker non lancé).

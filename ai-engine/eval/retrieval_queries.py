@@ -14,7 +14,7 @@ Q = [
     ("comment se déplacer en ville", "London", ["transport"]), ("est-ce dangereux de se promener", "Mexico City", ["safety"]),
     ("coutumes et savoir-vivre", "Rabat", ["culture"]), ("quand partir, quel climat", "Essaouira", ["weather"]),
     ("où loger", "Casablanca", ["accommodation"]), ("acheter de l'artisanat", "Marrakech", ["shopping"]),
-    ("idées de sorties et d'activités", "Tangier", ["activities", "attractions"]), ("conseils pratiques pour le voyage", "Chefchaouen", ["practical"]),
+    ("idées de sorties et d'activités", "Tanger", ["activities", "attractions"]), ("conseils pratiques pour le voyage", "Chefchaouen", ["practical"]),
     ("fresh seafood and cafes", "Lisbon", ["food"]), ("royal palaces and museums", "Vienna", ["attractions"]),
     ("trains and buses between cities", "Prague", ["transport"]), ("hot summer months", "Cairo", ["weather"]),
     ("street food and night markets", "Bangkok", ["food", "shopping"]), ("temples and cultural sites", "Tokyo", ["attractions", "culture"]),

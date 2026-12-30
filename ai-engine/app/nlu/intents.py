@@ -62,6 +62,13 @@ def features(texts: list[str], hybrid: bool | None = None) -> np.ndarray:
     return X
 
 
+def _fingerprint() -> str:
+    """Empreinte des phrases d'entraînement et des noms de villes : un modèle entraîné avec d'autres données est refait."""
+    import zlib
+    return format(zlib.crc32(b"".join((ROOT / d / f).read_bytes().replace(b"\r\n", b"\n")
+                                      for d, f in (("training", "intents_train.json"), ("data_pipeline", "cities.json")))), "08x")
+
+
 def _xy(rows):
     texts = [prep(r["text"]) for r in rows]
     return texts, [r["intent"] for r in rows]
@@ -74,7 +81,7 @@ def train(rows: list[dict] | None = None, C: float = 20.0):
     clf = LogisticRegression(C=C, max_iter=3000)
     clf.fit(features(texts), y)
     MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
-    joblib.dump({"clf": clf, "embedder": emb.name, "dim": emb.dim, "hybrid": HYBRID_OVERRIDE}, MODEL_PATH)
+    joblib.dump({"clf": clf, "embedder": emb.name, "dim": emb.dim, "hybrid": HYBRID_OVERRIDE, "data": _fingerprint()}, MODEL_PATH)
     load_model.cache_clear()
     return clf
 
@@ -84,7 +91,7 @@ def load_model():
     emb = get_embedder()
     if MODEL_PATH.exists():
         blob = joblib.load(MODEL_PATH)
-        if blob["embedder"] == emb.name:
+        if blob["embedder"] == emb.name and blob.get("data") == _fingerprint():
             global HYBRID_OVERRIDE
             HYBRID_OVERRIDE = blob.get("hybrid")
             return blob["clf"]

@@ -55,6 +55,11 @@ def wikidata(client, city: dict):
     data = _get(client, "https://www.wikidata.org/w/api.php", {
         "action": "wbgetentities", "sites": "enwikivoyage", "titles": city["wikivoyage"], "format": "json",
         "props": "claims|labels|aliases|sitelinks/urls", "languages": "en|fr|ar|es"})
+    if data and "-1" in data.get("entities", {}):             # pas de page Wikivoyage : on passe par Wikipédia
+        time.sleep(1)
+        data = _get(client, "https://www.wikidata.org/w/api.php", {
+            "action": "wbgetentities", "sites": "enwiki", "titles": city["wikivoyage"], "format": "json",
+            "props": "claims|labels|aliases|sitelinks/urls", "languages": "en|fr|ar|es"})
     time.sleep(0.5)
     if data:
         f.write_text(json.dumps(data, ensure_ascii=False), "utf8")

@@ -11,9 +11,10 @@ from ..config import settings
 from ..db import City
 from ..nlu import entities as ent_mod
 from ..nlu import intents as intent_mod
+from ..nlu import rules
 from ..nlu.embeddings import normalize
 from ..schemas import ChatRequest, ChatResponse, ItineraryOut, SourceOut
-from . import catalog, i18n, itinerary as itin, recommend as reco, retrieval
+from . import answers, catalog, guide, i18n, itinerary as itin, recommend as reco, retrieval
 from .i18n import MONTH_NAMES, pick, quick
 
 log = logging.getLogger("engine.dialog")
@@ -64,7 +65,8 @@ def _months(lst: list[int], lang: str) -> str:
 
 
 def _examples(idx: catalog.CityIndex, n: int = 8) -> str:
-    return ", ".join(sorted(c.name for c in idx.by_id.values())[:n]) + ", …"
+    names = sorted(c.name for c in idx.by_id.values())
+    return ", ".join(names[:n]) + (", …" if len(names) > n else "")
 
 
 def _city_sources(c: City) -> list[SourceOut]:
@@ -82,8 +84,9 @@ def _bare_number(msg: str) -> int | None:
 
 def handle_chat(s: Session, req: ChatRequest) -> ChatResponse:
     idx = catalog.city_index(s)
-    msg = req.message
-    lang = req.language or intent_mod.detect_language(msg, "en" if req.context.get("language") == "en" else "fr")
+    msg, is_darija = rules.darija_to_french(req.message)
+    msg = rules.nicknames(msg)
+    lang = "fr" if is_darija else req.language or intent_mod.detect_language(msg, "en" if req.context.get("language") == "en" else "fr")
     if lang == "ar":
         lang = "en" if req.context.get("language") == "en" else "fr"   # arabe non encore pris en charge : repli (voir README)
     seed = len(req.history)
@@ -106,7 +109,7 @@ def handle_chat(s: Session, req: ChatRequest) -> ChatResponse:
             ctx.pop("city", None)
             ctx.pop("city_id", None)
     pending = ctx.get("pending")
-    notes: list[str] = []
+    offer = ctx.pop("offer", None)                            # proposition faite au tour précédent (« voulez-vous un programme ? »)
 
     # --- réponse à une question posée au tour précédent (« 3 days », « Marrakech »)
     if pending == "days" and (_bare_number(msg) or ent.get("days")):
@@ -116,6 +119,12 @@ def handle_chat(s: Session, req: ChatRequest) -> ChatResponse:
         intent, conf = ctx.get("last_intent", "city_info"), 1.0
     elif pending == "city2" and ent.get("city"):
         intent, conf = "compare_cities", 1.0
+
+    # --- réponses détaillées : sujets reconnus par règles (français et darija ; l'anglais garde les réponses ci-dessous)
+    if lang == "fr" and conf < 1.0 or lang == "fr" and excluded and intent != "recommend_destination":
+        turn = smart.answer(s, idx, msg, ctx, ent, intent, conf, offer)
+        if turn is not None:
+            return turn
 
     # --- règles qui corrigent le classifieur
     two = ent.get("cities") or []
@@ -199,7 +208,11 @@ def _wrap(t: Turn, intent: str, conf: float, ent: dict, ctx: dict, lang: str) ->
     ctx_out = {k: v for k, v in ctx.items() if v is not None}
     if t.itinerary:
         ctx_out["itinerary"] = t.itinerary
-    return ChatResponse(reply=reply, intent=intent, confidence=round(conf, 3), entities=clean, context=ctx_out,
+    ctx_out.pop("_month", None)
+    for k in ("offer", "more", "pending"):                               # le backend fusionne les contextes : une clé absente garderait son ancienne valeur
+        ctx_out.setdefault(k, None)
+    ctx_out["last_reply_intent"] = intent
+    return ChatResponse(reply=reply[:3900], intent=intent, confidence=round(conf, 3), entities=clean, context=ctx_out,
                         suggestions=t.suggestions[:5], itinerary=ItineraryOut(**t.itinerary) if t.itinerary else None,
                         replaceExisting=t.replace, sources=t.sources[:4])
 
@@ -378,6 +391,8 @@ def _recommend(s, idx, city, ctx, ent, msg, lang, seed):
     res = reco.recommend(s, budget_total=budget, currency=cur, days=days, travelers=ctx.get("travelers") or 1, interests=ctx.get("interests") or [],
                          month=ctx.get("month"), style=ctx.get("style"), limit=4 + len(ctx.get("excluded") or []), lang=lang)
     res = [x for x in res if x.city.name not in (ctx.get("excluded") or [])][:4]
+    if lang == "fr" and res:
+        return smart.recommend_turn(s, ctx, res)
     items = "; ".join(f"{x.city.name} ({x.city.country})" + (f" — {', '.join(x.reasons[:2])}" if x.reasons else "") for x in res)
     sug = [f"{res[0].city.name}: " + ("que voir ?" if lang == "fr" else "what to see?")] if res else []
     return Turn(pick("recommend", lang, seed, items=items), sug + [("Planifie 3 jours à " if lang == "fr" else "Plan 3 days in ") + res[0].city.name] if res else [],
@@ -404,7 +419,11 @@ def itinerary_reply(city: City, data: dict, notes: list[str], lang: str, cur: st
             extras.append(pick("few_places", lang, seed, n=n.split(":")[1], city=city.name))
         elif n == "long_trip":
             extras.append(pick("long_trip", lang, seed, days=days))
-    return dh(" ".join([text] + [e for e in extras if e]))
+    reply = dh(" ".join([text] + [e for e in extras if e])).replace("1 voyageur(s)", "1 voyageur").replace("voyageur(s)", "voyageurs").replace(" 1 jours", " 1 jour")
+    if lang != "fr":
+        return reply
+    tips = (guide.city(city.slug) or {}).get("tips", [])[:2]
+    return reply + "\n\nVotre programme :\n" + answers.itinerary_summary(data) + ("\n\nConseils :\n" + answers.bullets(tips) if tips else "")
 
 
 def _create(s, idx, city, ctx, ent, msg, lang, seed):
@@ -452,3 +471,6 @@ def _modify(s, idx, city, ctx, ent, msg, lang, seed):
                 else "Nothing to change: the plan is already as light as it can be for this request.")
         return Turn(text, quick("after_itinerary", lang))
     return Turn(pick("itinerary_modified", lang, seed, changes=" ".join(changes)), quick("after_itinerary", lang), itinerary=new, replace=True)
+
+
+from . import smart  # noqa: E402  (importe Turn et _wrap définis ci-dessus)

@@ -9,8 +9,8 @@ import { Badge, Page, font, palette, radius, shadow, space, useReducedMotion } f
 const STARTERS = [
   { icon: 'sparkles-outline', label: 'Planifier un voyage', text: 'Planifie 3 jours à Marrakech avec un budget de 2000 MAD' },
   { icon: 'compass-outline', label: 'Trouver une destination', text: 'Où partir en mai avec 3000 MAD ?' },
-  { icon: 'restaurant-outline', label: 'Où manger', text: 'Où manger à Casablanca ?' },
-  { icon: 'partly-sunny-outline', label: 'Météo et saison', text: 'Quel temps fait-il à Fès en juillet ?' },
+  { icon: 'restaurant-outline', label: 'Visiter et manger', text: 'Que voir et où manger à Fès ?' },
+  { icon: 'git-compare-outline', label: 'Comparer deux villes', text: 'Compare Agadir et Essaouira' },
 ];
 const FALLBACK_REPLIES = ['Que puis-je visiter ?', 'Propose-moi des activités moins chères', 'Ajoute une journée de détente'];
 

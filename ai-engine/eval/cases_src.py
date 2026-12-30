@@ -48,7 +48,7 @@ for say, intent, city in [
     ("trasport in Athenes", "transport", "Athens"), ("things to do in Bangkock", "attractions", "Bangkok"),
     ("cultur in Cairo", "culture", "Cairo"), ("meilleurs restos a Viene", "food", "Vienna"),
     ("how much is Singapor", "budget", "Singapore"), ("weather in New Yourk in december", "weather", "New York"),
-    ("quoi visiter a Fez", "attractions", "Fès"), ("plan 2 days in Tangiers", "create_itinerary", "Tangier"),
+    ("quoi visiter a Fez", "attractions", "Fès"), ("plan 2 days in Tangers", "create_itinerary", "Tanger"),
     ("what to do in Agadire", "attractions", "Agadir"), ("tell me about Capetown", "city_info", "Cape Town"),
     ("restaurants in Mexico citty", "food", "Mexico City"), ("meteo a Berlinn en juin", "weather", "Berlin"),
     ("is Rioo de Janeiro safe", "culture", "Rio de Janeiro"), ("plan 3 days in Londn", "create_itinerary", "London"),
